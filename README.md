@@ -8,7 +8,13 @@ In the Northstar exercise, a contributor submitted an invoice total of $208.00. 
 
 ![Northstar project-lead dashboard after the correction, showing 143 accepted tasks and $3,030 in recognized simulated revenue](docs/assets/operations-dashboard.webp)
 
-[Watch the 90-second demo](docs/assets/northstar-walkthrough.mp4) · [Walk through Northstar](docs/northstar-demo.md) · [Run locally](#run-locally) · [Inspect the evidence](docs/reproduction.md)
+## Watch the 90-second demo
+
+Follow the $12.50 credit from the invoice to the client’s decision. The recording is silent.
+
+https://github.com/user-attachments/assets/85215b7b-9156-46c0-9f22-664032a6615c
+
+[Download the MP4](docs/assets/northstar-walkthrough.mp4?raw=1) · [Read the timed walkthrough](docs/northstar-demo.md#a-90-second-walkthrough) · [Run locally](#run-locally) · [Inspect the evidence](docs/reproduction.md)
 
 ## Five case studies
 

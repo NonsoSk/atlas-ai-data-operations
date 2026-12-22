@@ -12,7 +12,11 @@ Choose Northstar Office Agent in the project switcher. On the default seed its p
 
 ## A 90-second walkthrough
 
-[Play the silent local recording](assets/northstar-walkthrough.mp4). The sequence follows a completed browser run in the demo profile, generator v2, seed 42. The numbers below use simulated USD. Open any still for a full-size view.
+This silent recording follows a completed browser run in the demo profile, generator v2, seed 42.
+
+https://github.com/user-attachments/assets/85215b7b-9156-46c0-9f22-664032a6615c
+
+[Download the MP4](assets/northstar-walkthrough.mp4?raw=1). The table below gives the timing for each scene and uses simulated USD. Open any still for a full-size view.
 
 | Time | On screen | What to say |
 |---|---|---|
