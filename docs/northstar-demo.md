@@ -14,7 +14,7 @@ Choose Northstar Office Agent in the project switcher. On the default seed its p
 
 This silent recording follows a completed browser run in the demo profile, generator v2, seed 42.
 
-https://github.com/user-attachments/assets/85215b7b-9156-46c0-9f22-664032a6615c
+https://github.com/user-attachments/assets/3ac4ae4c-d8e8-4483-86dc-c8922e87a8e3
 
 [Download the MP4](https://raw.githubusercontent.com/NonsoSk/atlas-ai-data-operations/main/docs/assets/northstar-walkthrough.mp4). The table below gives the timing for each scene and uses simulated USD. Open any still for a full-size view.
 
