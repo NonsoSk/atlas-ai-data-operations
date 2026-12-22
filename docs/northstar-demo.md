@@ -6,9 +6,9 @@ Northstar buys 50,000 distinct accepted office-agent demonstrations in eight wee
 
 ## Open a fresh, isolated copy
 
-From the repository run `python3 atlasctl.py demo --name northstar-tour --port 8767` on macOS/Linux. On Windows use `py -3.14 atlasctl.py demo --name northstar-tour --port 8767`. Open **http://127.0.0.1:8767**. The default copy uses port 8765. Change accounts with the account menu in the lower sidebar. Separate browser profiles keep sessions independent. The generated password is private to the named local copy. All identities, decisions, payments and commercial terms here are fictional.
+From the repository run `python3 atlasctl.py demo --name northstar-tour --port 8767` on macOS/Linux. On Windows use `py -3.14 atlasctl.py demo --name northstar-tour --port 8767`. Open **http://127.0.0.1:8767**. The default copy uses port 8765. Change accounts with the account menu in the lower sidebar. Separate browser profiles keep sessions independent. The generated password is private to the named local copy. The workforce records, decisions, payments and commercial terms in this exercise are fictional.
 
-Choose Northstar Office Agent in the project switcher. On the default seed its project ID is 1, its pilot domain ID is 7, and its initial clock is December 1, 2026 UTC. The quick-profile project lead is Ari Lake 001, the contributor Ari Fenn 005, the reviewer Ari Moss 101, the auditor Ari Cove 132 and the client Ari Quill 134. Numeric record IDs created by interactive actions depend on preceding actions. Search by the titles supplied below.
+Choose Northstar Office Agent in the project switcher. On the default seed its project ID is 1, its pilot domain ID is 7, and its initial clock is December 1, 2026 UTC. Select **Project lead** to open the workspace as **Emmanuel Ibe**. The recorded walkthrough and simulated workforce records use the lead’s original name, Ari Lake 001. The quick-profile contributor is Ari Fenn 005, the reviewer Ari Moss 101, the auditor Ari Cove 132 and the client Ari Quill 134. Numeric record IDs created by interactive actions depend on preceding actions. Search by the titles supplied below.
 
 ## A 90-second walkthrough
 

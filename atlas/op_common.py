@@ -121,7 +121,11 @@ def identity(c,token):
         raise ApiError(401,"Sign in to Atlas.")
     r=c.execute("SELECT u.id,u.name,u.role,u.client_id,a.login FROM op_sessions s JOIN users u ON u.id=s.user_id JOIN op_accounts a ON a.user_id=u.id WHERE s.digest=? AND s.expires>?",(digest(token),utc())).fetchone()
     need(r is not None,"Session expired. Sign in again.",401)
-    return dict(r)
+    user = dict(r)
+    # The portfolio account has a display name; the simulated worker keeps its recorded name.
+    if user["login"] == "lead" and user["role"] == "lead" and user["name"] == "Ari Lake 001":
+        user["name"] = "Emmanuel Ibe"
+    return user
 def project(c,u,p):
     try:
         p=int(p)

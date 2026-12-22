@@ -32,6 +32,18 @@ def app(base,tmp_path):
     yield c,request,post,sessions,path
     c.close()
 
+def test_project_lead_account_display_name(app):
+    c, request, _, sessions, _ = app
+    lead = request("lead", "GET", "/me")["user"]
+    assert lead["name"] == "Emmanuel Ibe"
+    assert c.execute("SELECT name FROM users WHERE id=?", (lead["id"],)).fetchone()[0] == "Ari Lake 001"
+
+    admin = request("admin", "GET", "/me")["user"]
+    assert admin["name"] == c.execute("SELECT name FROM users WHERE id=?", (admin["id"],)).fetchone()[0]
+
+    c.execute("UPDATE users SET name=? WHERE id=?", ("Custom lead", lead["id"]))
+    assert dispatch(c, "GET", "/me", session=sessions["lead"])["user"]["name"] == "Custom lead"
+
 def test_workflow_and_download(app):
     c,req,post,sessions,path=app
     domain=c.execute("SELECT domain_id FROM projects WHERE id=1").fetchone()[0]
