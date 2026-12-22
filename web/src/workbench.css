@@ -1,0 +1,10 @@
+.workbenchCard .cardHead{align-items:flex-start;gap:12px;flex-wrap:wrap}
+.workbenchStatus{font-size:11px;color:#365854;font-weight:600;white-space:nowrap;padding:3px 0}
+.workbenchActions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:0 20px 14px}
+.workbenchSelector{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 20px 10px;font-weight:600;font-size:13px;color:#354f55}
+.workbenchSelector select{font:inherit;max-width:100%;padding:6px 10px;border:1px solid #b8ccca;background:white;color:#173e3c;border-radius:5px}
+.workbenchCard .workbenchSummary,.workbenchCard .workbenchNotice{margin:4px 20px;color:#36515c;font-size:13px;line-height:1.5}
+.workbenchCard .workbenchNotice{margin-bottom:10px;font-weight:600;color:#105953}
+.workbenchSummary+.tablewrap{margin-top:12px}
+.workbenchCard small{overflow-wrap:anywhere}
+@media(max-width:600px){.workbenchActions{padding-inline:12px}.workbenchSelector{margin-inline:12px}.workbenchCard .workbenchSummary,.workbenchCard .workbenchNotice{margin-inline:12px}}

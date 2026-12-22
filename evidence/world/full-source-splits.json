@@ -1,0 +1,430 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "dataset": "Internal source-disjoint candidate v1",
+  "profile": "full",
+  "seed": 42,
+  "signed_population_sha256": "5aa0757e923a23a46fd5e26e78805acc3832a2203604f18420d2de687e67167d",
+  "membership_sha256": "74f1646c25472432b96d07684de8a076e36a611ea9185f2d45a4275cc1e19f74",
+  "eligible_records": 255519,
+  "excluded_without_traceable_source": 4765,
+  "source_groups": 254127,
+  "naive_cross_split_groups": 463,
+  "grouped_cross_split_groups": 0,
+  "reassigned_records": 536,
+  "split_counts": {
+    "test": 25680,
+    "train": 204413,
+    "validation": 25426
+  },
+  "domain_slices": [
+    {
+      "domain_id": 1,
+      "split": "test",
+      "records": 1361
+    },
+    {
+      "domain_id": 1,
+      "split": "train",
+      "records": 11021
+    },
+    {
+      "domain_id": 1,
+      "split": "validation",
+      "records": 1368
+    },
+    {
+      "domain_id": 2,
+      "split": "test",
+      "records": 1657
+    },
+    {
+      "domain_id": 2,
+      "split": "train",
+      "records": 13295
+    },
+    {
+      "domain_id": 2,
+      "split": "validation",
+      "records": 1661
+    },
+    {
+      "domain_id": 3,
+      "split": "test",
+      "records": 2448
+    },
+    {
+      "domain_id": 3,
+      "split": "train",
+      "records": 19797
+    },
+    {
+      "domain_id": 3,
+      "split": "validation",
+      "records": 2418
+    },
+    {
+      "domain_id": 4,
+      "split": "test",
+      "records": 1335
+    },
+    {
+      "domain_id": 4,
+      "split": "train",
+      "records": 10549
+    },
+    {
+      "domain_id": 4,
+      "split": "validation",
+      "records": 1238
+    },
+    {
+      "domain_id": 5,
+      "split": "test",
+      "records": 1021
+    },
+    {
+      "domain_id": 5,
+      "split": "train",
+      "records": 7977
+    },
+    {
+      "domain_id": 5,
+      "split": "validation",
+      "records": 1053
+    },
+    {
+      "domain_id": 6,
+      "split": "test",
+      "records": 778
+    },
+    {
+      "domain_id": 6,
+      "split": "train",
+      "records": 5869
+    },
+    {
+      "domain_id": 6,
+      "split": "validation",
+      "records": 747
+    },
+    {
+      "domain_id": 7,
+      "split": "test",
+      "records": 591
+    },
+    {
+      "domain_id": 7,
+      "split": "train",
+      "records": 4877
+    },
+    {
+      "domain_id": 7,
+      "split": "validation",
+      "records": 654
+    },
+    {
+      "domain_id": 8,
+      "split": "test",
+      "records": 1183
+    },
+    {
+      "domain_id": 8,
+      "split": "train",
+      "records": 9201
+    },
+    {
+      "domain_id": 8,
+      "split": "validation",
+      "records": 1099
+    },
+    {
+      "domain_id": 9,
+      "split": "test",
+      "records": 1494
+    },
+    {
+      "domain_id": 9,
+      "split": "train",
+      "records": 11838
+    },
+    {
+      "domain_id": 9,
+      "split": "validation",
+      "records": 1460
+    },
+    {
+      "domain_id": 10,
+      "split": "test",
+      "records": 2006
+    },
+    {
+      "domain_id": 10,
+      "split": "train",
+      "records": 15529
+    },
+    {
+      "domain_id": 10,
+      "split": "validation",
+      "records": 1932
+    },
+    {
+      "domain_id": 11,
+      "split": "test",
+      "records": 1213
+    },
+    {
+      "domain_id": 11,
+      "split": "train",
+      "records": 9631
+    },
+    {
+      "domain_id": 11,
+      "split": "validation",
+      "records": 1232
+    },
+    {
+      "domain_id": 12,
+      "split": "test",
+      "records": 927
+    },
+    {
+      "domain_id": 12,
+      "split": "train",
+      "records": 7578
+    },
+    {
+      "domain_id": 12,
+      "split": "validation",
+      "records": 989
+    },
+    {
+      "domain_id": 13,
+      "split": "test",
+      "records": 706
+    },
+    {
+      "domain_id": 13,
+      "split": "train",
+      "records": 5843
+    },
+    {
+      "domain_id": 13,
+      "split": "validation",
+      "records": 696
+    },
+    {
+      "domain_id": 14,
+      "split": "test",
+      "records": 1789
+    },
+    {
+      "domain_id": 14,
+      "split": "train",
+      "records": 14371
+    },
+    {
+      "domain_id": 14,
+      "split": "validation",
+      "records": 1811
+    },
+    {
+      "domain_id": 15,
+      "split": "test",
+      "records": 2249
+    },
+    {
+      "domain_id": 15,
+      "split": "train",
+      "records": 17893
+    },
+    {
+      "domain_id": 15,
+      "split": "validation",
+      "records": 2174
+    },
+    {
+      "domain_id": 16,
+      "split": "test",
+      "records": 1241
+    },
+    {
+      "domain_id": 16,
+      "split": "train",
+      "records": 9585
+    },
+    {
+      "domain_id": 16,
+      "split": "validation",
+      "records": 1255
+    },
+    {
+      "domain_id": 17,
+      "split": "test",
+      "records": 1391
+    },
+    {
+      "domain_id": 17,
+      "split": "train",
+      "records": 11244
+    },
+    {
+      "domain_id": 17,
+      "split": "validation",
+      "records": 1353
+    },
+    {
+      "domain_id": 18,
+      "split": "test",
+      "records": 911
+    },
+    {
+      "domain_id": 18,
+      "split": "train",
+      "records": 7613
+    },
+    {
+      "domain_id": 18,
+      "split": "validation",
+      "records": 977
+    },
+    {
+      "domain_id": 19,
+      "split": "test",
+      "records": 847
+    },
+    {
+      "domain_id": 19,
+      "split": "train",
+      "records": 6331
+    },
+    {
+      "domain_id": 19,
+      "split": "validation",
+      "records": 776
+    },
+    {
+      "domain_id": 20,
+      "split": "test",
+      "records": 532
+    },
+    {
+      "domain_id": 20,
+      "split": "train",
+      "records": 4371
+    },
+    {
+      "domain_id": 20,
+      "split": "validation",
+      "records": 533
+    }
+  ],
+  "examples": [
+    {
+      "source_case": 348813,
+      "members": [
+        {
+          "task_id": 348813,
+          "attempt_id": 348813,
+          "project_id": 7,
+          "source_reference": "signal.wav#case=348813;line=2",
+          "naive_split": "train",
+          "group_split": "train"
+        },
+        {
+          "task_id": 348814,
+          "attempt_id": 348814,
+          "project_id": 7,
+          "source_reference": "policy.txt#case=348813;line=2",
+          "naive_split": "validation",
+          "group_split": "train"
+        }
+      ]
+    },
+    {
+      "source_case": 348823,
+      "members": [
+        {
+          "task_id": 348823,
+          "attempt_id": 348823,
+          "project_id": 2,
+          "source_reference": "policy.txt#case=348823;line=3",
+          "naive_split": "validation",
+          "group_split": "validation"
+        },
+        {
+          "task_id": 348824,
+          "attempt_id": 348824,
+          "project_id": 2,
+          "source_reference": "signal.wav#case=348823;line=3",
+          "naive_split": "train",
+          "group_split": "validation"
+        }
+      ]
+    },
+    {
+      "source_case": 348873,
+      "members": [
+        {
+          "task_id": 348873,
+          "attempt_id": 348873,
+          "project_id": 26,
+          "source_reference": "trend.svg#case=348873;line=8",
+          "naive_split": "test",
+          "group_split": "test"
+        },
+        {
+          "task_id": 348874,
+          "attempt_id": 348874,
+          "project_id": 26,
+          "source_reference": "policy.txt#case=348873;line=8",
+          "naive_split": "train",
+          "group_split": "test"
+        }
+      ]
+    },
+    {
+      "source_case": 348883,
+      "members": [
+        {
+          "task_id": 348883,
+          "attempt_id": 348883,
+          "project_id": 9,
+          "source_reference": "trend.svg#case=348883;line=9",
+          "naive_split": "train",
+          "group_split": "train"
+        },
+        {
+          "task_id": 348884,
+          "attempt_id": 348884,
+          "project_id": 9,
+          "source_reference": "invoice.csv#case=348883;line=9",
+          "naive_split": "validation",
+          "group_split": "train"
+        }
+      ]
+    },
+    {
+      "source_case": 349103,
+      "members": [
+        {
+          "task_id": 349103,
+          "attempt_id": 349103,
+          "project_id": 16,
+          "source_reference": "inspection.png#case=349103;line=4",
+          "naive_split": "train",
+          "group_split": "train"
+        },
+        {
+          "task_id": 349104,
+          "attempt_id": 349104,
+          "project_id": 16,
+          "source_reference": "inventory.sqlite#case=349103;line=4",
+          "naive_split": "test",
+          "group_split": "train"
+        }
+      ]
+    }
+  ],
+  "method": "Compare a seeded 80/10/10 task-ID split with a seeded 80/10/10 source-case split. Source IDs are parsed from submitted public references. One task and accepted attempt per candidate row. Store the original and repaired memberships side by side.",
+  "limits": "This is an internal research split, separate from release authorization, rights verification, client quotas and independent release audits. Source-case identity prevents exact source reuse across splits; it does not prove semantic independence or unseen template families."
+}

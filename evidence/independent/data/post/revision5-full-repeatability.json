@@ -1,0 +1,259 @@
+{
+  "source": "data/independent-final-v5-full/atlas.sqlite",
+  "regenerated": "data/independent-full-v5/baseline.sqlite",
+  "encoding": "Ordered primary-key rows, each encoded as length-prefixed UTF-8 JSON array; equality compares unencoded typed values too. Only host migration applied_at is excluded.",
+  "sqlite": "3.50.4",
+  "host": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+  "tables": {
+    "operational.attempts": {
+      "left_rows": 500000,
+      "right_rows": 500000,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "884847920e2b69e7a02bae95e3fcc35624f81e86acfb9f151e7bc2503a685045",
+      "right_normalized_sha256": "884847920e2b69e7a02bae95e3fcc35624f81e86acfb9f151e7bc2503a685045",
+      "primary_key": [
+        "id"
+      ]
+    },
+    "operational.clients": {
+      "left_rows": 10,
+      "right_rows": 10,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "3aedb0ed399991a3fabe223b410e61073d058013f901093c3cb8a62f726fe41e",
+      "right_normalized_sha256": "3aedb0ed399991a3fabe223b410e61073d058013f901093c3cb8a62f726fe41e",
+      "primary_key": [
+        "id"
+      ]
+    },
+    "operational.domains": {
+      "left_rows": 20,
+      "right_rows": 20,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "550223198b629c8599fb98b58e0da3f25bb1e766ee9372eefd3d29ca37ef6555",
+      "right_normalized_sha256": "550223198b629c8599fb98b58e0da3f25bb1e766ee9372eefd3d29ca37ef6555",
+      "primary_key": [
+        "id"
+      ]
+    },
+    "operational.ledger": {
+      "left_rows": 1037619,
+      "right_rows": 1037619,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "d52af011e58f94a44b95fa1b69520726ca52035953616ed8833212d61131aab4",
+      "right_normalized_sha256": "d52af011e58f94a44b95fa1b69520726ca52035953616ed8833212d61131aab4",
+      "primary_key": [
+        "id"
+      ]
+    },
+    "operational.payments": {
+      "left_rows": 100000,
+      "right_rows": 100000,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "b25c73e7dbe966c4287b1e7a5daeed234e6e7ad3f3074b8543c01fab3d367526",
+      "right_normalized_sha256": "b25c73e7dbe966c4287b1e7a5daeed234e6e7ad3f3074b8543c01fab3d367526",
+      "primary_key": [
+        "id"
+      ]
+    },
+    "operational.projects": {
+      "left_rows": 30,
+      "right_rows": 30,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "6d98559f52fd3f883d3a91d56b8dbcbc4faecc3dfcae0d609389a6950c0fd1a4",
+      "right_normalized_sha256": "6d98559f52fd3f883d3a91d56b8dbcbc4faecc3dfcae0d609389a6950c0fd1a4",
+      "primary_key": [
+        "id"
+      ]
+    },
+    "operational.reviews": {
+      "left_rows": 350000,
+      "right_rows": 350000,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "8bb2402c0b9b95b5788d653028fc0e2817ac9e63eb3cdd34043a6825867138c2",
+      "right_normalized_sha256": "8bb2402c0b9b95b5788d653028fc0e2817ac9e63eb3cdd34043a6825867138c2",
+      "primary_key": [
+        "id"
+      ]
+    },
+    "operational.users": {
+      "left_rows": 2890,
+      "right_rows": 2890,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "bdc5c70860c75ed957e6b94c7b4045164210952c68bd44559cc84f621e14e39f",
+      "right_normalized_sha256": "bdc5c70860c75ed957e6b94c7b4045164210952c68bd44559cc84f621e14e39f",
+      "primary_key": [
+        "id"
+      ]
+    },
+    "operational.work_items": {
+      "left_rows": 493833,
+      "right_rows": 493833,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "36d532a165bab680c4f6fcecef14e891613c834ad14168fff1d033c4b6f3d409",
+      "right_normalized_sha256": "36d532a165bab680c4f6fcecef14e891613c834ad14168fff1d033c4b6f3d409",
+      "primary_key": [
+        "id"
+      ]
+    },
+    "operational.world_calendar": {
+      "left_rows": 548,
+      "right_rows": 548,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "fc3c93593c0a2242fb5e670e6b12392ff66b02debed55a1a358244d1ea24a876",
+      "right_normalized_sha256": "fc3c93593c0a2242fb5e670e6b12392ff66b02debed55a1a358244d1ea24a876",
+      "primary_key": [
+        "day"
+      ]
+    },
+    "operational.world_deliveries": {
+      "left_rows": 201746,
+      "right_rows": 201746,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "f343628deb9c150ce79558f3095ddf709d037abb90b5179d6c9abd9a51333cd8",
+      "right_normalized_sha256": "f343628deb9c150ce79558f3095ddf709d037abb90b5179d6c9abd9a51333cd8",
+      "primary_key": [
+        "task_id"
+      ]
+    },
+    "operational.world_manifest": {
+      "left_rows": 1,
+      "right_rows": 1,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "76206851c1524e2ef4e42f0cf526abb75c227871b0766f21fefb9d1aa871277a",
+      "right_normalized_sha256": "76206851c1524e2ef4e42f0cf526abb75c227871b0766f21fefb9d1aa871277a",
+      "primary_key": [
+        "id"
+      ]
+    },
+    "operational.world_meta": {
+      "left_rows": 3,
+      "right_rows": 3,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "8802b162acd0c71742ec916c08b97848376c9b244d163cb1d82bccdd9a2fdcf1",
+      "right_normalized_sha256": "8802b162acd0c71742ec916c08b97848376c9b244d163cb1d82bccdd9a2fdcf1",
+      "primary_key": [
+        "key"
+      ]
+    },
+    "operational.world_migrations": {
+      "left_rows": 1,
+      "right_rows": 1,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "01acd49c9f2192615bbb350e628e231253d5b8226a1b44f365694564eca805d3",
+      "right_normalized_sha256": "01acd49c9f2192615bbb350e628e231253d5b8226a1b44f365694564eca805d3",
+      "primary_key": [
+        "version"
+      ]
+    },
+    "operational.world_quotas": {
+      "left_rows": 102,
+      "right_rows": 102,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "1a531d8d96291ab2ffe668d292ab9a985d69f8291f0de9ed67e4418ccb7bea3b",
+      "right_normalized_sha256": "1a531d8d96291ab2ffe668d292ab9a985d69f8291f0de9ed67e4418ccb7bea3b",
+      "primary_key": [
+        "project_id",
+        "domain_id"
+      ]
+    },
+    "operational.world_rates": {
+      "left_rows": 5750,
+      "right_rows": 5750,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "d1cd2736ec95005084119be95d21e946ecce31ff80166490205a6aaab5329376",
+      "right_normalized_sha256": "d1cd2736ec95005084119be95d21e946ecce31ff80166490205a6aaab5329376",
+      "primary_key": [
+        "user_id",
+        "effective_at"
+      ]
+    },
+    "operational.world_schedule": {
+      "left_rows": 850000,
+      "right_rows": 850000,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "6847df5fb99405d7899bfd7b55c585930ef4efcf18f33ebae7d8ee25754c01b1",
+      "right_normalized_sha256": "6847df5fb99405d7899bfd7b55c585930ef4efcf18f33ebae7d8ee25754c01b1",
+      "primary_key": [
+        "event_kind",
+        "event_id"
+      ]
+    },
+    "operational.world_seed_log": {
+      "left_rows": 1,
+      "right_rows": 1,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "2cdd567faa25af08906f5bc46d5541982aaf9ecadb0c2f79cf5b529e81b09a86",
+      "right_normalized_sha256": "2cdd567faa25af08906f5bc46d5541982aaf9ecadb0c2f79cf5b529e81b09a86",
+      "primary_key": [
+        "stage"
+      ]
+    },
+    "operational.world_settlements": {
+      "left_rows": 843217,
+      "right_rows": 843217,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "6d44eb3c37e6bc189e3eca3103814ca6c1641b03174c47cdce09986ca07f2fd6",
+      "right_normalized_sha256": "6d44eb3c37e6bc189e3eca3103814ca6c1641b03174c47cdce09986ca07f2fd6",
+      "primary_key": [
+        "payment_id",
+        "ledger_id"
+      ]
+    },
+    "operational.world_templates": {
+      "left_rows": 160,
+      "right_rows": 160,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "aa15cef5acdb9945a3301936c02a731e70e15f513297975747508ff5bb10f54a",
+      "right_normalized_sha256": "aa15cef5acdb9945a3301936c02a731e70e15f513297975747508ff5bb10f54a",
+      "primary_key": [
+        "id"
+      ]
+    },
+    "operational.world_workers": {
+      "left_rows": 2875,
+      "right_rows": 2875,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "6b60806d034336ee8fae18ff65a27383c21fc9c9520a50cdae8c76170f702bc0",
+      "right_normalized_sha256": "6b60806d034336ee8fae18ff65a27383c21fc9c9520a50cdae8c76170f702bc0",
+      "primary_key": [
+        "user_id"
+      ]
+    },
+    "protected.injections": {
+      "left_rows": 12,
+      "right_rows": 12,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "7adf257cafecb6a8cc734d63e6109b84808757c8807bb8fbb33550577a824d4d",
+      "right_normalized_sha256": "7adf257cafecb6a8cc734d63e6109b84808757c8807bb8fbb33550577a824d4d",
+      "primary_key": [
+        "code"
+      ]
+    },
+    "protected.truth": {
+      "left_rows": 500000,
+      "right_rows": 500000,
+      "different_rows_in_key_order": 0,
+      "left_normalized_sha256": "79170e33fe79485f3d7fd7a1b42ab51d789b95fe5f31e7cec472ed4f8a245ff2",
+      "right_normalized_sha256": "79170e33fe79485f3d7fd7a1b42ab51d789b95fe5f31e7cec472ed4f8a245ff2",
+      "primary_key": [
+        "attempt_id"
+      ]
+    }
+  },
+  "original_anomaly_census": {
+    "attempts": 500000,
+    "true_positive": 18145,
+    "true_negative": 441018,
+    "false_positive": 5864,
+    "false_negative": 34973
+  },
+  "regenerated_anomaly_census": {
+    "attempts": 500000,
+    "true_positive": 18145,
+    "true_negative": 441018,
+    "false_positive": 5864,
+    "false_negative": 34973
+  },
+  "passed": true,
+  "elapsed_seconds": 19.854
+}

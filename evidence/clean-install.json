@@ -1,0 +1,55 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "revision": "9271ca931fdde8e24dcadef63d8e452ed36c51cc",
+  "python": "3.14.8",
+  "platform": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+  "steps": [
+    {
+      "step": "Clean-start command, locked Python install, migrate, seed and serve",
+      "return_code": 0,
+      "seconds": 91.486
+    },
+    {
+      "step": "Locked frontend install",
+      "return_code": 0,
+      "seconds": 1.439
+    },
+    {
+      "step": "TypeScript and production build",
+      "return_code": 0,
+      "seconds": 3.197
+    },
+    {
+      "step": "validate",
+      "return_code": 0,
+      "seconds": 0.106
+    },
+    {
+      "step": "report",
+      "return_code": 0,
+      "seconds": 0.486
+    },
+    {
+      "step": "backup",
+      "return_code": 0,
+      "seconds": 0.089
+    },
+    {
+      "step": "restore-test",
+      "return_code": 0,
+      "seconds": 0.098
+    },
+    {
+      "step": "Stop isolated service",
+      "return_code": 0,
+      "seconds": 0.313
+    }
+  ],
+  "served_checks": {
+    "authenticated_role": "lead",
+    "portfolio_status": 200,
+    "models": 1,
+    "benchmarks": 1
+  },
+  "passed": true
+}

@@ -1,0 +1,560 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "scenarios": [
+    {
+      "name": "Baseline",
+      "expected": {
+        "capacity_attempts": 42215,
+        "expected_accepted": 35849,
+        "expected_backlog": 14151,
+        "projected_attempts": 42164,
+        "deadline_probability": 0.0,
+        "forecast_cost_cents": 81961303,
+        "forecast_revenue_cents": 107548008,
+        "profit_cents": 25586705,
+        "margin": 0.23790961335146255,
+        "cash_need_cents": 81961303,
+        "fixed_and_training_cents": 6259600,
+        "completion_dates": {
+          "p10": "2027-02-08",
+          "p50": "2027-02-16",
+          "p90": "2027-02-25"
+        },
+        "unfunded_completion_fraction": 0.0
+      },
+      "actual": {
+        "capacity_attempts": 42215,
+        "expected_accepted": 35849,
+        "expected_backlog": 14151,
+        "projected_attempts": 42164,
+        "deadline_probability": 0.0,
+        "forecast_cost_cents": 81961303,
+        "forecast_revenue_cents": 107548008,
+        "profit_cents": 25586705,
+        "margin": 0.23790961335146255,
+        "cash_need_cents": 81961303,
+        "fixed_and_training_cents": 6259600,
+        "completion_dates": {
+          "p10": "2027-02-08",
+          "p50": "2027-02-16",
+          "p90": "2027-02-25"
+        },
+        "unfunded_completion_fraction": 0.0
+      },
+      "mismatches": {},
+      "saved_run_matches": true
+    },
+    {
+      "name": "Overtime",
+      "expected": {
+        "capacity_attempts": 52769,
+        "expected_accepted": 44626,
+        "expected_backlog": 5374,
+        "projected_attempts": 52705,
+        "deadline_probability": 0.09466666666666666,
+        "forecast_cost_cents": 108058914,
+        "forecast_revenue_cents": 133878938,
+        "profit_cents": 25820024,
+        "margin": 0.1928609860947657,
+        "cash_need_cents": 108058914,
+        "fixed_and_training_cents": 6259600,
+        "completion_dates": {
+          "p10": "2027-01-26",
+          "p50": "2027-02-01",
+          "p90": "2027-02-08"
+        },
+        "unfunded_completion_fraction": 0.0
+      },
+      "actual": {
+        "capacity_attempts": 52769,
+        "expected_accepted": 44626,
+        "expected_backlog": 5374,
+        "projected_attempts": 52705,
+        "deadline_probability": 0.09466666666666666,
+        "forecast_cost_cents": 108058914,
+        "forecast_revenue_cents": 133878938,
+        "profit_cents": 25820024,
+        "margin": 0.1928609860947657,
+        "cash_need_cents": 108058914,
+        "fixed_and_training_cents": 6259600,
+        "completion_dates": {
+          "p10": "2027-01-26",
+          "p50": "2027-02-01",
+          "p90": "2027-02-08"
+        },
+        "unfunded_completion_fraction": 0.0
+      },
+      "mismatches": {},
+      "saved_run_matches": true
+    },
+    {
+      "name": "Twelve more reviewers",
+      "expected": {
+        "capacity_attempts": 60804,
+        "expected_accepted": 48029,
+        "expected_backlog": 1971,
+        "projected_attempts": 57940,
+        "deadline_probability": 0.4266666666666667,
+        "forecast_cost_cents": 105990116,
+        "forecast_revenue_cents": 144087504,
+        "profit_cents": 38097388,
+        "margin": 0.264404524628312,
+        "cash_need_cents": 105990116,
+        "fixed_and_training_cents": 6504400,
+        "completion_dates": {
+          "p10": "2027-01-20",
+          "p50": "2027-01-26",
+          "p90": "2027-02-02"
+        },
+        "unfunded_completion_fraction": 0.0
+      },
+      "actual": {
+        "capacity_attempts": 60804,
+        "expected_accepted": 48029,
+        "expected_backlog": 1971,
+        "projected_attempts": 57940,
+        "deadline_probability": 0.4266666666666667,
+        "forecast_cost_cents": 105990116,
+        "forecast_revenue_cents": 144087504,
+        "profit_cents": 38097388,
+        "margin": 0.264404524628312,
+        "cash_need_cents": 105990116,
+        "fixed_and_training_cents": 6504400,
+        "completion_dates": {
+          "p10": "2027-01-20",
+          "p50": "2027-01-26",
+          "p90": "2027-02-02"
+        },
+        "unfunded_completion_fraction": 0.0
+      },
+      "mismatches": {},
+      "saved_run_matches": true
+    },
+    {
+      "name": "Ten-day extension",
+      "expected": {
+        "capacity_attempts": 53040,
+        "expected_accepted": 44828,
+        "expected_backlog": 5172,
+        "projected_attempts": 52975,
+        "deadline_probability": 0.10666666666666667,
+        "forecast_cost_cents": 99541772,
+        "forecast_revenue_cents": 134485522,
+        "profit_cents": 34943750,
+        "margin": 0.25983280192792796,
+        "cash_need_cents": 99541772,
+        "fixed_and_training_cents": 6259600,
+        "completion_dates": {
+          "p10": "2027-02-08",
+          "p50": "2027-02-16",
+          "p90": "2027-02-25"
+        },
+        "unfunded_completion_fraction": 0.0
+      },
+      "actual": {
+        "capacity_attempts": 53040,
+        "expected_accepted": 44828,
+        "expected_backlog": 5172,
+        "projected_attempts": 52975,
+        "deadline_probability": 0.10666666666666667,
+        "forecast_cost_cents": 99541772,
+        "forecast_revenue_cents": 134485522,
+        "profit_cents": 34943750,
+        "margin": 0.25983280192792796,
+        "cash_need_cents": 99541772,
+        "fixed_and_training_cents": 6259600,
+        "completion_dates": {
+          "p10": "2027-02-08",
+          "p50": "2027-02-16",
+          "p90": "2027-02-25"
+        },
+        "unfunded_completion_fraction": 0.0
+      },
+      "mismatches": {},
+      "saved_run_matches": true
+    },
+    {
+      "name": "Standalone 12-week exercise",
+      "expected": {
+        "capacity_attempts": 156560,
+        "expected_accepted": 133046,
+        "expected_backlog": 16954,
+        "projected_attempts": 156481,
+        "deadline_probability": 0.0,
+        "forecast_cost_cents": 290861922,
+        "forecast_revenue_cents": 266092463,
+        "profit_cents": -24769459,
+        "margin": -0.09308590976513303,
+        "cash_need_cents": 290861922,
+        "fixed_and_training_cents": 9970000,
+        "completion_dates": {
+          "p10": null,
+          "p50": null,
+          "p90": null
+        },
+        "unfunded_completion_fraction": 1.0
+      },
+      "actual": {
+        "capacity_attempts": 156560,
+        "expected_accepted": 133046,
+        "expected_backlog": 16954,
+        "projected_attempts": 156481,
+        "deadline_probability": 0.0,
+        "forecast_cost_cents": 290861922,
+        "forecast_revenue_cents": 266092463,
+        "profit_cents": -24769459,
+        "margin": -0.09308590976513303,
+        "cash_need_cents": 290861922,
+        "fixed_and_training_cents": 9970000,
+        "completion_dates": {
+          "p10": null,
+          "p50": null,
+          "p90": null
+        },
+        "unfunded_completion_fraction": 1.0
+      },
+      "mismatches": {},
+      "saved_run_matches": true
+    },
+    {
+      "name": "no-variable-cost",
+      "expected": {
+        "capacity_attempts": 42215,
+        "expected_accepted": 35849,
+        "expected_backlog": 14151,
+        "projected_attempts": 42164,
+        "deadline_probability": 0.0,
+        "forecast_cost_cents": 0,
+        "forecast_revenue_cents": 107548008,
+        "profit_cents": 107548008,
+        "margin": 1.0,
+        "cash_need_cents": 0,
+        "fixed_and_training_cents": 0,
+        "completion_dates": {
+          "p10": "2027-02-08",
+          "p50": "2027-02-16",
+          "p90": "2027-02-25"
+        },
+        "unfunded_completion_fraction": 0.0
+      },
+      "actual": {
+        "capacity_attempts": 42215,
+        "expected_accepted": 35849,
+        "expected_backlog": 14151,
+        "projected_attempts": 42164,
+        "deadline_probability": 0.0,
+        "forecast_cost_cents": 0,
+        "forecast_revenue_cents": 107548008,
+        "profit_cents": 107548008,
+        "margin": 1.0,
+        "cash_need_cents": 0,
+        "fixed_and_training_cents": 0,
+        "completion_dates": {
+          "p10": "2027-02-08",
+          "p50": "2027-02-16",
+          "p90": "2027-02-25"
+        },
+        "unfunded_completion_fraction": 0.0
+      },
+      "mismatches": {},
+      "saved_run_matches": null
+    },
+    {
+      "name": "zero-reviewers",
+      "expected": {
+        "capacity_attempts": 0,
+        "expected_accepted": 0,
+        "expected_backlog": 50000,
+        "projected_attempts": 0,
+        "deadline_probability": 0.0,
+        "forecast_cost_cents": 9708800,
+        "forecast_revenue_cents": 0,
+        "profit_cents": -9708800,
+        "margin": null,
+        "cash_need_cents": 9708800,
+        "fixed_and_training_cents": 5708800,
+        "completion_dates": {
+          "p10": null,
+          "p50": null,
+          "p90": null
+        },
+        "unfunded_completion_fraction": 1.0
+      },
+      "actual": {
+        "capacity_attempts": 0,
+        "expected_accepted": 0,
+        "expected_backlog": 50000,
+        "projected_attempts": 0,
+        "deadline_probability": 0.0,
+        "forecast_cost_cents": 9708800,
+        "forecast_revenue_cents": 0,
+        "profit_cents": -9708800,
+        "margin": null,
+        "cash_need_cents": 9708800,
+        "fixed_and_training_cents": 5708800,
+        "completion_dates": {
+          "p10": null,
+          "p50": null,
+          "p90": null
+        },
+        "unfunded_completion_fraction": 1.0
+      },
+      "mismatches": {},
+      "saved_run_matches": null
+    },
+    {
+      "name": "no-specialists",
+      "expected": {
+        "capacity_attempts": 0,
+        "expected_accepted": 0,
+        "expected_backlog": 50000,
+        "projected_attempts": 0,
+        "deadline_probability": 0.0,
+        "forecast_cost_cents": 10259600,
+        "forecast_revenue_cents": 0,
+        "profit_cents": -10259600,
+        "margin": null,
+        "cash_need_cents": 10259600,
+        "fixed_and_training_cents": 6259600,
+        "completion_dates": {
+          "p10": null,
+          "p50": null,
+          "p90": null
+        },
+        "unfunded_completion_fraction": 1.0
+      },
+      "actual": {
+        "capacity_attempts": 0,
+        "expected_accepted": 0,
+        "expected_backlog": 50000,
+        "projected_attempts": 0,
+        "deadline_probability": 0.0,
+        "forecast_cost_cents": 10259600,
+        "forecast_revenue_cents": 0,
+        "profit_cents": -10259600,
+        "margin": null,
+        "cash_need_cents": 10259600,
+        "fixed_and_training_cents": 6259600,
+        "completion_dates": {
+          "p10": null,
+          "p50": null,
+          "p90": null
+        },
+        "unfunded_completion_fraction": 1.0
+      },
+      "mismatches": {},
+      "saved_run_matches": null
+    },
+    {
+      "name": "full-yield",
+      "expected": {
+        "capacity_attempts": 42215,
+        "expected_accepted": 42150,
+        "expected_backlog": 7850,
+        "projected_attempts": 42164,
+        "deadline_probability": 0.008,
+        "forecast_cost_cents": 81110963,
+        "forecast_revenue_cents": 126452466,
+        "profit_cents": 45341503,
+        "margin": 0.3585655893812304,
+        "cash_need_cents": 81110963,
+        "fixed_and_training_cents": 6259600,
+        "completion_dates": {
+          "p10": "2027-01-28",
+          "p50": "2027-02-04",
+          "p90": "2027-02-11"
+        },
+        "unfunded_completion_fraction": 0.0
+      },
+      "actual": {
+        "capacity_attempts": 42215,
+        "expected_accepted": 42150,
+        "expected_backlog": 7850,
+        "projected_attempts": 42164,
+        "deadline_probability": 0.008,
+        "forecast_cost_cents": 81110963,
+        "forecast_revenue_cents": 126452466,
+        "profit_cents": 45341503,
+        "margin": 0.3585655893812304,
+        "cash_need_cents": 81110963,
+        "fixed_and_training_cents": 6259600,
+        "completion_dates": {
+          "p10": "2027-01-28",
+          "p50": "2027-02-04",
+          "p90": "2027-02-11"
+        },
+        "unfunded_completion_fraction": 0.0
+      },
+      "mismatches": {},
+      "saved_run_matches": null
+    },
+    {
+      "name": "over-budget-overhead",
+      "expected": {
+        "capacity_attempts": 0,
+        "expected_accepted": 0,
+        "expected_backlog": 50000,
+        "projected_attempts": 0,
+        "deadline_probability": 0.0,
+        "forecast_cost_cents": 10259600,
+        "forecast_revenue_cents": 0,
+        "profit_cents": -10259600,
+        "margin": null,
+        "cash_need_cents": 10259600,
+        "fixed_and_training_cents": 6259600,
+        "completion_dates": {
+          "p10": null,
+          "p50": null,
+          "p90": null
+        },
+        "unfunded_completion_fraction": 1.0
+      },
+      "actual": {
+        "capacity_attempts": 0,
+        "expected_accepted": 0,
+        "expected_backlog": 50000,
+        "projected_attempts": 0,
+        "deadline_probability": 0.0,
+        "forecast_cost_cents": 10259600,
+        "forecast_revenue_cents": 0,
+        "profit_cents": -10259600,
+        "margin": null,
+        "cash_need_cents": 10259600,
+        "fixed_and_training_cents": 6259600,
+        "completion_dates": {
+          "p10": null,
+          "p50": null,
+          "p90": null
+        },
+        "unfunded_completion_fraction": 1.0
+      },
+      "mismatches": {},
+      "saved_run_matches": null
+    },
+    {
+      "name": "generous-cash",
+      "expected": {
+        "capacity_attempts": 42215,
+        "expected_accepted": 35849,
+        "expected_backlog": 14151,
+        "projected_attempts": 42164,
+        "deadline_probability": 0.0,
+        "forecast_cost_cents": 81961303,
+        "forecast_revenue_cents": 107548008,
+        "profit_cents": 25586705,
+        "margin": 0.23790961335146255,
+        "cash_need_cents": 81961303,
+        "fixed_and_training_cents": 6259600,
+        "completion_dates": {
+          "p10": "2027-02-08",
+          "p50": "2027-02-16",
+          "p90": "2027-02-25"
+        },
+        "unfunded_completion_fraction": 0.0
+      },
+      "actual": {
+        "capacity_attempts": 42215,
+        "expected_accepted": 35849,
+        "expected_backlog": 14151,
+        "projected_attempts": 42164,
+        "deadline_probability": 0.0,
+        "forecast_cost_cents": 81961303,
+        "forecast_revenue_cents": 107548008,
+        "profit_cents": 25586705,
+        "margin": 0.23790961335146255,
+        "cash_need_cents": 81961303,
+        "fixed_and_training_cents": 6259600,
+        "completion_dates": {
+          "p10": "2027-02-08",
+          "p50": "2027-02-16",
+          "p90": "2027-02-25"
+        },
+        "unfunded_completion_fraction": 0.0
+      },
+      "mismatches": {},
+      "saved_run_matches": null
+    }
+  ],
+  "capacity_known_answer": {
+    "expected": [
+      58824,
+      123,
+      142
+    ],
+    "actual": {
+      "required_attempts": 58824,
+      "contributors": 123,
+      "buffered_contributors": 142
+    }
+  },
+  "holdout": {
+    "northstar": {
+      "status": "insufficient data",
+      "eligible_days": 26
+    },
+    "compared_project": 2,
+    "reported": {
+      "status": "measured",
+      "cutoff": "2026-10-27",
+      "holdout_days": 28,
+      "weekday_mae": 59.732142857142854,
+      "naive_mae": 51.96428571428571,
+      "unit": "distinct first resolved acceptances per calendar day"
+    },
+    "expected_resolved_weekday_mae": 59.732142857142854,
+    "expected_resolved_flat_mae": 51.964285714285715
+  },
+  "transactions": {
+    "first_pass": {
+      "before_first_vote": 137,
+      "after_first_acceptance": 138,
+      "after_client_rejection": 138,
+      "expected_after_rejection": 138
+    },
+    "hourly_or_piece": {
+      "agreement": "hourly",
+      "effective_rate_cents": 3472,
+      "active_minutes": 30,
+      "expected_cents": 1736,
+      "posted_cents": 1736
+    },
+    "dissent": {
+      "before": 29,
+      "after_dissent": 29,
+      "after_no_rework_expert_accept": 29,
+      "expected": 29
+    },
+    "expense_retry": {
+      "same_request_ids": [
+        1,
+        1
+      ],
+      "posted_delta_cents": 2731,
+      "expected_delta_cents": 2731,
+      "restored_after_reversal": true
+    },
+    "invoice": {
+      "lines": 100,
+      "line_total_cents": 300000,
+      "face_cents": 300000,
+      "settled_cents": 300000,
+      "duplicate_settle_status": 409
+    },
+    "future_post": {
+      "before_cost": 367188,
+      "after_future_post": 367188,
+      "clock": "2026-12-01T00:00:00Z",
+      "expected_delta_cents": 0,
+      "observed_delta_cents": 0
+    }
+  },
+  "settlement": {
+    "payment_cents": 100602656,
+    "payments": 100000,
+    "allocated_cents": 100602656,
+    "lines": 106244,
+    "distinct_allocated_payments": 100000,
+    "distinct_lines": 106244,
+    "wrong_payees": 0
+  }
+}

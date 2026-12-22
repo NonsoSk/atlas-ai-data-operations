@@ -1,0 +1,37 @@
+{
+  "compose": "Docker Compose version v5.8.1",
+  "services": [
+    {
+      "Service": "atlas",
+      "State": "running",
+      "Health": "starting",
+      "ExitCode": 0
+    },
+    {
+      "Service": "registry",
+      "State": "running",
+      "Health": "healthy",
+      "ExitCode": 0
+    }
+  ],
+  "registry_overlay": true,
+  "checks": {
+    "health": "ready",
+    "local_demo": false,
+    "role_picker_http": 403,
+    "password_login": 200,
+    "saved_filter": 200,
+    "release_before": {
+      "status": 200,
+      "sha256": "619bc64d2331e0fa2d1597f138a7a8115945dc30fcb5ce8c2337f3fa14a21176"
+    },
+    "session_after_restart": 200,
+    "view_after_restart": true,
+    "release_after": {
+      "status": 200,
+      "sha256": "619bc64d2331e0fa2d1597f138a7a8115945dc30fcb5ce8c2337f3fa14a21176"
+    }
+  },
+  "registry_rows": 1,
+  "passed": true
+}

@@ -1,0 +1,13 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "passed": true,
+  "transport": "Uvicorn HTTP over private TCP loopback, SQLAlchemy PostgreSQL release registry",
+  "authorized_first_read": 200,
+  "restart_registry_only_read": 200,
+  "other_tenant": 404,
+  "copied_generation_identity_conflict": 409,
+  "withdrawn_consent": 409,
+  "package_bytes": 5559,
+  "sha256": "52c6d31a881306686e52947154c6eef75bc90cc750529ec8dc7c829c88e0f108",
+  "verified_zip_members": true
+}

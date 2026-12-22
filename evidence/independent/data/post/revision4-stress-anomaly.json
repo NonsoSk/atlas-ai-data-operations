@@ -1,0 +1,46 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "method": "Offline complete-population scan; flag a missing source, then compare to restricted injected correctness. No model fitting.",
+  "generator": {
+    "clearance_days": 0,
+    "defect_rate": 0.085,
+    "end_date": "2026-11-30",
+    "generator_version": 4,
+    "locale": "en",
+    "profile": "stress",
+    "seed": 42,
+    "time_sigma": 0.42,
+    "volume": 1000000
+  },
+  "population": 1000000,
+  "missing_source": 47853,
+  "confusion": {
+    "true_positive": 36291,
+    "false_positive": 11562,
+    "false_negative": 70041,
+    "true_negative": 882106
+  },
+  "precision": 0.758385054228575,
+  "recall": 0.34129895045705905,
+  "long_handling_comparison": {
+    "threshold_minutes": 60,
+    "attempts": 4666,
+    "synthetically_correct": 4047
+  },
+  "independent_sample": {
+    "seed": 713,
+    "design": "Simple random sample of attempt IDs without replacement. Separate from release eligibility.",
+    "n": 1000,
+    "observed_defects": 110,
+    "fraction": 0.11,
+    "wilson_two_sided_95": [
+      0.09207937267185709,
+      0.1309054989468759
+    ]
+  },
+  "elapsed_seconds": 0.851,
+  "peak_rss_bytes": 38633472,
+  "python": "3.14.8",
+  "sqlite": "3.50.4",
+  "limits": "Synthetic correctness and source completeness differ. Slow handling alone is not an adverse decision criterion. No real-world model performance or production savings is inferred."
+}

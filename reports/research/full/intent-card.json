@@ -1,0 +1,90 @@
+{
+  "label": "Synthetic data • Portfolio simulation",
+  "language": "synthetic English only",
+  "speakers": {
+    "train": 30,
+    "validation": 6,
+    "test": 6
+  },
+  "samples": {
+    "train": 120,
+    "validation": 24,
+    "test": 24
+  },
+  "regularization": 0.3,
+  "classes": [
+    "order_tracking",
+    "payment_status",
+    "reschedule",
+    "withdraw_consent"
+  ],
+  "test_accuracy": 1.0,
+  "report": {
+    "order_tracking": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "payment_status": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "reschedule": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "withdraw_consent": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    }
+  },
+  "confusion": [
+    [
+      6,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      6,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      6
+    ]
+  ],
+  "errors": [],
+  "limits": "Scripted textual patterns repeat across synthetic speakers. This benchmark measures prototype recognition only. No authentic Ehugbo material, speech recognition or native verification.",
+  "speech_adapter": "disabled unless a local transcriber is injected"
+}

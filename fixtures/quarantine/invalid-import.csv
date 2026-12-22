@@ -1,0 +1,9 @@
+id,project_id,unit,currency,created_at,submitted_at,label
+duplicate,1,hours,USD,2026-11-10,2026-11-11,accept
+duplicate,1,hours,USD,2026-11-10,2026-11-11,return
+,1,hours,USD,2026-11-10,2026-11-11,accept
+" duplicate ",1,hours,USD,2026-11-10,2026-11-11,accept
+bad-fk,900000000,hours,USD,2026-11-10,2026-11-11,accept
+bad-unit,1,buckets,USD,2026-11-10,2026-11-11,accept
+bad-money,1,hours,ZZZ,2026-11-10,2026-11-11,accept
+inversion,1,hours,USD,2026-11-11,2026-11-10,accept

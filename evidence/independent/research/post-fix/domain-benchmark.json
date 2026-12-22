@@ -1,0 +1,171 @@
+{
+  "archive_sha256": "51d4dc4663038498da91e3c5dcdfeb8939f567df7d4d33dcf069457010e61b94",
+  "counts": {
+    "domain_workflow_inputs": 1000,
+    "recorded_runs": 2000,
+    "changed_input_families": 50,
+    "changed_input_passes": 50
+  },
+  "domains": {
+    "Financial analysis": 100,
+    "Data science": 100,
+    "Excel automation": 100,
+    "SQL": 100,
+    "Document creation": 100,
+    "Business research": 100,
+    "Web navigation": 100,
+    "Software development": 100,
+    "Statistics": 100,
+    "Project management": 100
+  },
+  "operators": {
+    "sum": 200,
+    "min": 200,
+    "max": 200,
+    "count": 200,
+    "mean": 200
+  },
+  "output_formats": {
+    "analysis.csv": 570,
+    "result.xlsx": 190,
+    "result.json": 190,
+    "memo.md": 380,
+    "selection.html": 190,
+    "policy.json": 190,
+    "schedule.json": 190
+  },
+  "unique_row_schemas": [
+    [
+      "active",
+      "id",
+      "value"
+    ]
+  ],
+  "families": {
+    "development": [
+      "Business research/min",
+      "Business research/sum",
+      "Data science/min",
+      "Data science/sum",
+      "Document creation/min",
+      "Document creation/sum",
+      "Excel automation/min",
+      "Excel automation/sum",
+      "Financial analysis/min",
+      "Financial analysis/sum",
+      "Project management/min",
+      "Project management/sum",
+      "SQL/min",
+      "SQL/sum",
+      "Software development/min",
+      "Software development/sum",
+      "Statistics/min",
+      "Statistics/sum",
+      "Web navigation/min",
+      "Web navigation/sum"
+    ],
+    "validation": [
+      "Business research/max",
+      "Data science/max",
+      "Document creation/max",
+      "Excel automation/max",
+      "Financial analysis/max",
+      "Project management/max",
+      "SQL/max",
+      "Software development/max",
+      "Statistics/max",
+      "Web navigation/max"
+    ],
+    "test": [
+      "Business research/count",
+      "Business research/mean",
+      "Data science/count",
+      "Data science/mean",
+      "Document creation/count",
+      "Document creation/mean",
+      "Excel automation/count",
+      "Excel automation/mean",
+      "Financial analysis/count",
+      "Financial analysis/mean",
+      "Project management/count",
+      "Project management/mean",
+      "SQL/count",
+      "SQL/mean",
+      "Software development/count",
+      "Software development/mean",
+      "Statistics/count",
+      "Statistics/mean",
+      "Web navigation/count",
+      "Web navigation/mean"
+    ]
+  },
+  "independent_outcomes": {
+    "careful": {
+      "passes": 1000,
+      "runs": 1000
+    },
+    "shortcut": {
+      "passes": 300,
+      "runs": 1000
+    }
+  },
+  "challenges": {
+    "wrong_claim": {
+      "n": 1000,
+      "application_accept": 0,
+      "independent_accept": 0
+    },
+    "missing_save": {
+      "n": 1000,
+      "application_accept": 0,
+      "independent_accept": 0
+    },
+    "different_source_provenance": {
+      "n": 1000,
+      "application_accept": 0,
+      "independent_accept": 0
+    },
+    "incomplete_domain_task": {
+      "n": 1000,
+      "application_accept": 0,
+      "independent_accept": 0
+    },
+    "equivalent_absolute_range": {
+      "n": 100,
+      "application_accept": 100,
+      "independent_accept": 100
+    }
+  },
+  "alternate_examples": [
+    {
+      "case": 1,
+      "metric": "sum",
+      "new_expected": 1622,
+      "claim": 1622
+    },
+    {
+      "case": 21,
+      "metric": "min",
+      "new_expected": 34,
+      "claim": 34
+    },
+    {
+      "case": 41,
+      "metric": "max",
+      "new_expected": 1000,
+      "claim": 1000
+    },
+    {
+      "case": 61,
+      "metric": "count",
+      "new_expected": 7,
+      "claim": 7
+    },
+    {
+      "case": 81,
+      "metric": "mean",
+      "new_expected": 579.1666666666666,
+      "claim": 579.166667
+    }
+  ]
+}

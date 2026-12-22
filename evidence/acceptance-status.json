@@ -1,0 +1,2995 @@
+{
+  "label": "Synthetic data • Portfolio simulation",
+  "specification": "Atlas-Codex-Master-Prompt.md",
+  "specification_sha256": "ac5929611541f3a6ec0d02b6aa0ef667d61888d067260c2aa1c9380ad1846dc3",
+  "requirements": 117,
+  "counts": {
+    "Passed": 116,
+    "Failed": 0,
+    "Blocked": 1,
+    "Unverified": 0
+  },
+  "evidence_sha256": {
+    "evidence/world/full-seed-42.json": "e2061215b9dbffc15276c74e5ea0d47eb8abdacd4e0f3374ee887dc22431e630",
+    "evidence/world/full-validation.json": "5b1e204188e3ce140b5c9e3278b5e02a325377f9eb399fd5b4315c3906ffab72",
+    "evidence/world/stress-seed-42.json": "c417720712b9f4e21fe6e38b72370e64f62d0a080b6e3c3d828853ab346a8738",
+    "evidence/world/stress-validation.json": "9ded9e0fa4774ccad0675fcf3a33d8741f2329560cbb731ec13f02dfd6185046",
+    "evidence/world/full-list-routes.json": "d83761de9589c004639f8c65e59080546d0b9ee4c176fac7dbf58406306d3818",
+    "evidence/world/full-tcp.json": "a07c85b19830028c585509ad87f71f3439a0f883fb429418f87723c38bf72fce",
+    "evidence/world/full-tcp-current.json": "b1d9aac30d797827891ed6442552281f5ac07dffcbcaa0d14ef19c3c3db28ea7",
+    "evidence/world/full-tcp-after-fix.json": "1f5269d19327ab5b8271ed52881d369c65b8123515c9f2c5f0464126b206cc44",
+    "evidence/world/chronological-full-seed-42.json": "0c81664c1be07c7c731d6d7ae25e7ad3065d09b1c14c20d2d91723abebdcb5c5",
+    "evidence/world/chronological-full-validation.json": "385115e4ab38bb6c0185326f6d4c30dd94515bca632a46625f1d13c2f53f3699",
+    "evidence/world/chronological-full-http.json": "ca1390f2a9cc16a883046190fd4adc5c9eb778c04a13f01a68402c975b8bcd78",
+    "evidence/world/chronological-full-lists.json": "a83f342bc16993cc46b11456fd48a53089ebad1ae3e34c37452cfe3530ff7408",
+    "evidence/browser/dashboard-drill.json": "5bfbb227209b6e650b3004f761c15482221c4c8a8912774df9bf8a69d161681b",
+    "evidence/browser/utilities.json": "a14edbc5896054beef58d9094a61956b2c49f2a46018a32747c2986f197a9d99",
+    "evidence/world/postgres-release-registry.json": "fe2f8837c5f4d55051df70a32034761f59a1beef6bbf73a7885cbddaa663c82d",
+    "evidence/world/postgres-release-http.json": "02a076ae7f2fba299f37ba7cd60c954204cce333d76de9844e25eda18eda3129",
+    "evidence/browser/primary-actions.json": "c314a3d9422c436ec67a4a1172a58eb663527619643ba1a6e562e3efa5b8d7dd",
+    "evidence/operation-actions.json": "0f7902c64e9f405d0001f486a6116b1c940905c72503a97214015c418c44d2f1"
+  },
+  "rows": [
+    {
+      "id": "AT-01-01",
+      "priority": "P1",
+      "section": "01",
+      "heading": "01 · Your assignment",
+      "source_line": 5,
+      "requirement": "You are Codex acting as the lead engineer, data scientist, AI evaluation specialist, product designer, QA engineer and Strategic Project Lead for Atlas. Build and verify the working product in the current workspace. Execute this document as the project brief. A plan, scaffold, design prototype or collection of scripts alone is incomplete.",
+      "implementation": [
+        "atlas/operations.py",
+        "web/src/main.tsx",
+        "atlas/research/__init__.py"
+      ],
+      "verification": [
+        "scripts/browser.mjs",
+        "tests/test_planning_worker.py"
+      ],
+      "evidence": [
+        "evidence/browser/interaction.json",
+        "evidence/browser/restart.json",
+        "evidence/world/full-seed-42.json",
+        "reports/research/full/model-card.json"
+      ],
+      "dependencies": "Original brief, empty starting workspace and local resources.",
+      "status": "Passed",
+      "observation": "Verified product spans persisted operations, model evaluation, measured reports and a working role-based console."
+    },
+    {
+      "id": "AT-01-02",
+      "priority": "P1",
+      "section": "01",
+      "heading": "01 · Your assignment",
+      "source_line": 7,
+      "requirement": "The owner is Emmanuel Hyacinth Ibe. This is an independent portfolio project for technical AI operations roles. A research client must be able to specify a dataset, a lead must turn that brief into an executable plan, distributed experts must create and review work, and the client must receive and evaluate a traceable release. An interviewer should be able to follow a bad record from an executive metric back to its evidence, see who fixed it, and verify the corrected delivery and financial impact.",
+      "implementation": [
+        "atlas/op_seed.py",
+        "atlas/project_flows.py",
+        "atlas/releases.py",
+        "atlas/finance_tools.py"
+      ],
+      "verification": [
+        "tests/test_ops_workflows.py",
+        "scripts/reconcile_pilot.py"
+      ],
+      "evidence": [
+        "evidence/browser/interaction.json",
+        "evidence/browser/financial-impact.json",
+        "evidence/browser/consumer.json"
+      ],
+      "dependencies": "Original brief, empty starting workspace and local resources.",
+      "status": "Passed",
+      "observation": "The signed-credit example connects a defect, two attempts, human decisions, a corrected delivery and its measured simulated ledger impact."
+    },
+    {
+      "id": "AT-01-03",
+      "priority": "P1",
+      "section": "01",
+      "heading": "01 · Your assignment",
+      "source_line": 9,
+      "requirement": "Use invented organizations, people, contracts and content. Label the demo, reports, screenshots and case studies “Synthetic data • Portfolio simulation”. Never imply employment, endorsement, genuine customers, actual payments, authentic native-speaker validation or real model performance from simulated events. Do not use proprietary employer materials. Distinguish implemented features, measured test results, modeled outcomes and proposed extensions.",
+      "implementation": [
+        "atlas/op_seed.py",
+        "atlas/world.py",
+        "atlas/reporting.py",
+        "scripts/handover.py"
+      ],
+      "verification": [
+        "docs/acceptance-audit.md",
+        "scripts/verify_links.py"
+      ],
+      "evidence": [
+        "docs/portfolio/case-studies.md",
+        "reports/screenshots/overview-1440.png",
+        "reports/corrected-pilot/executive-report.pdf",
+        "docs/research/methods.md"
+      ],
+      "dependencies": "Original brief, empty starting workspace and local resources.",
+      "status": "Passed",
+      "observation": "Demo identities and contracts are fictional. Screenshots and report covers label the simulation. Results distinguish synthetic observations, measured runtimes and conditional forecasts."
+    },
+    {
+      "id": "AT-01-04",
+      "priority": "P1",
+      "section": "01",
+      "heading": "Operating instructions",
+      "source_line": 13,
+      "requirement": "1. Inspect repository instructions, existing work, git status, available runtimes, storage, RAM and database options. Preserve unrelated work. If the workspace is empty, initialize a clean project. Use the existing package manager when compatible. Keep a versioned copy of this brief in docs.",
+      "implementation": [
+        "atlasctl.py",
+        "atlas/runtime.py"
+      ],
+      "verification": [
+        "scripts/clean_install.py"
+      ],
+      "evidence": [
+        "PROGRESS.md",
+        "evidence/world/environment.json",
+        "docs/decisions.md"
+      ],
+      "dependencies": "Original brief, empty starting workspace and local resources.",
+      "status": "Passed",
+      "observation": "The initial workspace contained the brief. The journal records runtime, resources, Git initialization and a versioned copy."
+    },
+    {
+      "id": "AT-01-05",
+      "priority": "P1",
+      "section": "01",
+      "heading": "Operating instructions",
+      "source_line": 14,
+      "requirement": "2. Work autonomously. Choose sensible defaults, document assumptions and proceed. Ask only for decisions that materially block an authorized action. Keep working on independent features. Use local open-source components. No paid services, external messages, public uploads, real payroll, live model calls or cloud resource creation without explicit authorization. Do not require API keys for the baseline experience.",
+      "implementation": [
+        "atlas/runtime.py",
+        "atlas/server.py",
+        "atlas/research/__init__.py"
+      ],
+      "verification": [
+        "scripts/clean_install.py",
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "docs/decisions.md",
+        "evidence/clean-install.json",
+        "docs/research/methods.md"
+      ],
+      "dependencies": "Original brief, empty starting workspace and local resources.",
+      "status": "Passed",
+      "observation": "The verified native baseline uses local assets and offline agents with generated credentials. External publication and paid providers have no role in the recorded tests."
+    },
+    {
+      "id": "AT-01-06",
+      "priority": "P1",
+      "section": "01",
+      "heading": "Operating instructions",
+      "source_line": 15,
+      "requirement": "3. Create PROGRESS.md, docs/decisions.md and docs/acceptance-matrix.md immediately. Assign every requirement below an ID, priority, implementation path, automated or manual test, evidence path and status. Identify dependencies and risks. Checkpoint after every milestone with commands run, failures, fixes and the next executable task. Continue through all milestones without waiting for approval after each. If interrupted, resume from verified state and inspect code before repeating work.",
+      "implementation": [
+        "PROGRESS.md",
+        "docs/decisions.md",
+        "scripts/acceptance.py"
+      ],
+      "verification": [
+        "scripts/acceptance.py",
+        "scripts/verify_links.py"
+      ],
+      "evidence": [
+        "PROGRESS.md",
+        "docs/acceptance-matrix.md"
+      ],
+      "dependencies": "Original brief, empty starting workspace and local resources.",
+      "status": "Passed",
+      "observation": "The journal, technical decisions and source-order register record work, failures, remedies, dependencies and resumption instructions."
+    },
+    {
+      "id": "AT-01-07",
+      "priority": "P1",
+      "section": "01",
+      "heading": "Operating instructions",
+      "source_line": 16,
+      "requirement": "4. Deliver thin working paths before expanding features. Use one shared domain model. Keep all five components independently demonstrable with their own tests, data slices and case studies. Do not defer required features to a roadmap. Where execution is genuinely blocked, implement the code and reproducible verification steps, label the gap accurately and continue. Never mark an unrun test as passed.",
+      "implementation": [
+        "atlas/operations.py",
+        "atlas/research/__init__.py",
+        "atlas/world.py"
+      ],
+      "verification": [
+        "tests/test_ops_workflows.py",
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "docs/portfolio/case-studies.md",
+        "evidence/browser/interaction.json",
+        "evidence/research/browser.json"
+      ],
+      "dependencies": "Original brief, empty starting workspace and local resources.",
+      "status": "Passed",
+      "observation": "Five component studies link working data, tests and demonstrations. The journal separates historical fixture limits from execution evidence."
+    },
+    {
+      "id": "AT-01-08",
+      "priority": "P1",
+      "section": "01",
+      "heading": "Operating instructions",
+      "source_line": 17,
+      "requirement": "5. Use actual persistence and computations everywhere. Every visible control must work or explicitly explain a legitimate prerequisite. No decorative toggles, empty navigation, static KPI values, placeholder pages, fake success messages or buttons that only change local state.",
+      "implementation": [
+        "web/src/main.tsx",
+        "web/src/Modules.tsx",
+        "atlas/operations.py"
+      ],
+      "verification": [
+        "scripts/primary-action-browser.mjs",
+        "scripts/browser.mjs",
+        "scripts/utility-browser.mjs"
+      ],
+      "evidence": [
+        "evidence/browser/primary-actions.json",
+        "evidence/browser/utilities.json",
+        "evidence/browser/dashboard-drill.json",
+        "evidence/operation-actions.json",
+        "evidence/browser/accessibility.json"
+      ],
+      "dependencies": "Original brief, empty starting workspace and local resources.",
+      "status": "Passed",
+      "observation": "Chromium covered all 57 registered mutation controls across three suites and tested 11 shared utility groups. Persisted records, signed downloads, scoped links, actual table sort and paging, retry after an injected failure and four viewport drawers had observed outcomes. These measurements cover the documented local browser and demo role combinations."
+    },
+    {
+      "id": "AT-02-01",
+      "priority": "P1",
+      "section": "02",
+      "heading": "02 · Product demonstration and acceptance story",
+      "source_line": 21,
+      "requirement": "Seed a fictional flagship engagement called “Northstar Office Agent” with an interactive client brief. The buyer wants an agent that can reconcile invoices, query databases, analyze spreadsheets and produce decision reports. The engagement requires 50,000 distinct accepted demonstrations in 8 weeks across 15 domains with 98% minimum audited task accuracy. Define quotas, file types, tool allowlists, prohibited shortcuts, handling of missing evidence and the statistical release rule in a versioned contract. This target is a planning constraint. The simulated backlog may reveal a shortfall.",
+      "implementation": [
+        "atlas/op_seed.py",
+        "atlas/briefs.py",
+        "atlas/release_policy.py"
+      ],
+      "verification": [
+        "tests/test_briefs.py",
+        "tests/test_ops_workflows.py"
+      ],
+      "evidence": [
+        "docs/leadership/northstar.md",
+        "docs/northstar-demo.md",
+        "evidence/browser/interaction.json"
+      ],
+      "dependencies": "Seeded Northstar namespace, role-specific sessions and a frozen operating clock.",
+      "status": "Passed",
+      "observation": "The versioned Northstar brief specifies 50,000 distinct items, fifteen domains, eight weeks, permitted tools and evidence, with separate pilot and contract quotas."
+    },
+    {
+      "id": "AT-02-02",
+      "priority": "P1",
+      "section": "02",
+      "heading": "02 · Product demonstration and acceptance story",
+      "source_line": 23,
+      "requirement": "Start the primary demo mid-project. Seed an ambiguous brief, an agreed version, completed batches, an upcoming milestone, pending tasks, a disputed review, a schema change and one batch on hold. Include a guided path from every dashboard alert to the underlying work. Provide a resettable isolated demo copy so actions never damage the original fixture.",
+      "implementation": [
+        "atlas/runtime.py",
+        "atlas/op_seed.py",
+        "atlas/op_views.py",
+        "web/src/Dashboard.tsx"
+      ],
+      "verification": [
+        "tests/test_ops_workflows.py",
+        "scripts/browser.mjs"
+      ],
+      "evidence": [
+        "evidence/browser/interaction.json",
+        "evidence/browser/restart.json",
+        "docs/northstar-demo.md"
+      ],
+      "dependencies": "Seeded Northstar namespace, role-specific sessions and a frozen operating clock.",
+      "status": "Passed",
+      "observation": "The disposable mid-project namespace contains the two briefs, upcoming milestone, dispute, held cohort and frozen release examples. Alert links resolve to scoped incident records."
+    },
+    {
+      "id": "AT-02-03",
+      "priority": "P1",
+      "section": "02",
+      "heading": "02 · Product demonstration and acceptance story",
+      "source_line": 25,
+      "requirement": "The key scenario must run across multiple authenticated sessions and survive a restart.",
+      "implementation": [
+        "atlas/runtime.py",
+        "atlas/server.py",
+        "atlas/releases.py"
+      ],
+      "verification": [
+        "scripts/browser.mjs"
+      ],
+      "evidence": [
+        "evidence/browser/interaction.json",
+        "evidence/browser/restart.json",
+        "evidence/browser/consumer.json"
+      ],
+      "dependencies": "Seeded Northstar namespace, role-specific sessions and a frozen operating clock.",
+      "status": "Passed",
+      "observation": "Role-specific sessions shared a persistent store. A restarted process served the same signed bytes and client decision."
+    },
+    {
+      "id": "AT-02-04",
+      "priority": "P1",
+      "section": "02",
+      "heading": "02 · Product demonstration and acceptance story",
+      "source_line": 27,
+      "requirement": "1. A client requests a new field for tool evidence. The lead records the downstream use, asks for clarification in the in-app thread, estimates cost and timing, compares immediate rollout with phased release, records a decision and obtains simulated client sign-off.",
+      "implementation": [
+        "atlas/project_flows.py",
+        "atlas/briefs.py"
+      ],
+      "verification": [
+        "tests/test_briefs.py",
+        "scripts/browser.mjs"
+      ],
+      "evidence": [
+        "evidence/browser/interaction.json",
+        "evidence/browser/primary-actions.json"
+      ],
+      "dependencies": "Seeded Northstar namespace, role-specific sessions and a frozen operating clock.",
+      "status": "Passed",
+      "observation": "Authenticated client, lead and client forms record downstream need, thread, alternatives, estimated impact, decision and sign-off."
+    },
+    {
+      "id": "AT-02-05",
+      "priority": "P1",
+      "section": "02",
+      "heading": "02 · Product demonstration and acceptance story",
+      "source_line": 28,
+      "requirement": "2. A project lead versions the schema, guideline and rubric, assigns training and pilots the change on a small cohort. Old tasks keep their original versions until a logged migration.",
+      "implementation": [
+        "atlas/project_flows.py",
+        "atlas/workflows.py"
+      ],
+      "verification": [
+        "tests/test_ops_workflows.py"
+      ],
+      "evidence": [
+        "evidence/operations-tests.txt",
+        "evidence/browser/interaction.json"
+      ],
+      "dependencies": "Approved client change and a qualified pilot cohort.",
+      "status": "Passed",
+      "observation": "Pilot enrollment pins the revised schema, guideline and rubric. Tests require new fields only on applicable work and verify an explicit migration of older work."
+    },
+    {
+      "id": "AT-02-06",
+      "priority": "P1",
+      "section": "02",
+      "heading": "02 · Product demonstration and acceptance story",
+      "source_line": 29,
+      "requirement": "3. A contributor submits a demonstration containing a hidden spreadsheet discrepancy. Automated checks identify a possible defect. A reviewer requests correction with evidence. A second reviewer disagrees on a separate borderline case. An expert adjudicates it against the applicable rubric.",
+      "implementation": [
+        "atlas/workflows.py",
+        "atlas/releases.py"
+      ],
+      "verification": [
+        "tests/test_ops_workflows.py",
+        "scripts/browser.mjs"
+      ],
+      "evidence": [
+        "evidence/browser/interaction.json",
+        "evidence/browser/primary-actions.json",
+        "evidence/operations-tests.txt"
+      ],
+      "dependencies": "Seeded Northstar namespace, role-specific sessions and a frozen operating clock.",
+      "status": "Passed",
+      "observation": "One task omits a signed credit and is returned, corrected and re-reviewed. Another receives opposing blind votes and an independently adjudicated appeal."
+    },
+    {
+      "id": "AT-02-07",
+      "priority": "P1",
+      "section": "02",
+      "heading": "02 · Product demonstration and acceptance story",
+      "source_line": 30,
+      "requirement": "4. The lead discovers a decline concentrated in one cohort and guideline version, inspects examples, pauses affected deliveries, assigns remediation and tracks recovery. Unaffected batches continue. Record who owns each action and when the client receives the next update.",
+      "implementation": [
+        "atlas/world_diagnostics.py",
+        "atlas/project_flows.py",
+        "atlas/planning.py"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "tests/test_ops_workflows.py"
+      ],
+      "evidence": [
+        "evidence/world/full-incident-diagnostics.json",
+        "reports/world/incident-investigation.md",
+        "evidence/browser/primary-actions.json"
+      ],
+      "dependencies": "Seeded Northstar namespace, role-specific sessions and a frozen operating clock.",
+      "status": "Passed",
+      "observation": "Matched cohort/version observations, task examples, containment, owner/deadline and recovery are traceable. Unaffected items remain eligible."
+    },
+    {
+      "id": "AT-02-08",
+      "priority": "P1",
+      "section": "02",
+      "heading": "02 · Product demonstration and acceptance story",
+      "source_line": 31,
+      "requirement": "5. Finance simulates overtime, extra reviewers and a deadline extension. Show capacity, expected accepted volume, cost, margin and delivery probability for each option. Save the selected plan and rationale.",
+      "implementation": [
+        "atlas/research/planning.py",
+        "web/src/Research.tsx",
+        "atlas/finance_tools.py"
+      ],
+      "verification": [
+        "tests/test_research.py",
+        "scripts/build-financial-model.mjs"
+      ],
+      "evidence": [
+        "reports/research/simulations.json",
+        "reports/research/workbook-verification.json",
+        "evidence/research/browser.json"
+      ],
+      "dependencies": "Seeded Northstar namespace, role-specific sessions and a frozen operating clock.",
+      "status": "Passed",
+      "observation": "Saved modeled alternatives and rationales report staffing, reviewer capacity, volume, margin, cost and deadline probability."
+    },
+    {
+      "id": "AT-02-09",
+      "priority": "P1",
+      "section": "02",
+      "heading": "02 · Product demonstration and acceptance story",
+      "source_line": 32,
+      "requirement": "6. After corrections and an independent audit, publish only the eligible records to a versioned sandbox release. The client can download it, reject a subset with reasons, receive a correction and accept the remainder without duplicate billing.",
+      "implementation": [
+        "atlas/releases.py",
+        "atlas/package_writer.py",
+        "atlas/downloads.py"
+      ],
+      "verification": [
+        "tests/test_ops_workflows.py",
+        "scripts/package_consumer.py"
+      ],
+      "evidence": [
+        "evidence/browser/interaction.json",
+        "evidence/browser/consumer.json",
+        "evidence/browser/restart.json",
+        "evidence/operations-tests.txt"
+      ],
+      "dependencies": "Corrected attempt, frozen sample, independent auditor and eligible release.",
+      "status": "Passed",
+      "observation": "Per-item feedback links a replacement attempt and new audit to the original version. Tests reject duplicate recognition and preserve earlier package bytes."
+    },
+    {
+      "id": "AT-02-10",
+      "priority": "P1",
+      "section": "02",
+      "heading": "02 · Product demonstration and acceptance story",
+      "source_line": 33,
+      "requirement": "7. Reconcile the source records, released counts, costs and audit events. Generate an executive report, client update and post-incident review from the same evidence. Provide a second, deliberately failing release that cannot bypass the quality gates.",
+      "implementation": [
+        "atlas/reporting.py",
+        "atlas/releases.py",
+        "atlas/finance_tools.py"
+      ],
+      "verification": [
+        "scripts/reconcile_pilot.py",
+        "tests/test_ops_workflows.py"
+      ],
+      "evidence": [
+        "evidence/browser/financial-impact.json",
+        "reports/corrected-pilot/executive-report.pdf",
+        "reports/corrected-pilot/client-update.md",
+        "reports/corrected-pilot/post-incident-review.md"
+      ],
+      "dependencies": "Seeded Northstar namespace, role-specific sessions and a frozen operating clock.",
+      "status": "Passed",
+      "observation": "Corrected-pilot reports share the reconciled source. The deliberately failing candidate remains ineligible even after a favorable numerical audit."
+    },
+    {
+      "id": "AT-03-01",
+      "priority": "P2",
+      "section": "03",
+      "heading": "03 · Architecture and developer experience",
+      "source_line": 37,
+      "requirement": "Default to a modular monolith. Use React, TypeScript, Vite, a consistent accessible component system, TanStack Query and an accessible chart library. Use FastAPI, Pydantic, SQLAlchemy, Alembic and PostgreSQL. Use Python, pandas or Polars, NumPy, SciPy, scikit-learn, statsmodels where useful, and a maintained optimization library. Use a durable background worker for generation, imports, audits, reports, model training and simulations. Redis is optional. Store artifacts locally behind an interface compatible with object storage. Use Docker Compose, locked dependencies, Pytest, frontend tests and Playwright. Document material substitutions and retain equivalent capabilities.",
+      "implementation": [
+        "atlas/server.py",
+        "atlas/jobs.py",
+        "atlas/storage.py",
+        "atlas/schema_upgrade.py",
+        "atlas/pg_registry.py",
+        "atlas/downloads.py",
+        "docs/architecture.md",
+        "compose.yaml"
+      ],
+      "verification": [
+        "scripts/clean_install.py",
+        "tests/test_postgres_snapshot.py",
+        "tests/test_migrations.py",
+        "tests/test_pg_registry.py",
+        "tests/test_pg_downloads.py",
+        "scripts/verify_pg_registry.py"
+      ],
+      "evidence": [
+        "evidence/clean-install.json",
+        "evidence/world/postgres-full.json",
+        "evidence/world/postgres-release-registry.json",
+        "evidence/world/postgres-release-http.json",
+        "evidence/world/chronological-full-http.json",
+        "docs/decisions.md"
+      ],
+      "dependencies": "Local runtimes, source dependencies and a disposable database namespace.",
+      "status": "Passed",
+      "observation": "The native stack passed clean installation, durable jobs, SQLAlchemy/Alembic migrations and full-profile operation. The normal download service archived and returned signed bytes from PostgreSQL 18.7, including after restart. PostgreSQL analytical transfers also passed. The documented SQLite WAL work queues and authorization store remain the default. Compose is configured; execution awaits a Docker host."
+    },
+    {
+      "id": "AT-03-02",
+      "priority": "P2",
+      "section": "03",
+      "heading": "03 · Architecture and developer experience",
+      "source_line": 39,
+      "requirement": "Organize the repository around web, API, worker, shared contracts, migrations, data generation, analytics, model evaluation, tests, infrastructure, docs and reproducible reports. Keep secrets, generated bulk data, caches and model binaries outside source control. Provide .env.example, dependency licenses, architecture and entity relationship diagrams, OpenAPI docs and examples.",
+      "implementation": [
+        "docs/api.md",
+        "docs/openapi.json",
+        "docs/entity-relationships.md",
+        ".env.example"
+      ],
+      "verification": [
+        "tests/test_finance.py",
+        "scripts/verify_links.py"
+      ],
+      "evidence": [
+        "docs/dependency-licenses.md",
+        "docs/data-dictionary.md",
+        "evidence/clean-install.json"
+      ],
+      "dependencies": "Local runtimes, source dependencies and a disposable database namespace.",
+      "status": "Passed",
+      "observation": "The repository separates backend, web, queue, migrations, research, evidence and infrastructure. Local credentials, caches and bulk namespaces are excluded from source."
+    },
+    {
+      "id": "AT-03-03",
+      "priority": "P2",
+      "section": "03",
+      "heading": "03 · Architecture and developer experience",
+      "source_line": 41,
+      "requirement": "Provide a cross-platform CLI, with equivalent documented commands for Windows PowerShell and Linux/macOS. Make these commands or clear equivalents work from a clean clone.",
+      "implementation": [
+        "atlasctl.py",
+        "atlas/cli.py",
+        "docs/operations.md",
+        ".github/workflows/platforms.yml"
+      ],
+      "verification": [
+        "scripts/clean_install.py"
+      ],
+      "evidence": [
+        "evidence/clean-install.json",
+        "evidence/world/environment.json"
+      ],
+      "dependencies": "Native Windows and Linux execution hosts or CI run receipts.",
+      "status": "Blocked",
+      "observation": "Fresh macOS installation passed. PowerShell/Linux commands and CI jobs exist. Native Windows and Linux clean-run receipts require those execution hosts."
+    },
+    {
+      "id": "AT-03-04",
+      "priority": "P2",
+      "section": "03",
+      "heading": "03 · Architecture and developer experience",
+      "source_line": 43,
+      "requirement": "- doctor — check prerequisites, ports, available disk and memory with fixes.",
+      "implementation": [
+        "atlas/cli.py",
+        "atlasctl.py"
+      ],
+      "verification": [
+        "atlas/cli.py"
+      ],
+      "evidence": [
+        "evidence/world/environment.json",
+        "PROGRESS.md"
+      ],
+      "dependencies": "Local runtimes, source dependencies and a disposable database namespace.",
+      "status": "Passed",
+      "observation": "Doctor inspects ports, disk, memory and available executables. The local environment inspection identifies missing Docker and the native fallback."
+    },
+    {
+      "id": "AT-03-05",
+      "priority": "P2",
+      "section": "03",
+      "heading": "03 · Architecture and developer experience",
+      "source_line": 44,
+      "requirement": "- demo — configure local-only credentials, migrate, seed a small profile, start services, wait for readiness and print the URL and demo access instructions.",
+      "implementation": [
+        "atlas/cli.py",
+        "atlas/runtime.py",
+        "atlas/server.py"
+      ],
+      "verification": [
+        "scripts/clean_install.py",
+        "scripts/browser.mjs"
+      ],
+      "evidence": [
+        "evidence/clean-install.json",
+        "evidence/browser/interaction.json",
+        "evidence/browser/restart.json"
+      ],
+      "dependencies": "Local runtimes, source dependencies and a disposable database namespace.",
+      "status": "Passed",
+      "observation": "Local setup migrates an isolated database, seeds the quick profile, generates credentials, starts loopback service and waits for readiness."
+    },
+    {
+      "id": "AT-03-06",
+      "priority": "P2",
+      "section": "03",
+      "heading": "03 · Architecture and developer experience",
+      "source_line": 45,
+      "requirement": "- seed --profile full --seed 42 — generate and load the full dataset in a separate namespace with progress and restart support.",
+      "implementation": [
+        "atlas/cli.py",
+        "atlas/world.py",
+        "scripts/generate_world.py"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/generate_world.py"
+      ],
+      "evidence": [
+        "evidence/world/full-seed-42.json",
+        "evidence/world/world-tests.xml"
+      ],
+      "dependencies": "Local runtimes, source dependencies and a disposable database namespace.",
+      "status": "Passed",
+      "observation": "Seed 42 full contains 500,000 attempts in its own namespace. Interruption/restart and chunk-independent deterministic content are tested separately."
+    },
+    {
+      "id": "AT-03-07",
+      "priority": "P2",
+      "section": "03",
+      "heading": "03 · Architecture and developer experience",
+      "source_line": 46,
+      "requirement": "- validate, train, benchmark, simulate, test, test-e2e, report, screenshots and verify — run their named functions with meaningful nonzero failure codes.",
+      "implementation": [
+        "atlas/cli.py",
+        "atlas/jobs.py",
+        "atlas/research/__init__.py",
+        "atlas/reporting.py"
+      ],
+      "verification": [
+        "tests/test_runtime.py",
+        "tests/test_research.py",
+        "scripts/browser.mjs"
+      ],
+      "evidence": [
+        "evidence/operation-suite.txt",
+        "evidence/browser/interaction.json",
+        "reports/research/full/model-card.json",
+        "reports/research/benchmark.json",
+        "reports/research/simulations.json"
+      ],
+      "dependencies": "Local runtimes, source dependencies and a disposable database namespace.",
+      "status": "Passed",
+      "observation": "The commands invoke actual validation, model fitting, bounded benchmark execution, Monte Carlo planning, rendering and tests. Preconditions and failed subprocesses propagate errors."
+    },
+    {
+      "id": "AT-03-08",
+      "priority": "P2",
+      "section": "03",
+      "heading": "03 · Architecture and developer experience",
+      "source_line": 47,
+      "requirement": "- reset-demo — reset only a named disposable demo after checking the environment. Never drop an unrelated database.",
+      "implementation": [
+        "atlas/cli.py",
+        "atlas/runtime.py"
+      ],
+      "verification": [
+        "tests/test_runtime.py",
+        "scripts/clean_install.py"
+      ],
+      "evidence": [
+        "evidence/clean-install.json",
+        "PROGRESS.md",
+        "docs/operations.md"
+      ],
+      "dependencies": "Local runtimes, source dependencies and a disposable database namespace.",
+      "status": "Passed",
+      "observation": "Reset validates the named disposable marker and copies the signed local baseline. Arbitrary or escaping namespace names fail validation."
+    },
+    {
+      "id": "AT-03-09",
+      "priority": "P2",
+      "section": "03",
+      "heading": "03 · Architecture and developer experience",
+      "source_line": 48,
+      "requirement": "- backup, restore-test, stop — support reproducible local operation.",
+      "implementation": [
+        "atlas/cli.py",
+        "atlas/runtime.py"
+      ],
+      "verification": [
+        "scripts/clean_install.py",
+        "scripts/browser.mjs"
+      ],
+      "evidence": [
+        "evidence/clean-install.json",
+        "evidence/browser/restart.json",
+        "docs/operations.md"
+      ],
+      "dependencies": "Local runtimes, source dependencies and a disposable database namespace.",
+      "status": "Passed",
+      "observation": "The clean-install receipt includes backup and restore-readback; the browser harness stops and restarts a process on one persistent store."
+    },
+    {
+      "id": "AT-03-10",
+      "priority": "P2",
+      "section": "03",
+      "heading": "03 · Architecture and developer experience",
+      "source_line": 50,
+      "requirement": "Provide a native fallback when Docker is unavailable. Bind the demo to loopback by default. Use migrations, transactions and database constraints for critical invariants. Implement server-side pagination, sorting and filtering, scoped indexes, bulk insert or COPY, streaming export and job progress with cancellation, retries, idempotency and failure details. Store timezone-aware UTC times, show local times and explicit reporting cutoffs, use decimal money or integer minor units and define rounding. Maintain a frozen demo clock for reproducible reports plus an explicit advance-time action. New actions must appear immediately. Separate economic event time from actual system audit time.",
+      "implementation": [
+        "atlas/server.py",
+        "atlas/jobs.py",
+        "atlas/package_writer.py",
+        "atlas/op_common.py"
+      ],
+      "verification": [
+        "tests/test_runtime.py",
+        "tests/test_planning_worker.py",
+        "tests/test_ops_workflows.py"
+      ],
+      "evidence": [
+        "evidence/clean-install.json",
+        "evidence/world/full-tcp.json",
+        "evidence/browser/consumer.json",
+        "evidence/operations-tests.txt"
+      ],
+      "dependencies": "Local runtimes, source dependencies and a disposable database namespace.",
+      "status": "Passed",
+      "observation": "The native path enforces brief and release invariants, bounded queries, bulk loading, chunked downloads, durable jobs and independent economic/system clocks. Queue progress is stage-based."
+    },
+    {
+      "id": "AT-04-01",
+      "priority": "P2",
+      "section": "04",
+      "heading": "04 · Data model and synthetic world",
+      "source_line": 54,
+      "requirement": "Model these entities with primary and foreign keys, ownership, grain, lifecycle, required fields, validation, timestamp rules and retention. Publish the schema, relationships, data dictionary and example records.",
+      "implementation": [
+        "migrations/001_world.sql",
+        "migrations/020_operations.sql",
+        "migrations/060_governance.sql",
+        "docs/schema-v1.json",
+        "scripts/data_lifecycle.py"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "tests/test_briefs.py",
+        "tests/test_stewardship.py"
+      ],
+      "evidence": [
+        "docs/data-dictionary.md",
+        "docs/entity-relationships.md",
+        "docs/data-stewardship.md",
+        "docs/data-lifecycle.json",
+        "fixtures/sample-v1/manifest.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Every migrated table maps to an accountable role, grain, parents, lifecycle and retention rule. The native schema publishes required fields and constraints. Tests check catalog completeness, real session expiry and isolated named reset against a sibling database."
+    },
+    {
+      "id": "AT-04-02",
+      "priority": "P2",
+      "section": "04",
+      "heading": "04 · Data model and synthetic world",
+      "source_line": 56,
+      "requirement": "- Organizations, users, memberships, roles, scopes, teams, skills, qualifications, schedules, rate histories and availability.",
+      "implementation": [
+        "atlas/governance.py",
+        "migrations/060_governance.sql",
+        "atlas/qualifications.py",
+        "migrations/001_world.sql"
+      ],
+      "verification": [
+        "tests/test_briefs.py",
+        "tests/test_ops_workflows.py"
+      ],
+      "evidence": [
+        "docs/data-dictionary.md",
+        "evidence/operations-tests.txt",
+        "evidence/world/full-seed-42.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Organization and dated membership links, teams, roles, skills, effective rates, availability and qualifications are represented. Worker counts use distinct primary identities."
+    },
+    {
+      "id": "AT-04-03",
+      "priority": "P2",
+      "section": "04",
+      "heading": "04 · Data model and synthetic world",
+      "source_line": 57,
+      "requirement": "- Clients, contracts, projects, use cases, statements of work, milestones, sprints, budgets, change requests, sign-offs, quotas, risks and decisions.",
+      "implementation": [
+        "atlas/governance.py",
+        "atlas/briefs.py",
+        "atlas/planning.py",
+        "atlas/project_flows.py"
+      ],
+      "verification": [
+        "tests/test_briefs.py",
+        "tests/test_planning_worker.py"
+      ],
+      "evidence": [
+        "docs/leadership/northstar.md",
+        "docs/data-dictionary.md",
+        "evidence/operation-suite.txt"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Contracts connect projects and organizations to their versioned statements and requirements. Sprints, quotas, dependencies, budgets, risks and sign-offs use persistent scoped records."
+    },
+    {
+      "id": "AT-04-04",
+      "priority": "P2",
+      "section": "04",
+      "heading": "04 · Data model and synthetic world",
+      "source_line": 58,
+      "requirement": "- Domains, task templates, work items, assignments, attempts, submissions, artifacts, trajectory steps, source references, labels and annotations.",
+      "implementation": [
+        "atlas/world.py",
+        "atlas/workflows.py",
+        "migrations/020_operations.sql",
+        "atlas/research/benchmark.py"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "tests/test_annotation_precision.py"
+      ],
+      "evidence": [
+        "evidence/research/annotations.json",
+        "evidence/research/replay-verification.json",
+        "fixtures/sample-v1/manifest.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Work templates, owners, attempts, evidence and annotations have traceable keys. Historical attempts record one tool; controlled benchmark runs supply multi-step trajectories."
+    },
+    {
+      "id": "AT-04-05",
+      "priority": "P2",
+      "section": "04",
+      "heading": "04 · Data model and synthetic world",
+      "source_line": 59,
+      "requirement": "- Guidelines, rubric versions, dimensions, scoring anchors, gold tasks, blind review assignments, decisions, disagreements, appeals, adjudications and audits.",
+      "implementation": [
+        "atlas/governance.py",
+        "atlas/blind_assignments.py",
+        "atlas/workflows.py",
+        "atlas/research/agreement.py",
+        "atlas/qualifications.py"
+      ],
+      "verification": [
+        "tests/test_briefs.py",
+        "tests/test_ops_workflows.py",
+        "tests/test_research.py",
+        "scripts/primary-action-browser.mjs"
+      ],
+      "evidence": [
+        "docs/data-dictionary.md",
+        "evidence/operations-tests.txt",
+        "evidence/browser/primary-actions.json",
+        "evidence/research/browser.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Versioned rubric dimensions and anchors, blinded gold assessments, pre-vote assignments, decisions, disputes, appeals and independent release audits persist. Concurrent reviewers contend for a scoped seat, release and expire it, and link the eventual vote. Chromium exercised reserve and release. Historic seeds preserve their recorded decisions."
+    },
+    {
+      "id": "AT-04-06",
+      "priority": "P2",
+      "section": "04",
+      "heading": "04 · Data model and synthetic world",
+      "source_line": 60,
+      "requirement": "- Validation runs, defect evidence, incident timelines, remediation actions, model versions, risk scores and human dispositions.",
+      "implementation": [
+        "atlas/research/quality.py",
+        "atlas/research/__init__.py",
+        "atlas/project_flows.py"
+      ],
+      "verification": [
+        "tests/test_research.py",
+        "tests/test_ops_workflows.py"
+      ],
+      "evidence": [
+        "reports/research/full/model-card.json",
+        "evidence/world/full-incident-diagnostics.json",
+        "evidence/operations-tests.txt"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Versioned model runs and per-attempt scores link to dispositions, findings, scoped incident histories and corrective actions. Hidden injection labels remain separate."
+    },
+    {
+      "id": "AT-04-07",
+      "priority": "P2",
+      "section": "04",
+      "heading": "04 · Data model and synthetic world",
+      "source_line": 61,
+      "requirement": "- Dataset snapshots, split membership, manifests, releases, release items, client feedback, invoices, credits, payroll accruals, payment transactions and reconciliation entries.",
+      "implementation": [
+        "atlas/snapshots.py",
+        "atlas/releases.py",
+        "atlas/finance_tools.py",
+        "atlas/package_writer.py"
+      ],
+      "verification": [
+        "tests/test_finance.py",
+        "tests/test_ops_workflows.py"
+      ],
+      "evidence": [
+        "evidence/browser/financial-impact.json",
+        "evidence/browser/consumer.json",
+        "evidence/world/full-independent-sql.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Snapshots freeze item/version lineage, client decisions, accounting entries and settlement source keys. Historical deliveries are compact facts; signed packages are produced by the interactive release workflow."
+    },
+    {
+      "id": "AT-04-08",
+      "priority": "P2",
+      "section": "04",
+      "heading": "04 · Data model and synthetic world",
+      "source_line": 62,
+      "requirement": "- Scenario inputs, simulations, model runs, benchmark cases, evaluation results, language samples, permissions, consent status, notifications and audit events.",
+      "implementation": [
+        "atlas/research/__init__.py",
+        "atlas/language_collection.py",
+        "migrations/020_operations.sql",
+        "atlas/jobs.py"
+      ],
+      "verification": [
+        "tests/test_research.py",
+        "tests/test_ops_workflows.py"
+      ],
+      "evidence": [
+        "evidence/research/browser.json",
+        "evidence/browser/language.json",
+        "evidence/browser/primary-actions.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Scenarios, benchmark/model runs, consent, samples, notifications and audit events persist across scoped sessions."
+    },
+    {
+      "id": "AT-04-09",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Reproducible scale",
+      "source_line": 66,
+      "requirement": "Use seed 42 by default, configurable date, volume, locale, defect rates and distribution settings. Provide tiny deterministic test fixtures, a quick demo with at least 5,000 submissions and every critical workflow, and a full profile. Use an 18-month closed reporting window ending 30 November 2026 by default. Use 1 December 2026 as the starting demo clock. Make the dates configurable.",
+      "implementation": [
+        "atlas/world.py",
+        "atlas/runtime.py"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/generate_world.py"
+      ],
+      "evidence": [
+        "evidence/world/demo-seed-42.json",
+        "evidence/world/full-seed-42.json",
+        "evidence/world/stress-seed-42.json",
+        "evidence/world/world-tests.xml"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Four namespaces and configurable seed, cutoff, locale, task-time spread and defect rate are supported. The closed 18-month window and frozen demo clock are recorded in the manifest."
+    },
+    {
+      "id": "AT-04-10",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Reproducible scale",
+      "source_line": 70,
+      "requirement": "| Enterprise clients | 10 |",
+      "implementation": [
+        "atlas/world.py",
+        "migrations/001_world.sql"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/validate_world.py"
+      ],
+      "evidence": [
+        "evidence/world/full-seed-42.json",
+        "evidence/world/full-validation.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Signed seed-42 baseline census: clients = 10. Counts precede interactive changes."
+    },
+    {
+      "id": "AT-04-11",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Reproducible scale",
+      "source_line": 71,
+      "requirement": "| AI data projects | 30 |",
+      "implementation": [
+        "atlas/world.py",
+        "migrations/001_world.sql"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/validate_world.py"
+      ],
+      "evidence": [
+        "evidence/world/full-seed-42.json",
+        "evidence/world/full-validation.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Signed seed-42 baseline census: projects = 30. Counts precede interactive changes."
+    },
+    {
+      "id": "AT-04-12",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Reproducible scale",
+      "source_line": 72,
+      "requirement": "| Contributors | 2,500 |",
+      "implementation": [
+        "atlas/world.py",
+        "migrations/001_world.sql"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/validate_world.py"
+      ],
+      "evidence": [
+        "evidence/world/full-seed-42.json",
+        "evidence/world/full-validation.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Signed seed-42 baseline census: workers_by_role.contributor = 2,500. Counts precede interactive changes."
+    },
+    {
+      "id": "AT-04-13",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Reproducible scale",
+      "source_line": 73,
+      "requirement": "| Reviewers | 250 |",
+      "implementation": [
+        "atlas/world.py",
+        "migrations/001_world.sql"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/validate_world.py"
+      ],
+      "evidence": [
+        "evidence/world/full-seed-42.json",
+        "evidence/world/full-validation.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Signed seed-42 baseline census: workers_by_role.reviewer = 250. Counts precede interactive changes."
+    },
+    {
+      "id": "AT-04-14",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Reproducible scale",
+      "source_line": 74,
+      "requirement": "| Subject-matter experts | 100 |",
+      "implementation": [
+        "atlas/world.py",
+        "migrations/001_world.sql"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/validate_world.py"
+      ],
+      "evidence": [
+        "evidence/world/full-seed-42.json",
+        "evidence/world/full-validation.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Signed seed-42 baseline census: workers_by_role.expert = 100. Counts precede interactive changes."
+    },
+    {
+      "id": "AT-04-15",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Reproducible scale",
+      "source_line": 75,
+      "requirement": "| Project managers | 25 |",
+      "implementation": [
+        "atlas/world.py",
+        "migrations/001_world.sql"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/validate_world.py"
+      ],
+      "evidence": [
+        "evidence/world/full-seed-42.json",
+        "evidence/world/full-validation.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Signed seed-42 baseline census: workers_by_role.lead = 25. Counts precede interactive changes."
+    },
+    {
+      "id": "AT-04-16",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Reproducible scale",
+      "source_line": 76,
+      "requirement": "| Submission attempts, including rework | 500,000 |",
+      "implementation": [
+        "atlas/world.py",
+        "migrations/001_world.sql"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/validate_world.py"
+      ],
+      "evidence": [
+        "evidence/world/full-seed-42.json",
+        "evidence/world/full-validation.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Signed seed-42 baseline census: attempts = 500,000. Counts precede interactive changes."
+    },
+    {
+      "id": "AT-04-17",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Reproducible scale",
+      "source_line": 77,
+      "requirement": "| Completed human review decisions | 350,000 |",
+      "implementation": [
+        "atlas/world.py",
+        "migrations/001_world.sql"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/validate_world.py"
+      ],
+      "evidence": [
+        "evidence/world/full-seed-42.json",
+        "evidence/world/full-validation.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Signed seed-42 baseline census: reviews = 350,000. Counts precede interactive changes."
+    },
+    {
+      "id": "AT-04-18",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Reproducible scale",
+      "source_line": 78,
+      "requirement": "| Simulated payment transactions | 100,000 |",
+      "implementation": [
+        "atlas/world.py",
+        "migrations/001_world.sql"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/validate_world.py"
+      ],
+      "evidence": [
+        "evidence/world/full-seed-42.json",
+        "evidence/world/full-validation.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Signed seed-42 baseline census: payments = 100,000. Counts precede interactive changes."
+    },
+    {
+      "id": "AT-04-19",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Reproducible scale",
+      "source_line": 79,
+      "requirement": "| Professional domains | 20 |",
+      "implementation": [
+        "atlas/world.py",
+        "migrations/001_world.sql"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/validate_world.py"
+      ],
+      "evidence": [
+        "evidence/world/full-seed-42.json",
+        "evidence/world/full-validation.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Signed seed-42 baseline census: domains = 20. Counts precede interactive changes."
+    },
+    {
+      "id": "AT-04-20",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Reproducible scale",
+      "source_line": 80,
+      "requirement": "| Months of history | 18 |",
+      "implementation": [
+        "atlas/world.py",
+        "migrations/001_world.sql"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/validate_world.py"
+      ],
+      "evidence": [
+        "evidence/world/full-seed-42.json",
+        "evidence/world/full-validation.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Signed seed-42 baseline census: months = 18. Counts precede interactive changes."
+    },
+    {
+      "id": "AT-04-21",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Reproducible scale",
+      "source_line": 82,
+      "requirement": "Count roles as distinct primary worker populations. Add client and administrative users separately. Include Northstar within these totals. A task may have several submissions and several independent reviews. Count distinct accepted task IDs for delivery. Allocate 300,000 distinct reviewed attempts, 50,000 additional independent reviews and 200,000 attempts with no human decision such as automated failures, permitted low-risk automated routing and pending cases. Specify the exact allocation and make it consistent with project policies. Never auto-accept where human review is mandatory. Payment transactions may settle multiple earned line items. Provide a signed-off baseline manifest before interactive changes and a separate million-submission stress profile for anomaly testing.",
+      "implementation": [
+        "atlas/world.py",
+        "migrations/001_world.sql"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/validate_world.py"
+      ],
+      "evidence": [
+        "evidence/world/full-seed-42.json",
+        "evidence/world/full-validation.json",
+        "evidence/world/stress-seed-42.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "300,000 distinct reviewed attempts plus 50,000 second independent reviews leave 200,000 without human decisions. Distinct workforce roles and a separate signed million-attempt namespace are verified."
+    },
+    {
+      "id": "AT-04-22",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Reproducible scale",
+      "source_line": 84,
+      "requirement": "Include finance, accounting, e-commerce, logistics, procurement, customer support, software engineering, analytics, statistics, marketing, HR, education, legal document classification, insurance, travel, agriculture, manufacturing, energy, public administration and language services. Cover structured tables and unstructured text, documents, charts, images, short synthetic audio, video or screen-action sequences. Generate compact real fixtures that open and can be checked. Use deterministic templates with meaningful variation, reusable source assets and lazy generation for expensive media. Declare coverage and materialized counts. Never claim a million distinct media files based on metadata rows.",
+      "implementation": [
+        "atlas/world_assets.py",
+        "atlas/world.py"
+      ],
+      "verification": [
+        "tests/test_world.py"
+      ],
+      "evidence": [
+        "fixtures/sample-v1/manifest.json",
+        "fixtures/media/signal.wav",
+        "fixtures/media/actions.json",
+        "docs/synthetic-world.md"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Twenty named domains use compact real shared assets and lazy case variation, including playable PCM, region images and screen-action sequences. Distinct media count is independent of attempt count."
+    },
+    {
+      "id": "AT-04-23",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Generation logic",
+      "source_line": 88,
+      "requirement": "- Generate calendar, organizations, contract constraints, skill pools, capacity, cohorts and work demand first. Simulate assignment, effort, decisions, corrections, review queues, acceptance, delivery and financial events in time order. Derive dashboards from events. Do not generate dashboards independently.",
+      "implementation": [
+        "atlas/world.py",
+        "atlas/chronological_world.py",
+        "atlas/shift_replay.py"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/validate_world.py"
+      ],
+      "evidence": [
+        "evidence/world/chronological-full-seed-42.json",
+        "evidence/world/chronological-full-validation.json",
+        "evidence/world/chronological-tests.xml",
+        "evidence/world/full-shift-replay.json",
+        "docs/world-requirements.md"
+      ],
+      "dependencies": "Separate signed v2 and v3 databases with the default full profile and independent event-graph validation.",
+      "status": "Passed",
+      "observation": "The signed v3 full population reserves contributors and independent reviewers before posting dependent decisions, deliveries, accruals and settlements. All 30 integrity checks passed across 850,000 intervals. The signed v2 reference is preserved with its recorded 58,529 contributor overlaps and separate replay."
+    },
+    {
+      "id": "AT-04-24",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Generation logic",
+      "source_line": 89,
+      "requirement": "- Use uneven project sizes, domain demand, weekday seasonality, regional working hours, holidays, evolving productivity, realistic absences, onboarding, learning curves, attrition and reviewer bottlenecks. Use positive skewed task times conditioned on difficulty, experience, domain and tool latency. Explain chosen parameters and distinguish assumptions from observed distributions.",
+      "implementation": [
+        "atlas/world.py",
+        "atlas/chronological_world.py",
+        "atlas/shift_replay.py"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/world_distribution_report.py",
+        "scripts/validate_world.py"
+      ],
+      "evidence": [
+        "reports/world/full-distributions.html",
+        "evidence/world/chronological-full-seed-42.json",
+        "evidence/world/chronological-full-validation.json",
+        "docs/synthetic-world.md"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Uneven demand, employment windows, shift offsets, absences, learning, reviewer capacity and skewed effort are modeled. The v3 full census found zero overlapping, closed-shift or over-capacity intervals across 2,500 contributors and 250 reviewers. It uses a common holiday calendar and ten calendar days of end-of-window clearance."
+    },
+    {
+      "id": "AT-04-25",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Generation logic",
+      "source_line": 90,
+      "requirement": "- Generate contributor and reviewer variation without treating nationality, language or sensitive characteristics as evidence of misconduct. Use independent random streams for major entities so chunk size and parallelism do not change data. Define stable IDs and deterministic final ordering.",
+      "implementation": [
+        "atlas/world.py",
+        "atlas/qualifications.py"
+      ],
+      "verification": [
+        "tests/test_world.py"
+      ],
+      "evidence": [
+        "evidence/world/world-tests.xml",
+        "evidence/world/full-seed-42.json",
+        "docs/synthetic-world.md"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Seeded independent streams, stable IDs and ordered digests reproduce across chunk sizes and resumption. Operational role decisions require evidence and human review."
+    },
+    {
+      "id": "AT-04-26",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Generation logic",
+      "source_line": 91,
+      "requirement": "- Inject believable correlated incidents with stored configuration, start/end times, affected cohorts, known causes and expected symptoms. Include a guideline regression, exhausted reviewer capacity, a demand spike, a weak gold task, duplicated prompts, a late-arriving file, missing evidence, cross-split leakage, a noisy automation rule, an attrition shock and a cost overrun. Keep valid difficult examples that resemble anomalies. Include normal comparison periods.",
+      "implementation": [
+        "atlas/world.py",
+        "atlas/world_diagnostics.py",
+        "atlas/source_splits.py"
+      ],
+      "verification": [
+        "tests/test_world.py"
+      ],
+      "evidence": [
+        "evidence/world/full-incident-diagnostics.json",
+        "reports/world/incident-investigation.md",
+        "evidence/world/full-source-splits.json",
+        "reports/world/full-distributions.html"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Twelve stored timed injection configurations include the requested disturbances. Matched normal periods and source examples distinguish observed symptoms from assumed causes; split overlap is contained before signing."
+    },
+    {
+      "id": "AT-04-27",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Generation logic",
+      "source_line": 92,
+      "requirement": "- Keep hidden ground truth and injected defect labels in a separately restricted evaluation store. Exclude these fields, incident IDs, generator flags, outcome timestamps and future-derived values from model features, assistant context, client access and regular reviewer screens. Make the lead perform the investigation before revealing the answer key in an isolated instructor view.",
+      "implementation": [
+        "atlas/world_instructor.py",
+        "atlas/world.py",
+        "atlas/research/quality.py",
+        "atlas/research/assistant.py"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "evidence/world/world-tests.xml",
+        "reports/research/full/model-card.json"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Instructor truth is isolated from normal operational connections. A scoped investigation is required for reveal. Model features use a predeclared allowlist and later outcomes are excluded."
+    },
+    {
+      "id": "AT-04-28",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Generation logic",
+      "source_line": 93,
+      "requirement": "- Put malformed files and invalid foreign keys in quarantine fixtures. Do not corrupt the operational database to simulate errors. Include duplicates, missing IDs, whitespace variants, invalid units, corrupted uploads, timestamp inversions, unsupported currencies and contradictory labels.",
+      "implementation": [
+        "atlas/world_validation.py",
+        "atlas/dataset_workbench.py"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "tests/test_dataset_workbench.py"
+      ],
+      "evidence": [
+        "fixtures/quarantine/invalid-import.csv",
+        "fixtures/quarantine/broken.xlsx",
+        "evidence/world/workbench-tests.xml"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Malformed imports, broken references, currency/unit errors and contradictory records are quarantined; operational foreign-key and chronology checks remain clean."
+    },
+    {
+      "id": "AT-04-29",
+      "priority": "P2",
+      "section": "04",
+      "heading": "Generation logic",
+      "source_line": 94,
+      "requirement": "- Export versioned CSV, JSONL and Parquet samples, data dictionary, generator configuration, record counts, checksums and validation report. Test referential integrity, valid transitions, chronological consistency, role separation, financial reconciliation, age of backlog, distributions, quotas and same-seed repeatability. Show histograms and cross-tabs that reveal unrealistic artifacts. Never silently shrink the full profile or label a sample run full scale.",
+      "implementation": [
+        "atlas/world.py",
+        "atlas/world_validation.py",
+        "atlas/world_assets.py"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "scripts/validate_world.py"
+      ],
+      "evidence": [
+        "fixtures/sample-v1/attempts-v1.csv",
+        "fixtures/sample-v1/attempts-v1.jsonl",
+        "fixtures/sample-v1/attempts-v1.parquet",
+        "fixtures/sample-v1/manifest.json",
+        "evidence/world/full-validation.json",
+        "reports/world/full-distributions.html"
+      ],
+      "dependencies": "Versioned migrations, generator configuration, seed and isolated baseline.",
+      "status": "Passed",
+      "observation": "Round-trip tests read all three formats, detect tampering and validate seeded distributions, source counts, review independence, chronology, quotas and settlement amounts. Full and stress receipts identify actual measured scale."
+    },
+    {
+      "id": "AT-05-01",
+      "priority": "P2",
+      "section": "05",
+      "heading": "05 · Required product modules",
+      "source_line": 98,
+      "requirement": "Build all fifteen modules on the same underlying records. Each module needs a useful landing state, live detail views, actions, permission enforcement, loading and recovery states, and a test that verifies persistence. Make navigation role-specific.",
+      "implementation": [
+        "atlas/op_catalog.py",
+        "atlas/op_views.py",
+        "web/src/main.tsx",
+        "atlas/operations.py"
+      ],
+      "verification": [
+        "tests/test_ops_workflows.py",
+        "scripts/primary-action-browser.mjs",
+        "scripts/browser.mjs"
+      ],
+      "evidence": [
+        "evidence/browser/primary-actions.json",
+        "evidence/operation-actions.json",
+        "evidence/browser/interaction.json",
+        "evidence/browser/accessibility.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "All fifteen project modules have scoped records and navigation. Role tests and browser journeys cover persisted actions, recovery paths and the transactional catalog."
+    },
+    {
+      "id": "AT-05-02",
+      "priority": "P2",
+      "section": "05",
+      "heading": "1. Executive dashboard",
+      "source_line": 102,
+      "requirement": "Show portfolio health, contracted value, recognized simulated revenue, cost, margin, distinct accepted volume against target, first-pass yield, audit accuracy, milestone risk, backlog age, rework, workforce utilization and client acceptance. Show time trends, target lines, period comparisons, denominators and data freshness. Filter by client, project, domain, cohort, language, risk, date and version. Cross-filter, drill down to records, save views and share scoped internal links. Allow the lead to create a corrective action directly from an alert.",
+      "implementation": [
+        "web/src/Dashboard.tsx",
+        "atlas/insights.py",
+        "atlas/extended_metrics.py",
+        "atlas/metrics.py",
+        "atlas/dashboard_evidence.py"
+      ],
+      "verification": [
+        "tests/test_extended_metrics.py",
+        "tests/test_planning_worker.py",
+        "tests/test_dashboard_evidence.py",
+        "scripts/dashboard-drill-browser.mjs"
+      ],
+      "evidence": [
+        "evidence/world/full-independent-sql.json",
+        "evidence/research/extended-metrics.json",
+        "evidence/browser/dashboard-drill.json",
+        "reports/screenshots/overview-1440.png"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Authorized totals, filters, periods and snapshots query shared records. A filtered throughput tile opened its nine matching tasks, the source record and the affected incident. A new corrective action survived reload. Independent SQL confirmed the filtered rows."
+    },
+    {
+      "id": "AT-05-03",
+      "priority": "P2",
+      "section": "05",
+      "heading": "2. Client and requirements management",
+      "source_line": 106,
+      "requirement": "Capture use case, downstream model behavior, intended dataset consumers, required schema, input examples, diversity matrix, instructions, exclusions, edge cases, service levels, budget, billing, acceptance tests and client contacts. Convert a brief into work packages with an owner, criterion and test for every requirement. Maintain draft, approved and superseded versions, readable diffs, change impact and logged approvals. Include a Product versus Engineering disagreement with alternatives, quantified trade-offs and a final decision.",
+      "implementation": [
+        "atlas/briefs.py",
+        "atlas/project_flows.py",
+        "web/src/Briefs.tsx"
+      ],
+      "verification": [
+        "tests/test_briefs.py",
+        "scripts/primary-action-browser.mjs"
+      ],
+      "evidence": [
+        "evidence/browser/interaction.json",
+        "evidence/browser/primary-actions.json",
+        "evidence/operation-suite.txt"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Brief fields, revision diffs, work-package owners and tests, client approval and Product/Engineering rollout alternatives are persisted and inspected through user sessions."
+    },
+    {
+      "id": "AT-05-04",
+      "priority": "P2",
+      "section": "05",
+      "heading": "3. Project management",
+      "source_line": 110,
+      "requirement": "Provide a portfolio list, task board, milestone timeline, sprint planning, dependencies, critical blockers, capacity, assignment, RACI ownership, delivery forecasts, scope changes and weekly reports. Let users move work through permitted states, edit owners and deadlines, add comments, subscribe to alerts and view history. Recalculate risk when dependencies slip. In-app messages and an outbox preview are sufficient for the demo.",
+      "implementation": [
+        "atlas/planning.py",
+        "web/src/Planning.tsx",
+        "atlas/project_flows.py"
+      ],
+      "verification": [
+        "tests/test_planning_worker.py",
+        "tests/test_ops_workflows.py",
+        "scripts/primary-action-browser.mjs"
+      ],
+      "evidence": [
+        "evidence/browser/primary-actions.json",
+        "evidence/browser/interaction.json",
+        "docs/leadership/northstar.md"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "The planning board, sprint membership, deadlines, milestones, dependencies, RACI, subscriptions, scoped updates and weekly reporting are exercised. Notifications stay local."
+    },
+    {
+      "id": "AT-05-05",
+      "priority": "P2",
+      "section": "05",
+      "heading": "4. Workforce operations",
+      "source_line": 114,
+      "requirement": "Support candidate intake, qualification, skill matching, trial tasks, onboarding, training, blinded gold assessments, calibration, shifts, capacity, availability, contributor retention, requalification and appeals. Offer manual and automated allocation with skill, language, conflict, queue, workload, fairness, cost and SLA constraints. Explain assignments and unfilled positions. Prevent reviewing one's own work. Require authorized human review and a recorded reason for restrictions or adverse decisions. Never penalize legitimate slow or accessibility-related work solely from timing.",
+      "implementation": [
+        "atlas/qualifications.py",
+        "atlas/project_flows.py",
+        "atlas/workflows.py"
+      ],
+      "verification": [
+        "tests/test_ops_workflows.py",
+        "scripts/primary-action-browser.mjs"
+      ],
+      "evidence": [
+        "evidence/operations-tests.txt",
+        "evidence/browser/primary-actions.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Blinded assessment, human qualification and appeal precede assignment. The allocator checks skill, language, active membership, shifts, queue, cost ceiling and deadline; time alone never applies a restriction."
+    },
+    {
+      "id": "AT-05-06",
+      "priority": "P2",
+      "section": "05",
+      "heading": "5. Task management",
+      "source_line": 118,
+      "requirement": "Support individual and bulk creation, import preview and row-level errors, claiming, assignment, expiration, reassignment, priority, deadlines, autosave, attachments, comments, revision history and rework. Implement explicit state machines for work items, submission attempts, review decisions, payouts and releases. Test competing claims, expired locks, double submission, reassignment and stale updates. Prevent lost edits and duplicate economic events. Track productive time separately from queue time and wall-clock time.",
+      "implementation": [
+        "atlas/workflows.py",
+        "migrations/020_operations.sql",
+        "atlas/finance_tools.py",
+        "atlas/releases.py"
+      ],
+      "verification": [
+        "tests/test_ops_workflows.py",
+        "tests/test_finance.py"
+      ],
+      "evidence": [
+        "evidence/operations-tests.txt",
+        "evidence/browser/primary-actions.json",
+        "evidence/browser/financial-impact.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Concurrent claims, expiry, reassignment, stale edits, draft recovery, attachment validation, CSV import, corrections and protected economic postings are tested. Queue and active effort are independently stored."
+    },
+    {
+      "id": "AT-05-07",
+      "priority": "P2",
+      "section": "05",
+      "heading": "6. Annotation and review workspace",
+      "source_line": 122,
+      "requirement": "Provide text classification, evidence spans, pairwise preference with randomized presentation, scoring rubrics, chart QA, image regions, audio segments and timestamped screen-action reviews. Render source material beside instructions and scoring anchors. Include zoom, keyboard controls, playback, seek, draft recovery, confidence, abstention, escalation, rationales and precise evidence references. Blind independent reviewers to earlier votes and hidden labels. Preserve original artifacts and reviewer decisions when corrected versions arrive.",
+      "implementation": [
+        "web/src/EvidenceStudio.tsx",
+        "atlas/workflows.py"
+      ],
+      "verification": [
+        "tests/test_annotation_precision.py",
+        "scripts/annotation-browser.mjs"
+      ],
+      "evidence": [
+        "evidence/research/annotations.json",
+        "reports/screenshots/image-region-review.png",
+        "evidence/operations-tests.txt"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Eight evidence-editor forms persisted source-relative values in Chromium. Scope tests verify anonymous decisions and preservation of earlier attempts, drafts, confidence and rationales."
+    },
+    {
+      "id": "AT-05-08",
+      "priority": "P2",
+      "section": "05",
+      "heading": "7. Automated quality assurance and anomaly detection",
+      "source_line": 126,
+      "requirement": "Implement schema and required-field checks, exact duplicates, semantic similarity with local embeddings or a clearly labeled offline TF-IDF baseline, perceptual image hashes, invalid time sequences, repeated rationales, PII-like patterns, train/test contamination, unsupported claims, missing tool evidence, gold disagreements, drift and distribution gaps. Add reviewer inconsistency and unusual reviewer/contributor pairing analysis. Give each finding a severity, reason, supporting evidence, rule version and resolution path.",
+      "implementation": [
+        "atlas/research/quality.py",
+        "atlas/research/__init__.py",
+        "atlas/op_views.py"
+      ],
+      "verification": [
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "reports/research/full/model-card.json",
+        "evidence/research/browser.json",
+        "evidence/world/stress-anomaly.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Versioned checks cover structured fields, exact and TF-IDF similarities, perceptual hashes, evidence, timestamp issues, contamination, pair concentration and drift. Findings have supporting evidence and dispositions."
+    },
+    {
+      "id": "AT-05-09",
+      "priority": "P2",
+      "section": "05",
+      "heading": "7. Automated quality assurance and anomaly detection",
+      "source_line": 128,
+      "requirement": "Build an interpretable rules baseline, Isolation Forest and a supervised classifier when labels permit. Use training-only preprocessing, grouped or chronological splits, held-out contributor and template checks, validation-only threshold tuning, a final untouched test set and leakage tests. Compare against random auditing at equal reviewer capacity. Report precision, recall, F1, PR-AUC, ROC-AUC, confusion matrix, calibration, false-positive burden, slice metrics, drift and error examples. Report uncertainty and limits of synthetic labels. Estimate review savings separately from observed runtime. Store the trained model, feature list, configuration and evaluation card. Keep results reproducible without network calls.",
+      "implementation": [
+        "atlas/research/quality.py",
+        "atlas/research/__init__.py"
+      ],
+      "verification": [
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "reports/research/full/model-card.json",
+        "evidence/world/stress-anomaly.json",
+        "evidence/research/tests.xml"
+      ],
+      "dependencies": "Restricted synthetic labels, training-only preprocessing and held-out task groups.",
+      "status": "Passed",
+      "observation": "Rules, Isolation Forest and a supervised baseline used production-available features, grouped chronological partitions and separate contributor/template challenges. The report records metrics, uncertainty, runtime and synthetic-label limits."
+    },
+    {
+      "id": "AT-05-10",
+      "priority": "P2",
+      "section": "05",
+      "heading": "7. Automated quality assurance and anomaly detection",
+      "source_line": 130,
+      "requirement": "Map scores 0–20 to routine sampling, 21–40 to increased sampling, 41–60 to human review, 61–80 to senior review and 81–100 to hold for investigation. Make thresholds configurable. Hard contract failures override scores. Retain an independent probability sample for unbiased quality estimates. Log human overrides, appeals and false positives.",
+      "implementation": [
+        "atlas/research/quality.py",
+        "atlas/research/__init__.py",
+        "atlas/releases.py"
+      ],
+      "verification": [
+        "tests/test_research.py",
+        "tests/test_ops_workflows.py"
+      ],
+      "evidence": [
+        "reports/research/full/model-card.json",
+        "evidence/research/browser.json",
+        "evidence/operations-tests.txt"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Risk bands and recorded human dispositions are configurable. Mandatory failures override routing; the independent probability sample has its own denominator."
+    },
+    {
+      "id": "AT-05-11",
+      "priority": "P2",
+      "section": "05",
+      "heading": "8. Expert adjudication",
+      "source_line": 134,
+      "requirement": "Create dispute queues with evidence comparison, rubric history, explanations, anonymous votes, expert decisions, appeal status, consensus notes and corrective training. Show agreement before and after calibration on comparable samples. Compute raw agreement, Cohen’s kappa for two raters and Krippendorff’s alpha for appropriate multi-rater designs. Handle missing ratings, class imbalance and undefined results. Include an example where high raw agreement hides a weak rubric. Track overturn and recurrence rates.",
+      "implementation": [
+        "atlas/research/agreement.py",
+        "atlas/workflows.py",
+        "atlas/op_views.py"
+      ],
+      "verification": [
+        "tests/test_research.py",
+        "tests/test_ops_workflows.py"
+      ],
+      "evidence": [
+        "evidence/operations-tests.txt",
+        "evidence/research/browser.json",
+        "evidence/browser/primary-actions.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Anonymous votes, independent expert decisions and appeals persist. Paired calibration reports raw agreement, kappa and alpha with missing/degenerate handling. Recurrence uses later disputes on the same task."
+    },
+    {
+      "id": "AT-05-12",
+      "priority": "P2",
+      "section": "05",
+      "heading": "9. Agent evaluation and benchmarking",
+      "source_line": 138,
+      "requirement": "Build a versioned suite of 1,000 parameterized cases across financial analysis, data science, Excel automation, SQL, document creation, business research, web navigation, software development, statistics and project management. Provide 100 cases per domain with meaningful task variation, difficulty tiers, disjoint task families for evaluation, reference artifacts, allowed tools, scoring code, critical failures and human criteria. Count unique templates and parameterized cases separately. Use a local synthetic website, read-only sample database, controlled task tools and reference document corpus.",
+      "implementation": [
+        "atlas/research/benchmark.py"
+      ],
+      "verification": [
+        "tests/test_research.py",
+        "scripts/verify-replays.py"
+      ],
+      "evidence": [
+        "reports/research/benchmark.json",
+        "reports/research/benchmark-replays.zip",
+        "evidence/research/replay-verification.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "The offline suite has 50 domain-operation templates and 1,000 parameterized cases, exactly 100 in each domain, disjoint evaluation families, local artifacts and bounded graders."
+    },
+    {
+      "id": "AT-05-13",
+      "priority": "P2",
+      "section": "05",
+      "heading": "9. Agent evaluation and benchmarking",
+      "source_line": 140,
+      "requirement": "Record ordered observations, visible actions, tool arguments with sensitive fields removed, outputs, timestamps, artifacts, costs and final claims. Never request private chain-of-thought. Validate actual workbook formulas, saved outputs, totals, SQL result sets, source citations or final UI states as applicable. Test plausible wrong answers, changed input data, unsupported completion, partial execution, failed recovery and prohibited actions. Avoid running arbitrary submitted code or macros on the host. Use declarative checks and bounded local tools. Disable any executor that cannot be isolated.",
+      "implementation": [
+        "atlas/research/benchmark.py"
+      ],
+      "verification": [
+        "tests/test_research.py",
+        "scripts/verify-replays.py"
+      ],
+      "evidence": [
+        "reports/research/benchmark-replays.zip",
+        "evidence/research/replay-verification.json",
+        "reports/research/benchmark.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Ordered public action observations, stored files, formulas, result sets and final claims are checked. Perturbed inputs, wrong results and failure paths are tested without running submitted executable code."
+    },
+    {
+      "id": "AT-05-14",
+      "priority": "P2",
+      "section": "05",
+      "heading": "9. Agent evaluation and benchmarking",
+      "source_line": 142,
+      "requirement": "Provide at least two deterministic agent baselines, stored replay, a configurable external provider adapter and a local mock for interface tests. Label replay, simulation and live runs separately. Real calls require user opt-in, credentials, cost limits and cancellation. Report paired success differences with confidence intervals, domain slices, latency, tool accuracy, unsupported claims, recovery, failure taxonomy, cost per success and disagreement with human ratings. Include scorecards, regression alerts and trace playback. Never label a simulated agent as a commercial model.",
+      "implementation": [
+        "atlas/research/benchmark.py",
+        "atlas/research/provider.py",
+        "atlas/research/__init__.py"
+      ],
+      "verification": [
+        "tests/test_research.py",
+        "scripts/verify-replays.py"
+      ],
+      "evidence": [
+        "reports/research/benchmark.json",
+        "evidence/research/replay-verification.json",
+        "evidence/research/browser.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Two deterministic agents yield 2,000 replayable trajectories. Comparable-run checks, paired intervals, latency, costs and human-rating eligibility are explicit. The optional provider adapter is mock-tested; no live-provider measurement is claimed."
+    },
+    {
+      "id": "AT-05-15",
+      "priority": "P2",
+      "section": "05",
+      "heading": "10. Finance, workforce planning and profitability",
+      "source_line": 146,
+      "requirement": "Model hourly and per-task agreements, reviewer and expert time, training, onboarding, software, infrastructure, overhead allocation, overtime, contingency, rejected work, rework and late-delivery penalties. Separate contracted, forecast, earned, invoiced, paid and outstanding amounts. Implement internal simulated approvals, adjustments, reversals, invoice PDFs and reconciliation. No real transfers.",
+      "implementation": [
+        "atlas/finance_tools.py",
+        "atlas/research/planning.py",
+        "migrations/030_finance.sql"
+      ],
+      "verification": [
+        "tests/test_finance.py",
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "evidence/browser/financial-impact.json",
+        "reports/research/simulations.json",
+        "evidence/browser/primary-actions.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Hourly and task-based economics, rework, training, overhead, overtime, penalties, approvals, invoices, settlement, reversals and outstanding balances are explicitly simulated."
+    },
+    {
+      "id": "AT-05-16",
+      "priority": "P2",
+      "section": "05",
+      "heading": "10. Finance, workforce planning and profitability",
+      "source_line": 148,
+      "requirement": "Build a scenario editor for volume, complexity mix, hours, productivity, staffing, rates, acceptance, attrition, reviewer ratio, audit coverage, deadlines, training lag and contract value. Compare a baseline with at least three saved alternatives. Include a standalone $3M, 150,000 accepted tasks, 12-week exercise separate from Northstar.",
+      "implementation": [
+        "atlas/research/planning.py",
+        "web/src/Research.tsx"
+      ],
+      "verification": [
+        "tests/test_research.py",
+        "scripts/build-financial-model.mjs"
+      ],
+      "evidence": [
+        "reports/research/simulations.json",
+        "reports/research/workbook-verification.json",
+        "reports/research/northstar-financial-model.xlsx",
+        "evidence/research/browser.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Editable assumptions compare a baseline with three or more saved alternatives. The separate $3M / 150,000-task scenario has independent inputs."
+    },
+    {
+      "id": "AT-05-17",
+      "priority": "P2",
+      "section": "05",
+      "heading": "10. Finance, workforce planning and profitability",
+      "source_line": 150,
+      "requirement": "Use a transparent capacity baseline, constrained workforce allocation via linear or mixed-integer optimization and at least 1,000 seeded Monte Carlo trials for the full run. Respect skill pools, ramp time, reviewer bottlenecks, budgets, shift limits and minimum audit coverage. Model rework explicitly and avoid counting rejects twice. Show P10/P50/P90 completion dates, probability of meeting the deadline, backlog, cash needs, margin, sensitivity and binding constraints. Explain infeasible scenarios. Compare with a naive forecast on a historical holdout.",
+      "implementation": [
+        "atlas/research/planning.py"
+      ],
+      "verification": [
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "reports/research/simulations.json",
+        "reports/research/workbook-verification.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Constrained allocation and 1,500 seeded trials report feasibility, deadline probability, cash need, margins, date quantiles, reviewer bottlenecks and holdout comparison. Forecast uncertainty is conditional on the supplied assumptions."
+    },
+    {
+      "id": "AT-05-18",
+      "priority": "P2",
+      "section": "05",
+      "heading": "10. Finance, workforce planning and profitability",
+      "source_line": 152,
+      "requirement": "Unit test a simple independent-attempt baseline. For 50,000 accepted tasks, 85% yield, 40 working days, 6 productive hours per day and 30 minutes per attempt, show 58,824 required attempts and 123 contributors before buffer. Applying 15% to the rounded headcount gives 142. State why this expected-volume estimate does not guarantee the deadline. A $1.5M contract with $1.125M total costs gives $375,000 profit and 25% margin.",
+      "implementation": [
+        "atlas/research/planning.py"
+      ],
+      "verification": [
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "reports/research/simulations.json",
+        "reports/research/workbook-verification.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "The independent-attempt example produces 58,824 attempts, 123 workers and 142 after buffering. The independent margin fixture gives $375,000 and 25%; expectation alone does not imply deadline certainty."
+    },
+    {
+      "id": "AT-05-19",
+      "priority": "P2",
+      "section": "05",
+      "heading": "11. Risk, incident and change management",
+      "source_line": 156,
+      "requirement": "Include live risk registers with probability, impact, severity, triggers, mitigation, owner and deadline. Implement incident declaration, containment, batch holds, investigative queries, root cause notes, response timelines, client communication drafts, corrective actions, verification and reopening. Seed an incident where a falling portfolio average is due to a changing task mix and another where within-domain quality really declines. Require evidence before claiming causality.",
+      "implementation": [
+        "atlas/project_flows.py",
+        "atlas/planning.py",
+        "atlas/world_diagnostics.py"
+      ],
+      "verification": [
+        "tests/test_ops_workflows.py",
+        "tests/test_world.py"
+      ],
+      "evidence": [
+        "evidence/world/full-incident-diagnostics.json",
+        "evidence/browser/primary-actions.json",
+        "reports/world/incident-investigation.md",
+        "reports/corrected-pilot/post-incident-review.md"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "The incident register, scoped hold, remediation, communication deadline, evidence checks and reopening persist. Matched comparisons distinguish the simulated mix effect and within-cohort decline."
+    },
+    {
+      "id": "AT-05-20",
+      "priority": "P2",
+      "section": "05",
+      "heading": "12. Dataset management and multilingual research",
+      "source_line": 160,
+      "requirement": "Support import, preview, schema mapping, quarantine, deduplication, versioning, lineage, coverage quotas, group-aware train/validation/test splits, integrity checks, export and rollback. Preserve original submissions and link every exported item to its accepted attempt, rubric, approvals and dataset version. Produce CSV, JSONL, Parquet and a package with README, dataset card, checksums, schema, release notes and rejection reasons. Prove a separate consumer can reload the package and verify it.",
+      "implementation": [
+        "atlas/dataset_workbench.py",
+        "atlas/releases.py",
+        "atlas/package_writer.py",
+        "atlas/release_policy.py"
+      ],
+      "verification": [
+        "tests/test_dataset_workbench.py",
+        "tests/test_ops_workflows.py",
+        "scripts/package_consumer.py"
+      ],
+      "evidence": [
+        "evidence/world/workbench-browser.json",
+        "evidence/browser/consumer.json",
+        "evidence/world/full-source-splits.json",
+        "evidence/browser/release.zip"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Mappings, quarantine, grouped splits, rollback and lineage persist. Independent readers verify checksums and parse CSV, JSONL and Parquet. A separate 50,000-row controlled fixture tests the contract boundary."
+    },
+    {
+      "id": "AT-05-21",
+      "priority": "P2",
+      "section": "05",
+      "heading": "12. Dataset management and multilingual research",
+      "source_line": 162,
+      "requirement": "Include a language collection workspace with speaker registration, language and dialect, consent purpose and version, recording/upload, transcription, translation, intent, segment review, independent linguistic verification, adjudication, demographic coverage where consent permits, withdrawal and speaker-disjoint splits. Use synthetic fixtures and explicitly mark unverified samples. Provide an empty Ehugbo collection option for future contributors. Do not fabricate authentic Ehugbo speech, translations or native approval. Add a local intent-classification baseline with train/evaluate commands, optional speech recognition adapter, transcript comparison and error analysis. Demonstrate withdrawal blocking future export, flagging affected previous releases and initiating remediation. No real participant data in the seed.",
+      "implementation": [
+        "atlas/language_collection.py",
+        "web/src/Language.tsx",
+        "atlas/research/language.py"
+      ],
+      "verification": [
+        "scripts/language-browser.mjs",
+        "tests/test_ops_workflows.py",
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "evidence/browser/language.json",
+        "reports/screenshots/language-review.png",
+        "reports/research/intent-card.json",
+        "evidence/operations-tests.txt"
+      ],
+      "dependencies": "Consented sample, independent synthetic verification and optional microphone permission.",
+      "status": "Passed",
+      "observation": "A browser-generated signal was saved as WAV, played, sought and annotated. Withdrawal blocks audio and exports and flags prior releases. Synthetic intent training, disjoint speakers, consented coverage and the empty Ehugbo option are verified."
+    },
+    {
+      "id": "AT-05-22",
+      "priority": "P2",
+      "section": "05",
+      "heading": "13. Client portal",
+      "source_line": 166,
+      "requirement": "Restrict each client to authorized projects, approved milestones, requirements, status updates, release packages and feedback. Include acceptance, partial rejection, issues, deadlines and corrections. Hide private contributor details, compensation, internal risk scores, hidden answers and other clients. Test permissions on downloads, URL changes, search, counts and exports. A package must never silently change after sign-off.",
+      "implementation": [
+        "atlas/op_views.py",
+        "atlas/op_common.py",
+        "atlas/releases.py",
+        "atlas/downloads.py"
+      ],
+      "verification": [
+        "tests/test_ops_workflows.py",
+        "scripts/browser.mjs"
+      ],
+      "evidence": [
+        "evidence/browser/interaction.json",
+        "evidence/browser/consumer.json",
+        "evidence/browser/restart.json",
+        "evidence/browser/primary-actions.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Server scoping restricts projects, search/counts, shared milestones, customer feedback and signed downloads. Each decision is per item. Immutable bytes survive correction and restart."
+    },
+    {
+      "id": "AT-05-23",
+      "priority": "P2",
+      "section": "05",
+      "heading": "14. AI operations assistant",
+      "source_line": 170,
+      "requirement": "Deliver an offline assistant with a tested intent router, scoped read-only analytic functions, evidence retrieval and templated summaries. Label this mode clearly. Add an optional language-model adapter for natural-language planning and explanation. Implement bounded multi-step investigations that can select a metric, compare periods, inspect slices, retrieve examples and draft an action. Support at least these questions.",
+      "implementation": [
+        "atlas/research/assistant.py",
+        "atlas/research/provider.py",
+        "web/src/Research.tsx"
+      ],
+      "verification": [
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "evidence/research/browser.json",
+        "evidence/research/tests.xml",
+        "docs/research/methods.md"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "The six-intent offline router retrieves authorized evidence and uses bounded analytical steps. The optional guarded language-model planning interface is verified with a mock and stays disabled by default."
+    },
+    {
+      "id": "AT-05-24",
+      "priority": "P2",
+      "section": "05",
+      "heading": "14. AI operations assistant",
+      "source_line": 172,
+      "requirement": "- Which deliveries are likely to miss their deadline, and why?",
+      "implementation": [
+        "atlas/research/assistant.py",
+        "atlas/planning.py"
+      ],
+      "verification": [
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "evidence/research/tests.xml",
+        "docs/research/methods.md"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Delivery warnings use scoped milestone deadlines and unresolved dependencies. The response distinguishes due-date signals from a probability forecast."
+    },
+    {
+      "id": "AT-05-25",
+      "priority": "P2",
+      "section": "05",
+      "heading": "14. AI operations assistant",
+      "source_line": 173,
+      "requirement": "- Why did first-pass yield decline last week?",
+      "implementation": [
+        "atlas/research/assistant.py",
+        "atlas/metrics.py",
+        "atlas/world_diagnostics.py"
+      ],
+      "verification": [
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "evidence/research/tests.xml",
+        "evidence/world/full-incident-diagnostics.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Two complete seven-day cohorts, slice counts and source examples ground the yield comparison; insufficient decided work is reported explicitly."
+    },
+    {
+      "id": "AT-05-26",
+      "priority": "P2",
+      "section": "05",
+      "heading": "14. AI operations assistant",
+      "source_line": 174,
+      "requirement": "- Which rubric version has the most overturned decisions?",
+      "implementation": [
+        "atlas/research/assistant.py",
+        "atlas/extended_metrics.py"
+      ],
+      "verification": [
+        "tests/test_research.py",
+        "tests/test_extended_metrics.py"
+      ],
+      "evidence": [
+        "evidence/research/tests.xml",
+        "evidence/research/extended-metrics.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "The scoped router compares the first substantive review with the expert decision and groups eligible overturned decisions by rubric version."
+    },
+    {
+      "id": "AT-05-27",
+      "priority": "P2",
+      "section": "05",
+      "heading": "14. AI operations assistant",
+      "source_line": 175,
+      "requirement": "- What changes if we add 12 reviewers?",
+      "implementation": [
+        "atlas/research/assistant.py",
+        "atlas/research/planning.py"
+      ],
+      "verification": [
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "evidence/research/tests.xml",
+        "reports/research/simulations.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "The router reruns the current saved planning assumptions with twelve additional reviewers. Output reports modeled differences under the same project scope."
+    },
+    {
+      "id": "AT-05-28",
+      "priority": "P2",
+      "section": "05",
+      "heading": "14. AI operations assistant",
+      "source_line": 176,
+      "requirement": "- Which domains are below quota?",
+      "implementation": [
+        "atlas/research/assistant.py"
+      ],
+      "verification": [
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "evidence/research/browser.json",
+        "evidence/research/tests.xml"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "The quota investigation compares distinct eligible tasks with contracted domain targets and links supporting records in the tested browser flow."
+    },
+    {
+      "id": "AT-05-29",
+      "priority": "P2",
+      "section": "05",
+      "heading": "14. AI operations assistant",
+      "source_line": 177,
+      "requirement": "- Draft a client update for the current hold.",
+      "implementation": [
+        "atlas/research/assistant.py",
+        "atlas/project_flows.py"
+      ],
+      "verification": [
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "evidence/research/tests.xml",
+        "evidence/research/browser.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "The local hold draft uses scoped incident state, owner and scheduled next-update time. It creates no external message."
+    },
+    {
+      "id": "AT-05-30",
+      "priority": "P2",
+      "section": "05",
+      "heading": "14. AI operations assistant",
+      "source_line": 179,
+      "requirement": "Show filters, timestamps, denominators, links to source rows and limitations. Validate numbers against trusted queries. Return insufficient evidence when appropriate. Treat documents and task text as untrusted data. Never run unrestricted SQL or shell commands from chat. Require explicit authorized confirmation for changes. Record actions and test access boundaries.",
+      "implementation": [
+        "atlas/research/assistant.py",
+        "atlas/research/__init__.py",
+        "atlas/server.py"
+      ],
+      "verification": [
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "evidence/research/browser.json",
+        "evidence/research/tests.xml"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Read-only analytical templates expose filters, cutoff, counts, links and limitations. Tests exercise scope boundaries, unknown requests and explicit controlled writes."
+    },
+    {
+      "id": "AT-05-31",
+      "priority": "P2",
+      "section": "05",
+      "heading": "15. Audit logs and administration",
+      "source_line": 183,
+      "requirement": "Track actor, role, organization, action, resource, event time, correlation ID, reason and redacted before/after changes. Provide append-only application events, search, exports and timeline views. Restrict administrative actions, redact credentials, implement secure password handling with established libraries, session expiry, server-side tenant isolation, input validation, safe attachments, CSV formula safeguards, rate limits and backup recovery. Include a permission matrix for administrator, executive, project lead, operations manager, contributor, reviewer, expert, QA analyst, finance and client. Demo role selection must be local-only and disabled by default outside demo mode.",
+      "implementation": [
+        "atlas/op_common.py",
+        "atlas/server.py",
+        "atlas/governance.py",
+        "atlas/op_catalog.py"
+      ],
+      "verification": [
+        "tests/test_ops_workflows.py",
+        "tests/test_runtime.py"
+      ],
+      "evidence": [
+        "docs/access.md",
+        "evidence/operations-tests.txt",
+        "evidence/clean-install.json"
+      ],
+      "dependencies": "Project membership, applicable role and the module's persisted source records.",
+      "status": "Passed",
+      "observation": "Authenticated role and organization scope, append-only events, redacted before/after data, session expiry, feedback visibility, safe uploads and local-only demo login are implemented. Backup recovery is tested separately."
+    },
+    {
+      "id": "AT-06-01",
+      "priority": "P1",
+      "section": "06",
+      "heading": "06 · Measurement contract and release decisions",
+      "source_line": 187,
+      "requirement": "Maintain a central metric registry shared by dashboards, API, assistant and reports. Document grain, numerator, denominator, filters, exclusions, incomplete periods, owner and SQL. Use weighted totals where appropriate. Show “insufficient data” for zero denominators. Never average percentages blindly. Keep historical snapshots reproducible.",
+      "implementation": [
+        "atlas/metrics.py",
+        "atlas/extended_metrics.py",
+        "atlas/snapshots.py"
+      ],
+      "verification": [
+        "tests/test_extended_metrics.py",
+        "tests/test_planning_worker.py",
+        "tests/test_world.py"
+      ],
+      "evidence": [
+        "docs/research/metric-definitions.md",
+        "evidence/world/full-independent-sql.json",
+        "evidence/research/extended-metrics.json"
+      ],
+      "dependencies": "Scope-matched economic records, reporting cutoff and version-pinned decisions.",
+      "status": "Passed",
+      "observation": "Central definitions distinguish creation cohort, decision interval, flow, balances and cutoff. Independent SQL checks multiple filtered scopes; snapshots preserve historical totals."
+    },
+    {
+      "id": "AT-06-02",
+      "priority": "P1",
+      "section": "06",
+      "heading": "06 · Measurement contract and release decisions",
+      "source_line": 189,
+      "requirement": "- First-pass yield = distinct tasks accepted at first decision without rework / distinct tasks with a first decision. Report pending separately.",
+      "implementation": [
+        "atlas/metrics.py"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "tests/test_extended_metrics.py"
+      ],
+      "evidence": [
+        "evidence/world/full-independent-sql.json",
+        "evidence/research/extended-metrics.json"
+      ],
+      "dependencies": "Scope-matched economic records, reporting cutoff and version-pinned decisions.",
+      "status": "Passed",
+      "observation": "The numerator requires acceptance at the first completed decision without a return; pending tasks are outside the eligible denominator and reported separately."
+    },
+    {
+      "id": "AT-06-03",
+      "priority": "P1",
+      "section": "06",
+      "heading": "06 · Measurement contract and release decisions",
+      "source_line": 190,
+      "requirement": "- Rework rate = distinct tasks returned at least once / distinct decided tasks in the cohort. Separate repeat correction events.",
+      "implementation": [
+        "atlas/metrics.py",
+        "atlas/extended_metrics.py"
+      ],
+      "verification": [
+        "tests/test_extended_metrics.py"
+      ],
+      "evidence": [
+        "evidence/research/extended-metrics.json",
+        "evidence/world/full-independent-sql.json",
+        "docs/research/metric-definitions.md"
+      ],
+      "dependencies": "Scope-matched economic records, reporting cutoff and version-pinned decisions.",
+      "status": "Passed",
+      "observation": "Distinct tasks returned at least once and repeat correction attempts are computed separately, avoiding multiplication from secondary votes."
+    },
+    {
+      "id": "AT-06-04",
+      "priority": "P1",
+      "section": "06",
+      "heading": "06 · Measurement contract and release decisions",
+      "source_line": 191,
+      "requirement": "- AHT = total valid active handling minutes / completed attempts. Also report median and P90 by difficulty.",
+      "implementation": [
+        "atlas/metrics.py",
+        "atlas/extended_metrics.py"
+      ],
+      "verification": [
+        "tests/test_extended_metrics.py"
+      ],
+      "evidence": [
+        "evidence/research/extended-metrics.json",
+        "docs/research/metric-definitions.md",
+        "evidence/world/full-validation.json"
+      ],
+      "dependencies": "Scope-matched economic records, reporting cutoff and version-pinned decisions.",
+      "status": "Passed",
+      "observation": "Handling time uses valid active minutes. Difficulty-level median and P90 are reported with the eligible attempt count."
+    },
+    {
+      "id": "AT-06-05",
+      "priority": "P1",
+      "section": "06",
+      "heading": "06 · Measurement contract and release decisions",
+      "source_line": 192,
+      "requirement": "- Throughput = distinct newly accepted tasks per interval. Report gross submission volume separately.",
+      "implementation": [
+        "atlas/insights.py",
+        "atlas/metrics.py"
+      ],
+      "verification": [
+        "tests/test_period.py",
+        "tests/test_world.py"
+      ],
+      "evidence": [
+        "evidence/world/full-independent-sql.json",
+        "evidence/operation-suite.txt"
+      ],
+      "dependencies": "Scope-matched economic records, reporting cutoff and version-pinned decisions.",
+      "status": "Passed",
+      "observation": "First completed acceptance is placed in its economic decision interval, including later expert acceptance. Gross attempt volume is a separate series."
+    },
+    {
+      "id": "AT-06-06",
+      "priority": "P1",
+      "section": "06",
+      "heading": "06 · Measurement contract and release decisions",
+      "source_line": 193,
+      "requirement": "- Client acceptance = distinct accepted release items / distinct client-decided items. Report outstanding items, resubmissions and reversals separately.",
+      "implementation": [
+        "atlas/metrics.py",
+        "atlas/extended_metrics.py",
+        "atlas/releases.py"
+      ],
+      "verification": [
+        "tests/test_extended_metrics.py",
+        "tests/test_ops_workflows.py"
+      ],
+      "evidence": [
+        "evidence/research/extended-metrics.json",
+        "evidence/browser/financial-impact.json",
+        "evidence/browser/consumer.json"
+      ],
+      "dependencies": "Scope-matched economic records, reporting cutoff and version-pinned decisions.",
+      "status": "Passed",
+      "observation": "Historical plus interactive decisions are reconciled per distinct item; the latest accepted/decided denominator, outstanding items, resubmissions and reversals are separately defined."
+    },
+    {
+      "id": "AT-06-07",
+      "priority": "P1",
+      "section": "06",
+      "heading": "06 · Measurement contract and release decisions",
+      "source_line": 194,
+      "requirement": "- Cost per accepted task = attributable cost including failed work / distinct accepted tasks for a matched scope. Margin = (recognized revenue − matched costs) / recognized revenue. Show forecast and actual simulated ledger values separately.",
+      "implementation": [
+        "atlas/metrics.py",
+        "atlas/finance_tools.py",
+        "atlas/research/planning.py"
+      ],
+      "verification": [
+        "tests/test_finance.py",
+        "tests/test_extended_metrics.py"
+      ],
+      "evidence": [
+        "evidence/world/full-independent-sql.json",
+        "evidence/browser/financial-impact.json",
+        "reports/research/simulations.json"
+      ],
+      "dependencies": "Scope-matched economic records, reporting cutoff and version-pinned decisions.",
+      "status": "Passed",
+      "observation": "Matched net postings include failed work and reversals. Distinct accepted volume and recognized revenue provide the respective denominators; forecast scenarios remain separate."
+    },
+    {
+      "id": "AT-06-08",
+      "priority": "P1",
+      "section": "06",
+      "heading": "06 · Measurement contract and release decisions",
+      "source_line": 195,
+      "requirement": "- Define gold accuracy, audit defect rate, escaped defects, review overturn rate, utilization, SLA compliance, coverage, duplicate rate, time to proficiency and backlog age with explicit eligibility and observation windows.",
+      "implementation": [
+        "atlas/extended_metrics.py",
+        "atlas/metrics.py"
+      ],
+      "verification": [
+        "tests/test_extended_metrics.py"
+      ],
+      "evidence": [
+        "evidence/research/extended-metrics.json",
+        "docs/research/metric-definitions.md"
+      ],
+      "dependencies": "Scope-matched economic records, reporting cutoff and version-pinned decisions.",
+      "status": "Passed",
+      "observation": "Registry and scoped tests cover gold, audit and escaped defects, overturn, utilization, SLA, coverage, duplicate rate, time to proficiency and backlog age, including zero-denominator cases."
+    },
+    {
+      "id": "AT-06-09",
+      "priority": "P1",
+      "section": "06",
+      "heading": "06 · Measurement contract and release decisions",
+      "source_line": 197,
+      "requirement": "For Northstar, require 100% schema validity, no unresolved critical defects or prohibited identifiers, all contracted quotas satisfied for the release, no prohibited split overlap, valid rights, completed required reviews and a fresh independent audit. Use a predeclared simple random sample from the frozen release and a one-sided 95% Wilson lower bound of at least 98% for audited binary correctness. Use a census and exact observed fraction for small batches reviewed in full. Document sample size and assumptions before collecting decisions. Do not use a risk-selected sample for this gate. For stratified reporting, use appropriate design weights and uncertainty. Do not repeatedly resample unchanged failed batches until they pass. Material corrections create a new version requiring revalidation. Show failed criteria, affected IDs, remedy and authorized release decision. Verify that 500 of 500 correct passes and 480 of 500 fails under the stated sample rule.",
+      "implementation": [
+        "atlas/releases.py",
+        "atlas/release_policy.py",
+        "atlas/audit_statistics.py"
+      ],
+      "verification": [
+        "tests/test_ops_workflows.py",
+        "tests/test_audit_statistics.py",
+        "tests/test_audited_export.py"
+      ],
+      "evidence": [
+        "evidence/operations-tests.txt",
+        "evidence/tests.xml",
+        "docs/annotation-and-audit.md",
+        "evidence/browser/consumer.json"
+      ],
+      "dependencies": "Signed brief, frozen population, independent decisions and full domain population counts.",
+      "status": "Passed",
+      "observation": "The 50,000-row test freezes 500 items in advance and enforces reviewed schema, tool, quota, consent and split gates. Known answers cover 500/500 and 480/500. Domain poststratification has exact simultaneous finite-population bounds and enumeration tests."
+    },
+    {
+      "id": "AT-07-01",
+      "priority": "P2",
+      "section": "07",
+      "heading": "07 · Interface standard",
+      "source_line": 201,
+      "requirement": "Design a polished, restrained desktop-first product for daily operations. Use a compact role-aware sidebar, project switcher, search, date scope, breadcrumbs, contextual actions and visible synthetic-data status. Use strong hierarchy, readable typography, consistent spacing, restrained navy and teal accents, semantic severity labels, accessible colors and tabular numerals. Prioritize a clear decision and next action on every screen. Avoid filler graphics, excessive cards and unexplained scores.",
+      "implementation": [
+        "web/src/main.tsx",
+        "web/src/Dashboard.tsx",
+        "web/src/style.css"
+      ],
+      "verification": [
+        "scripts/browser.mjs",
+        "scripts/primary-action-browser.mjs"
+      ],
+      "evidence": [
+        "reports/screenshots/overview-1440.png",
+        "evidence/browser/interaction.json",
+        "evidence/browser/accessibility.json"
+      ],
+      "dependencies": "Built frontend, local service and authenticated browser.",
+      "status": "Passed",
+      "observation": "The running role-scoped console shows project, dates, navigation, task actions, simulation status and accessible severity text. Desktop imagery comes from the live app."
+    },
+    {
+      "id": "AT-07-02",
+      "priority": "P2",
+      "section": "07",
+      "heading": "07 · Interface standard",
+      "source_line": 203,
+      "requirement": "Support 1440×900, 1280×800, tablet and mobile layouts. Make charts keyboard accessible with underlying data tables and downloadable values. Provide visible focus, labels, keyboard navigation, meaningful empty states and accessible error messages. Include column selection, sticky table headers, search, pagination, filter reset and detail drawers. Verify layout with real browser screenshots and fix clipping, unreadable charts and broken controls. Use a clear offline or degraded-state indicator when optional integrations are unavailable.",
+      "implementation": [
+        "web/src/Modules.tsx",
+        "web/src/main.tsx",
+        "web/src/Dashboard.tsx",
+        "web/src/style.css"
+      ],
+      "verification": [
+        "scripts/browser.mjs",
+        "scripts/annotation-browser.mjs"
+      ],
+      "evidence": [
+        "reports/screenshots/overview-1440.png",
+        "reports/screenshots/overview-1280.png",
+        "reports/screenshots/overview-768.png",
+        "reports/screenshots/overview-390.png",
+        "evidence/browser/accessibility.json",
+        "evidence/browser/primary-actions.json"
+      ],
+      "dependencies": "Built frontend, local service and authenticated browser.",
+      "status": "Passed",
+      "observation": "Four real viewport captures, chart/table toggles, downloads, forms, pagination and keyboard interactions are checked. Automated accessibility covers its saved page states."
+    },
+    {
+      "id": "AT-08-01",
+      "priority": "P2",
+      "section": "08",
+      "heading": "08 · Build sequence and verification",
+      "source_line": 207,
+      "requirement": "Complete each milestone with a runnable product, regression tests and updated progress. Keep the primary workflow usable as scope grows.",
+      "implementation": [
+        "PROGRESS.md",
+        "docs/decisions.md",
+        "scripts/acceptance.py"
+      ],
+      "verification": [
+        "scripts/clean_install.py",
+        "scripts/browser.mjs",
+        "tests/test_ops_workflows.py"
+      ],
+      "evidence": [
+        "PROGRESS.md",
+        "evidence/clean-install.json",
+        "evidence/browser/interaction.json",
+        "evidence/browser/restart.json",
+        "evidence/operation-suite.txt"
+      ],
+      "dependencies": "Isolated verification namespaces, local browser and recorded profile sizes.",
+      "status": "Passed",
+      "observation": "The dated progress checkpoints record runnable milestones, regression commands, failures and subsequent corrections. The multi-role primary workflow and its downloaded package were verified after a service restart. The seven stage rows below identify the evidence for each milestone."
+    },
+    {
+      "id": "AT-08-02",
+      "priority": "P2",
+      "section": "08",
+      "heading": "08 · Build sequence and verification",
+      "source_line": 211,
+      "requirement": "| 1 | Architecture, schema, authentication, seed fixtures, UI shell | Migrations from blank DB, role tests, first login |",
+      "implementation": [
+        "atlas/runtime.py",
+        "migrations/001_world.sql",
+        "atlas/server.py",
+        "web/src/main.tsx"
+      ],
+      "verification": [
+        "scripts/clean_install.py",
+        "tests/test_ops_workflows.py"
+      ],
+      "evidence": [
+        "evidence/clean-install.json",
+        "evidence/browser/interaction.json",
+        "evidence/operations-tests.txt"
+      ],
+      "dependencies": "Isolated verification namespaces, local browser and recorded profile sizes.",
+      "status": "Passed",
+      "observation": "A blank namespace was migrated and seeded. Authenticated role tests and browser login completed."
+    },
+    {
+      "id": "AT-08-03",
+      "priority": "P2",
+      "section": "08",
+      "heading": "08 · Build sequence and verification",
+      "source_line": 212,
+      "requirement": "| 2 | One end-to-end task, review, rework, audit, delivery and client decision | Browser test across roles, restart persistence, downloaded record |",
+      "implementation": [
+        "atlas/workflows.py",
+        "atlas/releases.py",
+        "atlas/downloads.py"
+      ],
+      "verification": [
+        "scripts/browser.mjs",
+        "scripts/package_consumer.py"
+      ],
+      "evidence": [
+        "evidence/browser/interaction.json",
+        "evidence/browser/restart.json",
+        "evidence/browser/consumer.json"
+      ],
+      "dependencies": "Isolated verification namespaces, local browser and recorded profile sizes.",
+      "status": "Passed",
+      "observation": "Distinct browser sessions completed correction, independent review, delivery and client feedback. A restarted service served the same downloadable package."
+    },
+    {
+      "id": "AT-08-04",
+      "priority": "P2",
+      "section": "08",
+      "heading": "08 · Build sequence and verification",
+      "source_line": 213,
+      "requirement": "| 3 | Full generator, client scoping, workforce, projects and dashboards | Population manifest, independent SQL reconciliations, saved filters |",
+      "implementation": [
+        "atlas/world.py",
+        "atlas/op_common.py",
+        "atlas/insights.py",
+        "atlas/qualifications.py"
+      ],
+      "verification": [
+        "tests/test_world.py",
+        "tests/test_planning_worker.py",
+        "tests/test_finance.py"
+      ],
+      "evidence": [
+        "evidence/world/full-seed-42.json",
+        "evidence/world/full-independent-sql.json",
+        "evidence/research/extended-metrics.json",
+        "evidence/browser/primary-actions.json"
+      ],
+      "dependencies": "Isolated verification namespaces, local browser and recorded profile sizes.",
+      "status": "Passed",
+      "observation": "The signed full population, scoped portfolios and assignments, saved filters and independent SQL totals are verified."
+    },
+    {
+      "id": "AT-08-05",
+      "priority": "P2",
+      "section": "08",
+      "heading": "08 · Build sequence and verification",
+      "source_line": 214,
+      "requirement": "| 4 | QA rules, anomaly models, calibration, disputes and incidents | Held-out report, leakage checks, incident recovery replay |",
+      "implementation": [
+        "atlas/research/quality.py",
+        "atlas/research/agreement.py",
+        "atlas/project_flows.py",
+        "atlas/world_diagnostics.py"
+      ],
+      "verification": [
+        "tests/test_research.py",
+        "tests/test_ops_workflows.py",
+        "tests/test_world.py"
+      ],
+      "evidence": [
+        "reports/research/full/model-card.json",
+        "evidence/world/full-incident-diagnostics.json",
+        "evidence/operations-tests.txt",
+        "evidence/research/browser.json"
+      ],
+      "dependencies": "Isolated verification namespaces, local browser and recorded profile sizes.",
+      "status": "Passed",
+      "observation": "Training/held-out reports, leakage controls, independent review disagreements and persisted incident verification have distinct test evidence."
+    },
+    {
+      "id": "AT-08-06",
+      "priority": "P2",
+      "section": "08",
+      "heading": "08 · Build sequence and verification",
+      "source_line": 215,
+      "requirement": "| 5 | Finance, optimization, forecasting and scenario comparison | Known-answer fixtures, ledger reconciliation, feasible and infeasible cases |",
+      "implementation": [
+        "atlas/finance_tools.py",
+        "atlas/research/planning.py"
+      ],
+      "verification": [
+        "tests/test_finance.py",
+        "tests/test_research.py"
+      ],
+      "evidence": [
+        "reports/research/simulations.json",
+        "evidence/browser/financial-impact.json",
+        "reports/research/workbook-verification.json"
+      ],
+      "dependencies": "Isolated verification namespaces, local browser and recorded profile sizes.",
+      "status": "Passed",
+      "observation": "Known-answer arithmetic, feasible/infeasible optimization, financial reconciliation and editable scenario outputs passed."
+    },
+    {
+      "id": "AT-08-07",
+      "priority": "P2",
+      "section": "08",
+      "heading": "08 · Build sequence and verification",
+      "source_line": 216,
+      "requirement": "| 6 | Benchmark runner, multilingual collection, assistant and release tools | Scored traces, consent test, grounded responses, package round trip |",
+      "implementation": [
+        "atlas/research/benchmark.py",
+        "atlas/research/language.py",
+        "atlas/language_collection.py",
+        "atlas/research/assistant.py",
+        "atlas/package_writer.py"
+      ],
+      "verification": [
+        "tests/test_research.py",
+        "tests/test_ops_workflows.py",
+        "scripts/package_consumer.py"
+      ],
+      "evidence": [
+        "evidence/research/replay-verification.json",
+        "evidence/browser/language.json",
+        "evidence/research/browser.json",
+        "evidence/browser/consumer.json"
+      ],
+      "dependencies": "Isolated verification namespaces, local browser and recorded profile sizes.",
+      "status": "Passed",
+      "observation": "Independent evidence covers scored traces, consent withdrawal, grounded questions and reloaded release formats."
+    },
+    {
+      "id": "AT-08-08",
+      "priority": "P2",
+      "section": "08",
+      "heading": "08 · Build sequence and verification",
+      "source_line": 217,
+      "requirement": "| 7 | Full-scale run, accessibility, performance, deployment and documentation | Clean-install log, measured timings, screenshots and acceptance matrix |",
+      "implementation": [
+        "scripts/generate_world.py",
+        "atlas/server.py",
+        "docs/operations.md"
+      ],
+      "verification": [
+        "scripts/clean_install.py",
+        "scripts/world_performance.py",
+        "scripts/browser.mjs"
+      ],
+      "evidence": [
+        "evidence/clean-install.json",
+        "evidence/world/full-seed-42.json",
+        "evidence/world/full-list-routes.json",
+        "evidence/world/full-tcp.json",
+        "evidence/browser/accessibility.json",
+        "reports/screenshots/overview-1440.png",
+        "docs/acceptance-matrix.md"
+      ],
+      "dependencies": "Isolated verification namespaces, local browser and recorded profile sizes.",
+      "status": "Passed",
+      "observation": "Separate local receipts cover installation, full/stress generation, accessibility, performance, screenshots and the acceptance register. This milestone concerns deployment preparation."
+    },
+    {
+      "id": "AT-08-09",
+      "priority": "P2",
+      "section": "08",
+      "heading": "08 · Build sequence and verification",
+      "source_line": 219,
+      "requirement": "Use isolated test databases. Include unit, property or invariant, API integration, role isolation, browser, regression, statistical and performance checks. Verify duplicate requests, network retries, failed worker recovery, concurrent acceptance, stale approvals, invalid uploads, release rollback, repeated seeds and backdated events. Confirm that joining multiple reviews and payments does not multiply volume or costs. Compare key dashboard totals to independently written SQL across full history and at least three filtered slices. Test every visible primary action and capture browser errors. Verify exports by parsing the files.",
+      "implementation": [
+        "atlas/operations.py",
+        "atlas/jobs.py",
+        "atlas/world_validation.py",
+        "atlas/metrics.py"
+      ],
+      "verification": [
+        "tests/test_ops_workflows.py",
+        "tests/test_planning_worker.py",
+        "scripts/primary-action-browser.mjs",
+        "scripts/package_consumer.py"
+      ],
+      "evidence": [
+        "evidence/browser/primary-actions.json",
+        "evidence/operation-actions.json",
+        "evidence/world/full-independent-sql.json",
+        "evidence/browser/consumer.json",
+        "evidence/operation-suite.txt"
+      ],
+      "dependencies": "Isolated verification namespaces, local browser and recorded profile sizes.",
+      "status": "Passed",
+      "observation": "Isolated tests cover stale/retried operations, scope, recovery, chronology, constraints, source-linked exports and full-history/three-slice SQL. Catalog form coverage is combined across three Chromium suites."
+    },
+    {
+      "id": "AT-08-10",
+      "priority": "P2",
+      "section": "08",
+      "heading": "08 · Build sequence and verification",
+      "source_line": 221,
+      "requirement": "Run both the quick demo and 500,000-attempt profile when feasible. Run the million-attempt stress configuration separately using bounded resources. Record hardware, software versions, seed, row counts, run times, memory, disk, query plans and failure rates. Target warm P95 below 500 ms for paginated lists and 2 seconds for dashboards with 10 concurrent local users over at least 100 requests per route. Report misses honestly and optimize measured bottlenecks. If constrained, checkpoint the full job, document the tested scale and provide a continuation command. Never extrapolate measurements as completed tests.",
+      "implementation": [
+        "atlas/world.py",
+        "atlas/server.py"
+      ],
+      "verification": [
+        "scripts/generate_world.py",
+        "scripts/world_performance.py",
+        "scripts/stress_anomaly.py"
+      ],
+      "evidence": [
+        "evidence/world/chronological-full-seed-42.json",
+        "evidence/world/stress-seed-42.json",
+        "evidence/world/chronological-full-lists.json",
+        "evidence/world/chronological-full-http.json",
+        "evidence/world/full-tcp-current.json",
+        "evidence/world/full-tcp-after-fix.json",
+        "evidence/world/stress-anomaly.json"
+      ],
+      "dependencies": "Full and separate million-attempt namespaces, healthy local TCP service and ten sessions.",
+      "status": "Passed",
+      "observation": "Signed chronological v3 full profile: 14 paginated routes, 100 calls per route and ten identities. List P95 range 26.32–42.44 ms; dashboard P95 194.83 ms against 2,000 ms. All these measured latency targets passed. The matched v2 before/after query correction reduced dashboard P95 from 11,068.13 to 337.39 ms. The v3 benchmark, client and assistant histories were empty. The separate million-attempt profile has its own rule scan."
+    },
+    {
+      "id": "AT-09-01",
+      "priority": "P3",
+      "section": "09",
+      "heading": "09 · Handover package",
+      "source_line": 225,
+      "requirement": "Deliver these actual artifacts in organized folders. Generate related reports from shared data so totals agree. Keep private demo credentials out of screenshots and source control.",
+      "implementation": [
+        "scripts/handover.py",
+        "atlas/reporting.py",
+        "README.md"
+      ],
+      "verification": [
+        "scripts/handover.py",
+        "scripts/verify_links.py"
+      ],
+      "evidence": [
+        "reports/corrected-pilot/executive-report.pdf",
+        "reports/corrected-pilot/client-update.md",
+        "reports/corrected-pilot/post-incident-review.md",
+        "evidence/browser/financial-impact.json"
+      ],
+      "dependencies": "Generated artifacts, shared registry and signed simulation baselines.",
+      "status": "Passed",
+      "observation": "Engineering, leadership, research, portfolio and operating materials exist locally. Corrected-pilot reports share evidence IDs and measured simulated amounts."
+    },
+    {
+      "id": "AT-09-02",
+      "priority": "P3",
+      "section": "09",
+      "heading": "09 · Handover package",
+      "source_line": 227,
+      "requirement": "- Engineering — source, lockfiles, migrations, seed scripts, sample exports, API reference, architecture and ER diagrams, environment configuration, CI checks, Docker setup, health checks, deployment instructions, access matrix, backup/restore runbook and troubleshooting.",
+      "implementation": [
+        "docs/architecture.md",
+        "compose.yaml",
+        ".github/workflows/test.yml",
+        ".env.example",
+        "atlas/storage.py"
+      ],
+      "verification": [
+        "scripts/clean_install.py",
+        "tests/test_finance.py",
+        "scripts/verify_links.py"
+      ],
+      "evidence": [
+        "evidence/clean-install.json",
+        "docs/openapi.json",
+        "docs/dependency-licenses.md",
+        "docs/entity-relationships.md",
+        "docs/access.md",
+        "docs/operations.md"
+      ],
+      "dependencies": "Generated artifacts, shared registry and signed simulation baselines.",
+      "status": "Passed",
+      "observation": "Source, lockfiles, migrations, samples, developer setup, CI, container configuration and restore instructions exist. Native operational verification and PostgreSQL handover are explicitly distinguished."
+    },
+    {
+      "id": "AT-09-03",
+      "priority": "P3",
+      "section": "09",
+      "heading": "09 · Handover package",
+      "source_line": 228,
+      "requirement": "- Project leadership — charter, business and technical requirements, statement of work, roadmap, acceptance matrix, RACI, staffing plan, editable financial model with formulas and scenario inputs, risk register, decision log, change request, sprint report, client status update, incident report, root cause analysis and retrospective. Populate with Northstar examples and named fictional owners, dates, alternatives and consequences.",
+      "implementation": [
+        "atlas/briefs.py",
+        "atlas/planning.py",
+        "atlas/finance_tools.py",
+        "scripts/handover.py"
+      ],
+      "verification": [
+        "tests/test_briefs.py",
+        "scripts/build-financial-model.mjs",
+        "scripts/verify_links.py"
+      ],
+      "evidence": [
+        "docs/leadership/northstar.md",
+        "reports/research/northstar-financial-model.xlsx",
+        "reports/research/workbook-verification.json",
+        "reports/corrected-pilot/post-incident-review.md",
+        "reports/corrected-pilot/client-update.md"
+      ],
+      "dependencies": "Generated artifacts, shared registry and signed simulation baselines.",
+      "status": "Passed",
+      "observation": "The populated leadership pack includes requirements, responsibility assignments, planning/issue decisions and consequences, linked reports, and a separately verified editable formula workbook."
+    },
+    {
+      "id": "AT-09-04",
+      "priority": "P3",
+      "section": "09",
+      "heading": "09 · Handover package",
+      "source_line": 229,
+      "requirement": "- Quality and research — annotation handbook, gold examples, calibration exercise, audit plan, data dictionary, validation SQL, data cards, benchmark guide, experiment configurations, model cards, error analysis and limitations.",
+      "implementation": [
+        "atlas/research/quality.py",
+        "atlas/research/benchmark.py",
+        "atlas/world_validation.py",
+        "atlas/metrics.py"
+      ],
+      "verification": [
+        "tests/test_research.py",
+        "scripts/validate_world.py",
+        "scripts/verify_links.py"
+      ],
+      "evidence": [
+        "docs/quality/handbook.md",
+        "docs/annotation-and-audit.md",
+        "docs/data-dictionary.md",
+        "docs/validation.sql",
+        "docs/research/methods.md",
+        "reports/research/full/model-card.json",
+        "reports/research/intent-card.json"
+      ],
+      "dependencies": "Generated artifacts, shared registry and signed simulation baselines.",
+      "status": "Passed",
+      "observation": "Annotation, calibration and audit guidance accompanies data and benchmark documentation, experiment configurations, error analyses and controlled model results."
+    },
+    {
+      "id": "AT-09-05",
+      "priority": "P3",
+      "section": "09",
+      "heading": "09 · Handover package",
+      "source_line": 230,
+      "requirement": "- Portfolio — concise README with setup and demo path, real screenshots of running software, five component case studies, a two-minute recruiter walkthrough, a ten-minute technical demonstration, an executive PDF, interview questions with evidence-based answers and résumé bullets explicitly describing the simulation. Link results to scripts, run IDs and artifacts. Explain a concrete quality–cost–deadline decision.",
+      "implementation": [
+        "README.md",
+        "scripts/handover.py",
+        "atlas/reporting.py"
+      ],
+      "verification": [
+        "scripts/browser.mjs",
+        "scripts/build-financial-model.mjs",
+        "scripts/verify_links.py"
+      ],
+      "evidence": [
+        "docs/portfolio/case-studies.md",
+        "docs/portfolio/walkthroughs.md",
+        "reports/screenshots/overview-1440.png",
+        "reports/corrected-pilot/executive-report.pdf",
+        "evidence/browser/financial-impact.json"
+      ],
+      "dependencies": "Generated artifacts, shared registry and signed simulation baselines.",
+      "status": "Passed",
+      "observation": "Five case studies, two timed walkthroughs, authentic running screenshots, an executive PDF, interview responses and explicitly simulated résumé examples link to reproducible artifacts."
+    },
+    {
+      "id": "AT-09-06",
+      "priority": "P3",
+      "section": "09",
+      "heading": "09 · Handover package",
+      "source_line": 231,
+      "requirement": "- Operations — local startup and shutdown, demo accounts by role, exact steps to reproduce Northstar, reset instructions, production-readiness gaps and an optional cloud deployment plan. Keep public deployment and external publication separate from local completion.",
+      "implementation": [
+        "atlasctl.py",
+        "atlas/runtime.py",
+        "docs/operations.md"
+      ],
+      "verification": [
+        "tests/test_runtime.py",
+        "scripts/clean_install.py"
+      ],
+      "evidence": [
+        "docs/northstar-demo.md",
+        "docs/operations.md",
+        "docs/access.md",
+        "evidence/clean-install.json"
+      ],
+      "dependencies": "Generated artifacts, shared registry and signed simulation baselines.",
+      "status": "Passed",
+      "observation": "The local guide covers role accounts, recovery, stop/reset, Northstar reproduction, deployment gaps and an optional cloud preparation plan. No public release is implied."
+    },
+    {
+      "id": "AT-10-01",
+      "priority": "P3",
+      "section": "10",
+      "heading": "10 · Final response to the owner",
+      "source_line": 235,
+      "requirement": "Start with how to open Atlas, the verified local URL if running, and the shortest clean-start command. Provide links or paths to the repository, reports, screenshots, test results and demo guide. Summarize completed modules, actual generated counts, measured results, remaining constraints and disabled optional integrations. Include a requirement-by-requirement status table with passed, failed, blocked and unverified clearly distinguished. State what was simulated and what was measured. Give precise recovery commands for any genuine blocker.",
+      "implementation": [
+        "docs/owner-handover.md",
+        "README.md",
+        "docs/northstar-demo.md",
+        "scripts/acceptance.py"
+      ],
+      "verification": [
+        "scripts/verify_links.py",
+        "atlas/cli.py",
+        "scripts/clean_install.py"
+      ],
+      "evidence": [
+        "docs/owner-handover.md",
+        "evidence/local-readiness.json",
+        "evidence/clean-install.json",
+        "docs/acceptance-matrix.md",
+        "docs/operations.md"
+      ],
+      "dependencies": "Live readiness at owner handover and the actual final chat response.",
+      "status": "Passed",
+      "observation": "The owner handover opens with the verified local URL and clean-start command. It links the complete status table, measured population and timing receipts, reports, screenshots, test evidence, simulation limits and platform-specific recovery commands."
+    },
+    {
+      "id": "AT-10-02",
+      "priority": "P3",
+      "section": "10",
+      "heading": "10 · Final response to the owner",
+      "source_line": 237,
+      "requirement": "Begin now by inspecting the workspace, recording the plan and implementing the first working workflow. Continue through delivery and verification. Do not stop after presenting a plan.",
+      "implementation": [
+        "atlas/operations.py",
+        "PROGRESS.md"
+      ],
+      "verification": [
+        "scripts/browser.mjs",
+        "tests/test_ops_workflows.py"
+      ],
+      "evidence": [
+        "PROGRESS.md",
+        "evidence/browser/interaction.json",
+        "evidence/browser/restart.json"
+      ],
+      "dependencies": "Verified runtime, stable artifact links and the owner-facing delivery message.",
+      "status": "Passed",
+      "observation": "The workspace progressed beyond planning to a runnable authenticated workflow and verified delivery, restart and consumer readback."
+    }
+  ]
+}

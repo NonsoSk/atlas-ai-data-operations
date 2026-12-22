@@ -1,0 +1,1 @@
+.researchInputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:10px}.research .tablewrap{max-width:100%;overflow:auto}.research table{min-width:440px}.research td{max-width:300px;overflow-wrap:anywhere}.research details{margin:10px 0}.research summary{cursor:pointer}.research .evidenceRow{padding:8px 0}.research .result p{margin:8px 0}

@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-22",
+  "source_commit": "142ee8c89b7ab46e2f21e395554eb7db3f015a6b",
+  "scope": "Local publication review of the Atlas simulation. Baseline application source plus the documentation and audit helpers in this change.",
+  "platform": "macOS arm64",
+  "python": "3.14.8",
+  "node": "26.13.0",
+  "python_tests": {
+    "command": "python -m pytest -q tests",
+    "passed": 115,
+    "skipped_without_private_postgres": 2,
+    "subtests_passed": 4,
+    "seconds": 69.35,
+    "warnings": [
+      "Starlette TestClient HTTP client deprecation"
+    ]
+  },
+  "postgres_tests": {
+    "command": "python scripts/verify_pg_registry.py --pg-bin /path/to/postgresql/bin --http",
+    "postgres_major": 18,
+    "isolated_cluster": true,
+    "tests_passed_including_two_opt_in_checks": 4,
+    "pytest_seconds": 2.72,
+    "warnings": [
+      "Starlette TestClient HTTP client deprecation"
+    ]
+  },
+  "frontend": {
+    "locked_npm_install": "passed using local npm cache",
+    "npm_test": {
+      "passed": 3,
+      "seconds": 0.183
+    },
+    "npm_run_build": "passed TypeScript and Vite",
+    "warnings": [
+      "npm dependency deprecation",
+      "production bundle size advisory"
+    ]
+  },
+  "bootstrap": {
+    "command": "python3 atlasctl.py demo",
+    "isolated_port_override": true,
+    "dependency_source": "Offline copies of locked wheels",
+    "verified": [
+      "lead login",
+      "authorized project and portfolio",
+      "dashboard",
+      "QA and benchmark results",
+      "backup",
+      "temporary restore",
+      "stop"
+    ],
+    "restored_attempts_before_new_work": 5000,
+    "foreign_key_errors": 0,
+    "scope": "Native clean application export. Public package-index installation was not repeated.",
+    "seconds_from_empty_export_to_ready": 73.98
+  },
+  "further_evidence": {
+    "browser": "docs/assets/evidence/browser-tour.json",
+    "pilot": "docs/assets/evidence/northstar-pilot.json",
+    "workbook": "docs/assets/evidence/staffing-scenarios.json",
+    "quality": "docs/assets/evidence/quality-review.json",
+    "benchmark": "docs/assets/evidence/benchmark-comparison.json",
+    "language": "docs/assets/evidence/language-workflow.json",
+    "archived_requirement_dispositions": "evidence/independent/requirements.json"
+  },
+  "all_stages_in_disposable_export": {
+    "command": "ATLAS_PG_BIN=/path/to/postgresql/bin .venv/bin/python atlasctl.py verify --name demo --port PORT",
+    "result": "passed",
+    "stages": [
+      {
+        "step": "Python regression suite",
+        "passed": true,
+        "seconds": 43.702
+      },
+      {
+        "step": "Frontend tests",
+        "passed": true,
+        "seconds": 0.403
+      },
+      {
+        "step": "TypeScript and production build",
+        "passed": true,
+        "seconds": 3.155
+      },
+      {
+        "step": "Cross-role pilot, accessibility and restart",
+        "passed": true,
+        "seconds": 16.908
+      },
+      {
+        "step": "Precise annotations",
+        "passed": true,
+        "seconds": 5.223
+      },
+      {
+        "step": "Language consent and audio",
+        "passed": true,
+        "seconds": 3.8
+      },
+      {
+        "step": "Mapped dataset and release handoff",
+        "passed": true,
+        "seconds": 3.463
+      },
+      {
+        "step": "Research interactions",
+        "passed": true,
+        "seconds": 4.883
+      },
+      {
+        "step": "Transactional and specialist controls",
+        "passed": true,
+        "seconds": 19.948
+      },
+      {
+        "step": "Keyboard, navigation, filters and export controls",
+        "passed": true,
+        "seconds": 6.432
+      },
+      {
+        "step": "validate",
+        "passed": true,
+        "seconds": 0.086
+      },
+      {
+        "step": "report",
+        "passed": true,
+        "seconds": 0.384
+      },
+      {
+        "step": "backup",
+        "passed": true,
+        "seconds": 0.083
+      },
+      {
+        "step": "restore-test",
+        "passed": true,
+        "seconds": 0.068
+      },
+      {
+        "step": "Benchmark archive readback",
+        "passed": true,
+        "seconds": 0.506
+      },
+      {
+        "step": "Private PostgreSQL registry, permissions and HTTP readback",
+        "passed": true,
+        "seconds": 4.389
+      },
+      {
+        "step": "Repository document links",
+        "passed": true,
+        "seconds": 0.109
+      }
+    ],
+    "sum_stage_seconds": 113.542
+  },
+  "historical_register_regeneration": {
+    "command": "python3 scripts/acceptance.py --check",
+    "result": "failed",
+    "observed_in": [
+      "unchanged source commit",
+      "publication working tree"
+    ],
+    "reason": "Archived transactional action evidence does not match the current catalog. The historical register was retained. Current dispositions come from evidence/independent/requirements.json."
+  }
+}

@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import {createRequire} from 'node:module';
+import vm from 'node:vm';
+import ts from 'typescript';
+const [repo,out]=process.argv.slice(2);
+const text=fs.readFileSync(repo+'/web/src/shared.tsx','utf8');
+const js=ts.transpileModule(text,{compilerOptions:{module:ts.ModuleKind.CommonJS,jsx:ts.JsxEmit.ReactJSX}}).outputText;
+const exports={};let file;
+vm.runInNewContext(js,{exports,require:createRequire(import.meta.url),Blob,URL:{createObjectURL(v){file=v;return 'blob:fixture'},revokeObjectURL(){}},document:{createElement(){return{click(){}}}},setTimeout(){}});
+const rows=[{margin:-125,signedText:'-125',source:{sheet:'Inputs'}},{margin:36,signedText:'safe',source:{sheet:'Notes'},note:'later column'}];
+exports.csvDownload('types.csv',rows);
+const actual=await file.text();
+const expected='"margin","signedText","source","note"\r\n"-125","\'-125","{""sheet"":""Inputs""}",""\r\n"36","safe","{""sheet"":""Notes""}","later column"';
+fs.writeFileSync(out,JSON.stringify({rows,actual,expected,passed:actual===expected},null,2)+'\n');

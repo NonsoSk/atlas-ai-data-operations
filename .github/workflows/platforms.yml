@@ -1,0 +1,25 @@
+name: Native platform portability
+on: [workflow_dispatch]
+jobs:
+  local-cli:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.14'}
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - run: npm test
+      - run: python atlasctl.py seed --profile tiny --name portability
+      - run: python atlasctl.py validate --name portability
+      - name: Verify sessions, 150 permission combinations, restart and restored job download
+        run: python scripts/independent/native_check.py --with-artifacts --profile demo --output platform-receipt.json
+      - name: Print the verification receipt
+        if: always()
+        run: python -c "from pathlib import Path; p=Path('platform-receipt.json'); print(p.read_text() if p.exists() else 'No execution receipt produced')"

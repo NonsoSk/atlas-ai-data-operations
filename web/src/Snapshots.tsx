@@ -1,0 +1,7 @@
+import React,{useState} from 'react';
+import {useQuery,useQueryClient} from '@tanstack/react-query';
+import {api,Row,Err,DataView} from './shared';
+export default function Snapshots({project,filters}:{project:number,filters:Row}){
+ const q=useQueryClient(),[key,setKey]=useState(0),[err,setErr]=useState<any>(),[busy,setBusy]=useState(false);const list=useQuery({queryKey:['snapshots',project],queryFn:()=>api('/snapshots?project_id='+project)});const detail=useQuery({queryKey:['snapshot',project,key],queryFn:()=>api('/snapshots?project_id='+project+'&id='+key),enabled:!!key});
+ return <details><summary>Freeze or inspect a reporting snapshot</summary><form onSubmit={async e=>{e.preventDefault();const name=new FormData(e.currentTarget).get('name');setBusy(true);try{const r=await api('/snapshots',{project_id:project,name,filters});await q.invalidateQueries({queryKey:['snapshots',project]});setKey(r.id);setErr(null)}catch(e){setErr(e)}finally{setBusy(false)}}}><label>Snapshot name<input name="name" required maxLength={80}/></label><button className="outline" disabled={busy}>Freeze current metrics</button></form>{err&&<Err error={err}/>}<label>Frozen snapshots<select value={key} onChange={e=>setKey(+e.target.value)}><option value="0">Select a snapshot</option>{list.data?.rows.map((r:Row)=><option key={r.id} value={r.id}>{r.name} · {r.economic_at.slice(0,10)}</option>)}</select></label>{detail.data&&<DataView data={{economic_at:detail.data.economic_at,checksum:detail.data.checksum,...detail.data.payload}}/>}</details>
+}

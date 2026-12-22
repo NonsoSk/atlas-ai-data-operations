@@ -1,0 +1,58 @@
+{
+  "task": 5098,
+  "release": 3,
+  "posted": [
+    {
+      "id": 40001,
+      "task_id": 5098,
+      "kind": "cost",
+      "amount_cents": 694,
+      "source_key": "handling-5001"
+    },
+    {
+      "id": 40002,
+      "task_id": 5098,
+      "kind": "cost",
+      "amount_cents": 265,
+      "source_key": "review-5001-101"
+    },
+    {
+      "id": 40003,
+      "task_id": 5098,
+      "kind": "cost",
+      "amount_cents": 694,
+      "source_key": "handling-5002"
+    },
+    {
+      "id": 40004,
+      "task_id": 5098,
+      "kind": "cost",
+      "amount_cents": 265,
+      "source_key": "review-5002-101"
+    },
+    {
+      "id": 40005,
+      "task_id": 5098,
+      "kind": "cost",
+      "amount_cents": 283,
+      "source_key": "audit-5"
+    },
+    {
+      "id": 40006,
+      "task_id": 5098,
+      "kind": "revenue",
+      "amount_cents": 3000,
+      "source_key": "client-accept-5098"
+    }
+  ],
+  "cost_cents": 2201,
+  "revenue_cents": 3000,
+  "contribution_cents": 799,
+  "report_population": {
+    "baseline_attempts": 5000,
+    "baseline_content_sha256": "1d8a5652ef471d5bad98bccddbc9e8e90898868a7634ab244d9f49120924fcb1",
+    "generator_version": 2,
+    "profile": "demo",
+    "seed": 42
+  }
+}

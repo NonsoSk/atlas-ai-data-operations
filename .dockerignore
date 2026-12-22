@@ -1,0 +1,12 @@
+.git
+.env
+.env.*
+data
+.venv
+.cache
+node_modules
+**/__pycache__
+reports
+evidence
+.atlas/
+Atlas-GitHub-Documentation-Prompt.md

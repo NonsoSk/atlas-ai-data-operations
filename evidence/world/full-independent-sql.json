@@ -1,0 +1,239 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "tested_attempts": 500000,
+  "method": "Actual authenticated HTTP responses reconciled to independently constructed SQL scoped to project 1.",
+  "scopes": {
+    "all": {
+      "throughput": {
+        "numerator": 13799,
+        "denominator": null,
+        "api_numerator": 13799,
+        "api_denominator": 50000,
+        "match": true
+      },
+      "gross_submissions": {
+        "numerator": 26970,
+        "denominator": null,
+        "api_numerator": 26970,
+        "api_denominator": null,
+        "match": true
+      },
+      "first_pass_yield": {
+        "numerator": 13417,
+        "denominator": 15767,
+        "api_numerator": 13417,
+        "api_denominator": 15767,
+        "match": true
+      },
+      "rework_rate": {
+        "numerator": 2350,
+        "denominator": 15767,
+        "api_numerator": 2350,
+        "api_denominator": 15767,
+        "match": true
+      },
+      "cost": {
+        "numerator": 33794544,
+        "denominator": 100,
+        "api_numerator": 33794544,
+        "api_denominator": 100,
+        "match": true
+      },
+      "recognized_revenue": {
+        "numerator": 29898000,
+        "denominator": 100,
+        "api_numerator": 29898000,
+        "api_denominator": 100,
+        "match": true
+      },
+      "margin": {
+        "numerator": -3896544,
+        "denominator": 29898000,
+        "api_numerator": -3896544,
+        "api_denominator": 29898000,
+        "match": true
+      },
+      "client_acceptance": {
+        "numerator": 9966,
+        "denominator": 10326,
+        "api_numerator": 9966,
+        "api_denominator": 10326,
+        "match": true
+      }
+    },
+    "domain": {
+      "throughput": {
+        "numerator": 837,
+        "denominator": null,
+        "api_numerator": 837,
+        "api_denominator": 50000,
+        "match": true
+      },
+      "gross_submissions": {
+        "numerator": 1660,
+        "denominator": null,
+        "api_numerator": 1660,
+        "api_denominator": null,
+        "match": true
+      },
+      "first_pass_yield": {
+        "numerator": 815,
+        "denominator": 970,
+        "api_numerator": 815,
+        "api_denominator": 970,
+        "match": true
+      },
+      "rework_rate": {
+        "numerator": 155,
+        "denominator": 970,
+        "api_numerator": 155,
+        "api_denominator": 970,
+        "match": true
+      },
+      "cost": {
+        "numerator": 1986730,
+        "denominator": 100,
+        "api_numerator": 1986730,
+        "api_denominator": 100,
+        "match": true
+      },
+      "recognized_revenue": {
+        "numerator": 1815000,
+        "denominator": 100,
+        "api_numerator": 1815000,
+        "api_denominator": 100,
+        "match": true
+      },
+      "margin": {
+        "numerator": -171730,
+        "denominator": 1815000,
+        "api_numerator": -171730,
+        "api_denominator": 1815000,
+        "match": true
+      },
+      "client_acceptance": {
+        "numerator": 605,
+        "denominator": 631,
+        "api_numerator": 605,
+        "api_denominator": 631,
+        "match": true
+      }
+    },
+    "cohort": {
+      "throughput": {
+        "numerator": 3310,
+        "denominator": null,
+        "api_numerator": 3310,
+        "api_denominator": 50000,
+        "match": true
+      },
+      "gross_submissions": {
+        "numerator": 6985,
+        "denominator": null,
+        "api_numerator": 6985,
+        "api_denominator": null,
+        "match": true
+      },
+      "first_pass_yield": {
+        "numerator": 3170,
+        "denominator": 4068,
+        "api_numerator": 3170,
+        "api_denominator": 4068,
+        "match": true
+      },
+      "rework_rate": {
+        "numerator": 898,
+        "denominator": 4068,
+        "api_numerator": 898,
+        "api_denominator": 4068,
+        "match": true
+      },
+      "cost": {
+        "numerator": 7687062,
+        "denominator": 100,
+        "api_numerator": 7687062,
+        "api_denominator": 100,
+        "match": true
+      },
+      "recognized_revenue": {
+        "numerator": 7107000,
+        "denominator": 100,
+        "api_numerator": 7107000,
+        "api_denominator": 100,
+        "match": true
+      },
+      "margin": {
+        "numerator": -580062,
+        "denominator": 7107000,
+        "api_numerator": -580062,
+        "api_denominator": 7107000,
+        "match": true
+      },
+      "client_acceptance": {
+        "numerator": 2369,
+        "denominator": 2463,
+        "api_numerator": 2369,
+        "api_denominator": 2463,
+        "match": true
+      }
+    },
+    "version_and_period": {
+      "throughput": {
+        "numerator": 1456,
+        "denominator": null,
+        "api_numerator": 1456,
+        "api_denominator": 50000,
+        "match": true
+      },
+      "gross_submissions": {
+        "numerator": 3462,
+        "denominator": null,
+        "api_numerator": 3462,
+        "api_denominator": null,
+        "match": true
+      },
+      "first_pass_yield": {
+        "numerator": 1356,
+        "denominator": 2004,
+        "api_numerator": 1356,
+        "api_denominator": 2004,
+        "match": true
+      },
+      "rework_rate": {
+        "numerator": 648,
+        "denominator": 2004,
+        "api_numerator": 648,
+        "api_denominator": 2004,
+        "match": true
+      },
+      "cost": {
+        "numerator": 3761088,
+        "denominator": 100,
+        "api_numerator": 3761088,
+        "api_denominator": 100,
+        "match": true
+      },
+      "recognized_revenue": {
+        "numerator": 3141000,
+        "denominator": 100,
+        "api_numerator": 3141000,
+        "api_denominator": 100,
+        "match": true
+      },
+      "margin": {
+        "numerator": -620088,
+        "denominator": 3141000,
+        "api_numerator": -620088,
+        "api_denominator": 3141000,
+        "match": true
+      },
+      "client_acceptance": {
+        "numerator": 1047,
+        "denominator": 1096,
+        "api_numerator": 1047,
+        "api_denominator": 1096,
+        "match": true
+      }
+    }
+  }
+}

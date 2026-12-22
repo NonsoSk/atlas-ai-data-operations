@@ -1,0 +1,13 @@
+{
+  "label": "Synthetic data • Portfolio simulation",
+  "contracts": 1000,
+  "trajectories": 2000,
+  "saved_outputs": 1900,
+  "steps": 4000,
+  "successes": {
+    "careful": 1000,
+    "shortcut": 300
+  },
+  "read_only_sql_case_count": 100,
+  "archive_sha256": "5716a7c1931e276c1f9b44328835741aaf9a54620e20b888dd0527b2830f7680"
+}

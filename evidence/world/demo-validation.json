@@ -1,0 +1,341 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "profile": "demo",
+  "baseline_check": true,
+  "passed": true,
+  "violations": {
+    "submission before work creation": 0,
+    "review before submission": 0,
+    "own or unqualified review": 0,
+    "correction without prior return": 0,
+    "accepted without human support": 0,
+    "historical delivery without evidence": 0,
+    "wrong delivery grain": 0,
+    "payment differs from earning allocations": 0,
+    "wrong beneficiary or premature payment": 0,
+    "wrong recognized historical revenue": 0,
+    "quota mismatch": 0,
+    "attempt outside workforce schedule": 0,
+    "attempt outside project window": 0,
+    "foreign key violations": 0,
+    "manifest checksum mismatch": 0,
+    "manifest/population mismatch": 0,
+    "size/allocation mismatch": 0
+  },
+  "counts": {
+    "clients": 4,
+    "projects": 8,
+    "domains": 20,
+    "work_items": 5027,
+    "attempts": 5000,
+    "reviews": 3500,
+    "payments": 1000,
+    "ledger": 10367,
+    "world_deliveries": 2017,
+    "workers_by_role": {
+      "admin": 1,
+      "client": 4,
+      "contributor": 96,
+      "executive": 1,
+      "expert": 8,
+      "finance": 1,
+      "lead": 4,
+      "operations": 1,
+      "qa": 1,
+      "reviewer": 20
+    },
+    "reviewed_attempts": 3000,
+    "unreviewed_attempts": 2000,
+    "additional_reviews": 500,
+    "months": 18
+  },
+  "distributions": {
+    "active_minutes_histogram": [
+      {
+        "bin": "a. 0\u201310",
+        "n": 674
+      },
+      {
+        "bin": "b. 10\u201320",
+        "n": 2644
+      },
+      {
+        "bin": "c. 20\u201340",
+        "n": 1505
+      },
+      {
+        "bin": "d. 40\u201380",
+        "n": 173
+      },
+      {
+        "bin": "e. 80+",
+        "n": 4
+      }
+    ],
+    "cohort_version_reviewed": [
+      {
+        "cohort": "Cedar",
+        "guideline_version": 1,
+        "decisions": 972,
+        "returns": 133
+      },
+      {
+        "cohort": "Harbor",
+        "guideline_version": 1,
+        "decisions": 843,
+        "returns": 99
+      },
+      {
+        "cohort": "Juniper",
+        "guideline_version": 1,
+        "decisions": 960,
+        "returns": 114
+      },
+      {
+        "cohort": "Juniper",
+        "guideline_version": 2,
+        "decisions": 27,
+        "returns": 12
+      },
+      {
+        "cohort": "Meridian",
+        "guideline_version": 1,
+        "decisions": 698,
+        "returns": 91
+      }
+    ],
+    "attempts_by_month": [
+      {
+        "month": "2025-06",
+        "n": 260
+      },
+      {
+        "month": "2025-07",
+        "n": 290
+      },
+      {
+        "month": "2025-08",
+        "n": 270
+      },
+      {
+        "month": "2025-09",
+        "n": 270
+      },
+      {
+        "month": "2025-10",
+        "n": 290
+      },
+      {
+        "month": "2025-11",
+        "n": 260
+      },
+      {
+        "month": "2025-12",
+        "n": 270
+      },
+      {
+        "month": "2026-01",
+        "n": 270
+      },
+      {
+        "month": "2026-02",
+        "n": 240
+      },
+      {
+        "month": "2026-03",
+        "n": 290
+      },
+      {
+        "month": "2026-04",
+        "n": 270
+      },
+      {
+        "month": "2026-05",
+        "n": 260
+      },
+      {
+        "month": "2026-06",
+        "n": 270
+      },
+      {
+        "month": "2026-07",
+        "n": 280
+      },
+      {
+        "month": "2026-08",
+        "n": 280
+      },
+      {
+        "month": "2026-09",
+        "n": 340
+      },
+      {
+        "month": "2026-10",
+        "n": 320
+      },
+      {
+        "month": "2026-11",
+        "n": 270
+      }
+    ],
+    "agreement_distribution": [
+      {
+        "agreement": "hourly",
+        "people": 104
+      },
+      {
+        "agreement": "per_task",
+        "people": 24
+      }
+    ],
+    "domain_coverage": [
+      {
+        "name": "Finance",
+        "tasks": 250,
+        "accepted": 131
+      },
+      {
+        "name": "Accounting",
+        "tasks": 469,
+        "accepted": 242
+      },
+      {
+        "name": "E-commerce",
+        "tasks": 701,
+        "accepted": 361
+      },
+      {
+        "name": "Logistics",
+        "tasks": 182,
+        "accepted": 94
+      },
+      {
+        "name": "Procurement",
+        "tasks": 211,
+        "accepted": 112
+      },
+      {
+        "name": "Customer support",
+        "tasks": 31,
+        "accepted": 14
+      },
+      {
+        "name": "Software engineering",
+        "tasks": 21,
+        "accepted": 12
+      },
+      {
+        "name": "Analytics",
+        "tasks": 201,
+        "accepted": 100
+      },
+      {
+        "name": "Statistics",
+        "tasks": 413,
+        "accepted": 212
+      },
+      {
+        "name": "Marketing",
+        "tasks": 495,
+        "accepted": 267
+      },
+      {
+        "name": "HR",
+        "tasks": 95,
+        "accepted": 45
+      },
+      {
+        "name": "Education",
+        "tasks": 11,
+        "accepted": 5
+      },
+      {
+        "name": "Legal document classification",
+        "tasks": 21,
+        "accepted": 11
+      },
+      {
+        "name": "Insurance",
+        "tasks": 497,
+        "accepted": 259
+      },
+      {
+        "name": "Travel",
+        "tasks": 626,
+        "accepted": 325
+      },
+      {
+        "name": "Agriculture",
+        "tasks": 307,
+        "accepted": 154
+      },
+      {
+        "name": "Manufacturing",
+        "tasks": 354,
+        "accepted": 193
+      },
+      {
+        "name": "Energy",
+        "tasks": 142,
+        "accepted": 77
+      },
+      {
+        "name": "Public administration",
+        "tasks": 0,
+        "accepted": 0
+      },
+      {
+        "name": "Language services",
+        "tasks": 0,
+        "accepted": 0
+      }
+    ],
+    "backlog": [
+      {
+        "status": "disputed",
+        "n": 31,
+        "oldest_days": 537.7
+      },
+      {
+        "status": "open",
+        "n": 96,
+        "oldest_days": 1.0
+      },
+      {
+        "status": "rework",
+        "n": 825,
+        "oldest_days": 546.7
+      },
+      {
+        "status": "submitted",
+        "n": 1461,
+        "oldest_days": 547.0
+      }
+    ]
+  },
+  "export": {
+    "label": "Synthetic data \u2022 Portfolio simulation",
+    "schema_version": 1,
+    "rows": 100,
+    "columns": [
+      "attempt_id",
+      "task_id",
+      "project",
+      "domain",
+      "submitted_at",
+      "attempt_no",
+      "status",
+      "active_minutes",
+      "source",
+      "answer"
+    ],
+    "sha256": {
+      "attempts-v1.csv": "b4f88e0bdc98494a98a8d50586abe31da3e32edba7522274bd30da762376f8b5",
+      "attempts-v1.jsonl": "2a7bfe0d0c901f65d0dfcdedf0769f684439eb5d7299188a7bbf37c3918c5d4e",
+      "attempts-v1.parquet": "ad362a705cee653ac7cb81a5cf10e9732040e5fdade42a9d6ab355ef87a3a908"
+    },
+    "purpose": "Engineering sample from ordered historical attempts, including unresolved cases. Internal simulation only."
+  },
+  "consumer_verified_rows": 100,
+  "elapsed_seconds": 0.401
+}

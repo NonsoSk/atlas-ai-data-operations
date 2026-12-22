@@ -1,0 +1,28 @@
+{
+  "server_version": "18.7",
+  "package_bytes": 1800270,
+  "sha256": "127d790f8601b40926a46e29944cc2b9bbe8dd0bd598167f5d12185d21a1d8a0",
+  "chunk_rows": 7,
+  "largest_chunk_bytes": 262144,
+  "reopened_csv_rows": 1,
+  "concurrent_inserts": 1,
+  "concurrent_exact_retries": 1,
+  "interrupted_header_count": 0,
+  "interrupted_chunk_count": 0,
+  "verified": [
+    "initial insert",
+    "exact retry without source read",
+    "conflicting identity rejected",
+    "fresh connection ZIP and CSV readback",
+    "immutable header and chunks",
+    "interrupted insert rolled back",
+    "size and digest failures rolled back",
+    "concurrent idempotency",
+    "empty stream",
+    "stored content mismatch refused before readback",
+    "least-privilege role insert, retry, read and denied delete"
+  ],
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "transport": "Private Unix socket; TCP disabled",
+  "elapsed_seconds": 3.526
+}

@@ -1,0 +1,24 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "engine": "Artifact Tool exported/reimported XLSX; openpyxl verified cached opening result; SciPy LP provides an independent capacity calculation.",
+  "deterministic_workbook_outputs": {
+    "Baseline": 35882,
+    "Overtime": 44853,
+    "Twelve more reviewers": 50000,
+    "Ten-day extension": 45084
+  },
+  "opening_case": "Baseline",
+  "opening_forecast_cost_usd": 804189.7193333333,
+  "opening_forecast_profit_usd": 272270.2806666667,
+  "opening_margin": 0.2529311638766575,
+  "verified_changes": [
+    "Four case switches",
+    "Unselected missing driver",
+    "Selected missing reviewers",
+    "Zero reviewers",
+    "Restore starting case"
+  ],
+  "saved_formula_scan": "passed",
+  "saved_style_scan": "passed",
+  "technical_constraint": "No separate native Microsoft Excel execution was measured."
+}

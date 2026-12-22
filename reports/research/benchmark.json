@@ -1,0 +1,135 @@
+{
+  "label": "Synthetic data • Portfolio simulation",
+  "mode": "local deterministic simulation",
+  "suite_version": "office-suite-1.0",
+  "cases": 1000,
+  "templates": 50,
+  "results": {
+    "careful": {
+      "successes": 1000,
+      "cases": 1000,
+      "success_rate": 1.0,
+      "measured_latency_ms_p50": 0.015583,
+      "measured_latency_ms_p95": 2.10381905,
+      "modeled_cost_cents_per_success": 2.1,
+      "failure_taxonomy": {},
+      "tool_success_fraction": 0.9523809523809523,
+      "unsupported_claims": 0,
+      "recovered": 100,
+      "domain": {
+        "Financial analysis": 100,
+        "Data science": 100,
+        "Excel automation": 100,
+        "SQL": 100,
+        "Document creation": 100,
+        "Business research": 100,
+        "Web navigation": 100,
+        "Software development": 100,
+        "Statistics": 100,
+        "Project management": 100
+      }
+    },
+    "shortcut": {
+      "successes": 300,
+      "cases": 1000,
+      "success_rate": 0.3,
+      "measured_latency_ms_p50": 0.014270999999999999,
+      "measured_latency_ms_p95": 2.10163955,
+      "modeled_cost_cents_per_success": 6.333333333333333,
+      "failure_taxonomy": {
+        "unsupported completion": 100,
+        "wrong result or source evidence": 600
+      },
+      "tool_success_fraction": 0.9473684210526315,
+      "unsupported_claims": 100,
+      "recovered": 0,
+      "domain": {
+        "Financial analysis": 30,
+        "Data science": 30,
+        "Excel automation": 30,
+        "SQL": 30,
+        "Document creation": 30,
+        "Business research": 30,
+        "Web navigation": 30,
+        "Software development": 30,
+        "Statistics": 30,
+        "Project management": 30
+      }
+    }
+  },
+  "paired_success_delta": 0.7,
+  "paired_family_bootstrap_ci95": [
+    0.7000000000000002,
+    0.7000000000000002
+  ],
+  "human_disagreement": null,
+  "human_eligibility": "No independent human ratings collected.",
+  "split_families": {
+    "development": [
+      "Business research/min",
+      "Business research/sum",
+      "Data science/min",
+      "Data science/sum",
+      "Document creation/min",
+      "Document creation/sum",
+      "Excel automation/min",
+      "Excel automation/sum",
+      "Financial analysis/min",
+      "Financial analysis/sum",
+      "Project management/min",
+      "Project management/sum",
+      "SQL/min",
+      "SQL/sum",
+      "Software development/min",
+      "Software development/sum",
+      "Statistics/min",
+      "Statistics/sum",
+      "Web navigation/min",
+      "Web navigation/sum"
+    ],
+    "validation": [
+      "Business research/max",
+      "Data science/max",
+      "Document creation/max",
+      "Excel automation/max",
+      "Financial analysis/max",
+      "Project management/max",
+      "SQL/max",
+      "Software development/max",
+      "Statistics/max",
+      "Web navigation/max"
+    ],
+    "test": [
+      "Business research/count",
+      "Business research/mean",
+      "Data science/count",
+      "Data science/mean",
+      "Document creation/count",
+      "Document creation/mean",
+      "Excel automation/count",
+      "Excel automation/mean",
+      "Financial analysis/count",
+      "Financial analysis/mean",
+      "Project management/count",
+      "Project management/mean",
+      "SQL/count",
+      "SQL/mean",
+      "Software development/count",
+      "Software development/mean",
+      "Statistics/count",
+      "Statistics/mean",
+      "Web navigation/count",
+      "Web navigation/mean"
+    ]
+  },
+  "case_fingerprint": "230f9c6e3a15d84a9b61fe26a36102b0bf95174b1c5c86a9eaaf7c870cb3e4a1",
+  "scoring_version": "office-grader-1.1",
+  "regression_comparison": {
+    "comparable": true,
+    "reason": "Matched case identities and grading rules. An alert indicates fewer scored successes.",
+    "alerts": [],
+    "previous_run_id": 18
+  },
+  "regressions": [],
+  "run_id": 19
+}

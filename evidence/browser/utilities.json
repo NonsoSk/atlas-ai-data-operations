@@ -1,0 +1,109 @@
+{
+  "label": "Synthetic data • Portfolio simulation",
+  "browser": "Chromium",
+  "checks": [
+    {
+      "control": "Keyboard dialog",
+      "observed": "Enter opened filters. Tab and Shift+Tab moved inside. Escape closed it and returned focus to Filters."
+    },
+    {
+      "control": "Global search and task detail",
+      "observed": "Control+K focused the search input. Direct keyboard typing and selection opened the matching persisted record."
+    },
+    {
+      "control": "No-match recovery",
+      "observed": "Empty result and Clear search returned the first page."
+    },
+    {
+      "control": "Table pagination",
+      "observed": {
+        "rows_per_page": 20,
+        "disjoint_second_page": 20,
+        "previous_page_restored": true
+      }
+    },
+    {
+      "control": "Header sorting",
+      "observed": {
+        "ascending_first": "Action verification · Accounting / case 004866",
+        "descending_first": "Trend interpretation · Travel / case 004996"
+      }
+    },
+    {
+      "control": "Column chooser and record download",
+      "observed": {
+        "file": "atlas-tasks.csv",
+        "rows": 20,
+        "hidden_column_excluded": true,
+        "restored": true,
+        "header_position": "sticky"
+      }
+    },
+    {
+      "control": "Fetch failure and Retry",
+      "observed": "One test-injected 503 surfaced in the live error panel. Retry issued a new GET, removed the error and restored real server rows."
+    },
+    {
+      "control": "Chart window, target, table, CSV and cutoff",
+      "observed": {
+        "months": 3,
+        "file": "atlas-production.csv",
+        "verified_csv_rows": 3,
+        "first_row": [
+          "2026-09",
+          "0",
+          "0",
+          "0"
+        ],
+        "cutoff": "2026-10-31"
+      }
+    },
+    {
+      "control": "Saved view, reset and scoped link",
+      "observed": "Reopened a named persisted filter; reset removed it from the URL. A new authenticated tab loaded the captured link and requested the Juniper cohort plus the original three-month chart ending 2026-10-31. Clipboard transport used a page-local capture."
+    },
+    {
+      "control": "Four viewport sizes",
+      "observed": "Task records and their detail drawers were operable at all four widths. Collapsed navigation was opened and dismissed where present."
+    },
+    {
+      "control": "Project switch and sign out",
+      "observed": {
+        "switched_to_project": 2,
+        "session_after_sign_out": 401
+      }
+    }
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "document_width": 1440,
+      "drawer_width": 525,
+      "mobile_navigation": false
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "document_width": 1280,
+      "drawer_width": 525,
+      "mobile_navigation": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "document_width": 768,
+      "drawer_width": 525,
+      "mobile_navigation": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "document_width": 390,
+      "drawer_width": 390,
+      "mobile_navigation": true
+    }
+  ],
+  "page_errors": [],
+  "boundaries": "Recorded shared utilities, representative rows, permitted lead session, one controlled HTTP failure and viewport sizes shown. Screen-reader testing and alternate browser engines were outside this run."
+}

@@ -1,0 +1,139 @@
+{
+  "application_source_commit": "142ee8c89b7ab46e2f21e395554eb7db3f015a6b",
+  "status": "Reproduced locally with synthetic inputs",
+  "reproduced": "2026-12-22",
+  "command": "python -m scripts.independent.language_validation --output \"$run/language.json\"",
+  "inputs": "Invented English strings and one non-speech tone.",
+  "collection": {
+    "internal": {
+      "audio_returns_identical_bytes": true,
+      "unrelated_contributor_audio": 403,
+      "status_after_one": "in review",
+      "conflict": "disputed",
+      "previous_reviewer_adjudication": 403,
+      "freeze_status": 409,
+      "withdrawn_audio": 409
+    },
+    "explicit_export": {
+      "audio_returns_identical_bytes": true,
+      "unrelated_contributor_audio": 403,
+      "status_after_one": "in review",
+      "conflict": "disputed",
+      "previous_reviewer_adjudication": 403,
+      "freeze_status": 200,
+      "client_received_audio": true,
+      "exported_consent_purpose": "Include the synthetic tone in this project's client release.",
+      "exported_consent_version": 2,
+      "exported_sample": {
+        "id": 4,
+        "language": "English",
+        "split": "validation",
+        "transcript": "[tone]",
+        "translation": "[tone]",
+        "intent": "calibration",
+        "segments": [
+          {
+            "end_ms": 400,
+            "start_ms": 125,
+            "transcript": "[tone]",
+            "translation": "[tone]"
+          }
+        ]
+      },
+      "package_id": 2,
+      "changed_consent_version_download": 409,
+      "changed_consent_purpose_download": 409,
+      "withdrawn_audio": 409,
+      "withdrawn_package": 409,
+      "withdrawal_remediation": 1
+    },
+    "empty_ehugbo_coverage": 0,
+    "future_qualification_fixture": {
+      "unqualified": 409,
+      "other invented variety": 409,
+      "invented variety": 200
+    }
+  },
+  "intent": {
+    "train": {
+      "n": 120,
+      "speakers": 30,
+      "in_train_text": 120,
+      "speakers_in_train": 30
+    },
+    "validation": {
+      "n": 24,
+      "speakers": 6,
+      "in_train_text": 0,
+      "speakers_in_train": 0
+    },
+    "test": {
+      "n": 24,
+      "speakers": 6,
+      "in_train_text": 0,
+      "speakers_in_train": 0
+    },
+    "published_test": {
+      "correct": 22,
+      "n": 24,
+      "errors": [
+        {
+          "text": "I want to check the latest courier update",
+          "expected": "order_tracking",
+          "predicted": "payment_status"
+        },
+        {
+          "text": "Can we exclude my voice from research",
+          "expected": "withdraw_consent",
+          "predicted": "payment_status"
+        }
+      ]
+    },
+    "audit_paraphrases": {
+      "correct": 8,
+      "n": 16,
+      "errors": [
+        {
+          "text": "Has the transfer cleared?",
+          "expected": "payment_status",
+          "predicted": "order_tracking"
+        },
+        {
+          "text": "Confirm whether my fee was received.",
+          "expected": "payment_status",
+          "predicted": "order_tracking"
+        },
+        {
+          "text": "When will my items reach me?",
+          "expected": "order_tracking",
+          "predicted": "payment_status"
+        },
+        {
+          "text": "Tomorrow is inconvenient. Is Friday available instead?",
+          "expected": "reschedule",
+          "predicted": "payment_status"
+        },
+        {
+          "text": "I need another time for the consultation.",
+          "expected": "reschedule",
+          "predicted": "order_tracking"
+        },
+        {
+          "text": "Postpone the session by one week.",
+          "expected": "reschedule",
+          "predicted": "withdraw_consent"
+        },
+        {
+          "text": "Delete the voice clip I contributed.",
+          "expected": "withdraw_consent",
+          "predicted": "payment_status"
+        },
+        {
+          "text": "Do not retain my participation data.",
+          "expected": "withdraw_consent",
+          "predicted": "order_tracking"
+        }
+      ]
+    }
+  }
+}

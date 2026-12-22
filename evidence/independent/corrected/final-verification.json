@@ -1,0 +1,90 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "steps": [
+    {
+      "step": "Python regression suite",
+      "passed": true,
+      "seconds": 42.935
+    },
+    {
+      "step": "Frontend tests",
+      "passed": true,
+      "seconds": 0.297
+    },
+    {
+      "step": "TypeScript and production build",
+      "passed": true,
+      "seconds": 3.121
+    },
+    {
+      "step": "Cross-role pilot, accessibility and restart",
+      "passed": true,
+      "seconds": 11.71
+    },
+    {
+      "step": "Precise annotations",
+      "passed": true,
+      "seconds": 5.249
+    },
+    {
+      "step": "Language consent and audio",
+      "passed": true,
+      "seconds": 3.711
+    },
+    {
+      "step": "Mapped dataset and release handoff",
+      "passed": true,
+      "seconds": 3.348
+    },
+    {
+      "step": "Research interactions",
+      "passed": true,
+      "seconds": 4.841
+    },
+    {
+      "step": "Transactional and specialist controls",
+      "passed": true,
+      "seconds": 19.563
+    },
+    {
+      "step": "Keyboard, navigation, filters and export controls",
+      "passed": true,
+      "seconds": 6.046
+    },
+    {
+      "step": "validate",
+      "passed": true,
+      "seconds": 0.065
+    },
+    {
+      "step": "report",
+      "passed": true,
+      "seconds": 0.383
+    },
+    {
+      "step": "backup",
+      "passed": true,
+      "seconds": 0.083
+    },
+    {
+      "step": "restore-test",
+      "passed": true,
+      "seconds": 0.068
+    },
+    {
+      "step": "Benchmark archive readback",
+      "passed": true,
+      "seconds": 0.5
+    },
+    {
+      "step": "Private PostgreSQL registry, permissions and HTTP readback",
+      "passed": true,
+      "seconds": 3.634
+    },
+    {
+      "step": "Repository document links",
+      "passed": true,
+      "seconds": 0.026
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "source_signature": "85281fcca4610aca017ab15d64b21e610a9850c306d6fd29e854b3564e8ce445",
+  "rounding": "Exactly represented decimal, nearest cent ties to even; signed production originally used binary floats.",
+  "rows": {
+    "attempt": 500000,
+    "review": 350000,
+    "delivery": 187703
+  },
+  "posted_cents": {
+    "attempt": 472666186,
+    "review": 111521142,
+    "delivery": 464245950
+  },
+  "expected_cents": {
+    "attempt": 472666197,
+    "review": 111521142,
+    "delivery": 464245950
+  },
+  "disagreeing_lines": {
+    "attempt": 79
+  },
+  "examples": {
+    "attempt": [
+      {
+        "id": 67504,
+        "source": "attempt:8438:labor",
+        "expected": 978,
+        "posted": 979,
+        "exact": "978.5"
+      },
+      {
+        "id": 196776,
+        "source": "attempt:24597:labor",
+        "expected": 944,
+        "posted": 943,
+        "exact": "943.5"
+      },
+      {
+        "id": 307144,
+        "source": "attempt:38393:labor",
+        "expected": 1670,
+        "posted": 1669,
+        "exact": "1669.5"
+      },
+      {
+        "id": 326592,
+        "source": "attempt:40824:labor",
+        "expected": 1690,
+        "posted": 1691,
+        "exact": "1690.5"
+      },
+      {
+        "id": 384064,
+        "source": "attempt:48008:labor",
+        "expected": 480,
+        "posted": 481,
+        "exact": "480.5"
+      },
+      {
+        "id": 410576,
+        "source": "attempt:51322:labor",
+        "expected": 718,
+        "posted": 717,
+        "exact": "717.5"
+      },
+      {
+        "id": 485400,
+        "source": "attempt:60675:labor",
+        "expected": 1034,
+        "posted": 1033,
+        "exact": "1033.5"
+      },
+      {
+        "id": 505672,
+        "source": "attempt:63209:labor",
+        "expected": 518,
+        "posted": 517,
+        "exact": "517.5"
+      },
+      {
+        "id": 554424,
+        "source": "attempt:69303:labor",
+        "expected": 508,
+        "posted": 507,
+        "exact": "507.5"
+      },
+      {
+        "id": 602176,
+        "source": "attempt:75272:labor",
+        "expected": 1046,
+        "posted": 1047,
+        "exact": "1046.5"
+      }
+    ]
+  }
+}

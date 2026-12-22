@@ -1,0 +1,20 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "frames": [
+    {
+      "ms": 0,
+      "action": "open",
+      "state": "Draft"
+    },
+    {
+      "ms": 500,
+      "action": "edit",
+      "state": "Edited"
+    },
+    {
+      "ms": 900,
+      "action": "save",
+      "state": "Confirmed"
+    }
+  ]
+}

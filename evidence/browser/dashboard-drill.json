@@ -1,0 +1,35 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "project_id": 1,
+  "metric": "throughput",
+  "scope": {
+    "cohort": "Juniper",
+    "domain": "6",
+    "version": "1",
+    "language": "en"
+  },
+  "matched_task_ids": [
+    4701,
+    4703,
+    4706,
+    4705,
+    4691,
+    4692,
+    4652,
+    4653,
+    4656
+  ],
+  "matching_total": 9,
+  "opened_task_id": 4701,
+  "retained_scope_on_browser_back": true,
+  "incident_id": 1,
+  "action_title": "Dashboard independent range check",
+  "action_persisted_after_reload": true,
+  "source_incident_link_opened": true,
+  "saved_action": {
+    "id": 3,
+    "owner_id": 1,
+    "status": "assigned"
+  },
+  "matched_independent_sql": true
+}

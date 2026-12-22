@@ -1,0 +1,193 @@
+{
+  "run": "publication-browser-142ee8c-demo-v2-seed42",
+  "date": "2026-12-22",
+  "application_revision": "142ee8c89b7ab46e2f21e395554eb7db3f015a6b",
+  "scope": "Fresh local browser run on a disposable demo v2 namespace. All people, transactions and labels are simulated.",
+  "tools": {
+    "python": "3.14.8",
+    "playwright": "1.55.1",
+    "chromium": "161.0.8219.4",
+    "axe": "4.10.3"
+  },
+  "profile": "demo",
+  "generator_version": 2,
+  "seed": 42,
+  "project_id": 1,
+  "task_id": 5098,
+  "attempt_ids": [
+    5001,
+    5002
+  ],
+  "release_id": 3,
+  "workflow": {
+    "cross_role_sessions": [
+      "lead",
+      "client",
+      "contributor",
+      "reviewer",
+      "qa"
+    ],
+    "submitted_browser_forms": [
+      "requirements/request",
+      "requirements/clarify",
+      "requirements/estimate",
+      "requirements/sign",
+      "requirements/pilot",
+      "tasks/claim",
+      "tasks/submit",
+      "review/vote",
+      "tasks/submit",
+      "review/vote",
+      "datasets/freeze",
+      "datasets/audit",
+      "datasets/publish",
+      "client/feedback"
+    ],
+    "task_created_in_ui": true,
+    "client_other_project_finance_denied": true,
+    "uncaught_browser_errors": [],
+    "byte_identical_download_after_restart": true
+  },
+  "accessibility_scan": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "screen_count": 15,
+    "rule_tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa"
+    ],
+    "violations": 0,
+    "scope_limit": "Automated scan of 15 default desktop views. Manual assistive-technology coverage is unmeasured."
+  },
+  "role_matrix": {
+    "roles": 10,
+    "workspaces": 15,
+    "navigation_matches": 10,
+    "allowed_gets": 78,
+    "forbidden_gets": 72
+  },
+  "read_only_tour": {
+    "trend_table_rows": 6,
+    "release_1_gates_passed": true,
+    "release_2_gates_passed": false,
+    "mobile_navigation_opens_and_escape_closes": true,
+    "mobile_no_page_horizontal_overflow": true
+  },
+  "backup_restore": {
+    "restored_attempts": 5002,
+    "foreign_key_errors": 0,
+    "completed_job_files_in_this_snapshot": 0
+  },
+  "language_checks": {
+    "label": "Synthetic data • Portfolio simulation",
+    "checks": [
+      "Speaker registration defaults to withheld and separately recorded positive consent is visible",
+      "Empty Ehugbo collection displayed with zero consenting speakers",
+      "Browser oscillator microphone fixture captured actual PCM WAV, persisted clip played and sought to 100 ms, annotated interval reloaded",
+      "Consent withdrawal blocked playback on the same authenticated session"
+    ],
+    "clip_seconds": 0.48,
+    "errors": []
+  },
+  "capture_screenshots": [
+    {
+      "file": "benchmark-false-completion.webp",
+      "width": 1440,
+      "height": 900,
+      "bytes": 44868,
+      "sha256": "63ab33e0bd1c73f354c0a6c8278d3259bf36ff09bbe1f7f9dcc99b4314e7cbeb"
+    },
+    {
+      "file": "benchmark-trace.webp",
+      "width": 1440,
+      "height": 900,
+      "bytes": 44450,
+      "sha256": "3f6ff95cc02a7ae5e5edc6ec4dd1ff655877b28481f669e509d7ec70cdbbce29"
+    },
+    {
+      "file": "corrected-review.webp",
+      "width": 1440,
+      "height": 900,
+      "bytes": 46972,
+      "sha256": "3eed08c70877fd4b122dd7230f03a59e16b2bf946bc1fa238354d8a326ac8719"
+    },
+    {
+      "file": "dashboard-mobile.webp",
+      "width": 390,
+      "height": 844,
+      "bytes": 30324,
+      "sha256": "0b8e4643cfc1c97f5dbf43084c5f3cd21f9d740719f407151ccf02158592044e"
+    },
+    {
+      "file": "invoice-evidence.webp",
+      "width": 1440,
+      "height": 900,
+      "bytes": 56702,
+      "sha256": "6585e742b64f419dd70ebf817e87ceb7e3518e153e25e1bd90051fb95b3ac1a1"
+    },
+    {
+      "file": "language-review.webp",
+      "width": 1440,
+      "height": 900,
+      "bytes": 55278,
+      "sha256": "6cdea71603630588650527f44cbfd54af11182cb4f5982875e7098a37870ebad"
+    },
+    {
+      "file": "operations-dashboard.webp",
+      "width": 1440,
+      "height": 900,
+      "bytes": 62454,
+      "sha256": "caf6ce9ee95d82b38b630b6cd961de504c81c937f293671ee24fead785662e04"
+    },
+    {
+      "file": "quality-comparison.webp",
+      "width": 1440,
+      "height": 900,
+      "bytes": 37120,
+      "sha256": "934ea57ef33ad77fdbf340af22240c1c07f35cab88490c6d87abe733ea0fc2ed"
+    },
+    {
+      "file": "signed-release.webp",
+      "width": 1440,
+      "height": 900,
+      "bytes": 47840,
+      "sha256": "bca9e17d981363f629c735560f3a2759374057ea42198ec122b9429b81f435de"
+    },
+    {
+      "file": "staffing-scenarios.webp",
+      "width": 1440,
+      "height": 900,
+      "bytes": 45974,
+      "sha256": "f92e81a5536e56bed8fbf2aeb5d41f86232c11b41d118adbc3208d23f201b548"
+    }
+  ],
+  "video": {
+    "file": "northstar-walkthrough.mp4",
+    "basis": "Continuous real browser viewport recording after the cross-role example completed; silent.",
+    "bytes": 1287091,
+    "sha256": "ba242b37188479e657ca75be6a640e53d82c796dafeefb0771b17ebd5abd3e43",
+    "duration_seconds": 90.0307,
+    "width": 1440,
+    "height": 900,
+    "visually_reviewed_seconds": [
+      2,
+      12,
+      28,
+      42,
+      57,
+      73,
+      88
+    ]
+  },
+  "reproduce": {
+    "prerequisites": "In a disposable checkout, start one demo to initialize locked Python dependencies, stop it, then install frontend dependencies with npm ci and either provide ATLAS_CHROME or install Playwright Chromium.",
+    "cross_role_walkthrough": ".venv/bin/python scripts/browser_test.py --port 18974",
+    "synthetic_language_audio": ".venv/bin/python scripts/language_browser.py",
+    "independent_role_matrix": ".venv/bin/python scripts/independent/native_check.py --output data/roles-check.json --profile demo --with-artifacts",
+    "still_and_film_sequence": "Open the same task, release and scenarios shown in docs/northstar-demo.md. Case 302 in the benchmark runner provides both local traces. Automated browser_test.py and language_browser.py manage disposable namespaces and write raw run outputs inside the checkout."
+  }
+}

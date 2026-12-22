@@ -1,0 +1,185 @@
+{
+  "intent": {
+    "train": {
+      "n": 120,
+      "speakers": 30,
+      "in_train_text": 120,
+      "speakers_in_train": 30
+    },
+    "validation": {
+      "n": 24,
+      "speakers": 6,
+      "in_train_text": 0,
+      "speakers_in_train": 0
+    },
+    "test": {
+      "n": 24,
+      "speakers": 6,
+      "in_train_text": 24,
+      "speakers_in_train": 0
+    },
+    "published_test": {
+      "correct": 24,
+      "n": 24,
+      "report": {
+        "order_tracking": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 6.0
+        },
+        "payment_status": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 6.0
+        },
+        "reschedule": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 6.0
+        },
+        "withdraw_consent": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 6.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        }
+      },
+      "errors": []
+    },
+    "audit_paraphrases": {
+      "correct": 8,
+      "n": 16,
+      "report": {
+        "order_tracking": {
+          "precision": 0.42857142857142855,
+          "recall": 0.75,
+          "f1-score": 0.5454545454545454,
+          "support": 4.0
+        },
+        "payment_status": {
+          "precision": 0.4,
+          "recall": 0.5,
+          "f1-score": 0.4444444444444444,
+          "support": 4.0
+        },
+        "reschedule": {
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1-score": 0.4,
+          "support": 4.0
+        },
+        "withdraw_consent": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "f1-score": 0.5714285714285714,
+          "support": 4.0
+        },
+        "accuracy": 0.5,
+        "macro avg": {
+          "precision": 0.6238095238095238,
+          "recall": 0.5,
+          "f1-score": 0.49033189033189034,
+          "support": 16.0
+        },
+        "weighted avg": {
+          "precision": 0.6238095238095238,
+          "recall": 0.5,
+          "f1-score": 0.49033189033189034,
+          "support": 16.0
+        }
+      },
+      "errors": [
+        {
+          "text": "Has the transfer cleared?",
+          "expected": "payment_status",
+          "predicted": "order_tracking"
+        },
+        {
+          "text": "Confirm whether my fee was received.",
+          "expected": "payment_status",
+          "predicted": "order_tracking"
+        },
+        {
+          "text": "When will my items reach me?",
+          "expected": "order_tracking",
+          "predicted": "payment_status"
+        },
+        {
+          "text": "Tomorrow is inconvenient. Is Friday available instead?",
+          "expected": "reschedule",
+          "predicted": "payment_status"
+        },
+        {
+          "text": "I need another time for the consultation.",
+          "expected": "reschedule",
+          "predicted": "order_tracking"
+        },
+        {
+          "text": "Postpone the session by one week.",
+          "expected": "reschedule",
+          "predicted": "withdraw_consent"
+        },
+        {
+          "text": "Delete the voice clip I contributed.",
+          "expected": "withdraw_consent",
+          "predicted": "payment_status"
+        },
+        {
+          "text": "Do not retain my participation data.",
+          "expected": "withdraw_consent",
+          "predicted": "order_tracking"
+        }
+      ]
+    }
+  },
+  "collection": {
+    "internal": {
+      "audio_returns_identical_bytes": true,
+      "unrelated_contributor_audio": 403,
+      "status_after_one": "in review",
+      "conflict": "disputed",
+      "previous_reviewer_adjudication": 403,
+      "freeze_status": 200,
+      "client_received_audio": true,
+      "exported_consent_purpose": null,
+      "exported_consent_version": 2,
+      "package_id": 2,
+      "withdrawn_audio": 409,
+      "withdrawn_package": 409,
+      "withdrawal_remediation": 1
+    },
+    "explicit_export": {
+      "audio_returns_identical_bytes": true,
+      "unrelated_contributor_audio": 403,
+      "status_after_one": "in review",
+      "conflict": "disputed",
+      "previous_reviewer_adjudication": 403,
+      "freeze_status": 200,
+      "client_received_audio": true,
+      "exported_consent_purpose": null,
+      "exported_consent_version": 2,
+      "package_id": 3,
+      "withdrawn_audio": 409,
+      "withdrawn_package": 409,
+      "withdrawal_remediation": 1
+    },
+    "empty_ehugbo_coverage": 0
+  },
+  "all_inputs": "Invented English strings and one non-speech tone."
+}

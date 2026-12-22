@@ -1,0 +1,530 @@
+{
+  "historical_governed_demo": {
+    "file": "data/pg-handover/final-demo.sql",
+    "source": "data/pg-handover/final-demo.sqlite",
+    "sha256": "2cb45de1736cf843bba1274bda11ec4e48cb0789f1c2e03cf304e0768b7c512e",
+    "registered_hash_matches": true,
+    "tables": {
+      "clients": {
+        "rows": 4,
+        "different": 0,
+        "receipt_rows": 4
+      },
+      "domains": {
+        "rows": 20,
+        "different": 0,
+        "receipt_rows": 20
+      },
+      "users": {
+        "rows": 137,
+        "different": 0,
+        "receipt_rows": 137
+      },
+      "projects": {
+        "rows": 8,
+        "different": 0,
+        "receipt_rows": 8
+      },
+      "world_calendar": {
+        "rows": 548,
+        "different": 0,
+        "receipt_rows": 548
+      },
+      "world_quotas": {
+        "rows": 36,
+        "different": 0,
+        "receipt_rows": 36
+      },
+      "world_workers": {
+        "rows": 128,
+        "different": 0,
+        "receipt_rows": 128
+      },
+      "world_rates": {
+        "rows": 256,
+        "different": 0,
+        "receipt_rows": 256
+      },
+      "world_templates": {
+        "rows": 160,
+        "different": 0,
+        "receipt_rows": 160
+      },
+      "work_items": {
+        "rows": 5028,
+        "different": 0,
+        "receipt_rows": 5028
+      },
+      "attempts": {
+        "rows": 5000,
+        "different": 0,
+        "receipt_rows": 5000
+      },
+      "reviews": {
+        "rows": 3500,
+        "different": 0,
+        "receipt_rows": 3500
+      },
+      "ledger": {
+        "rows": 10367,
+        "different": 0,
+        "receipt_rows": 10367
+      },
+      "payments": {
+        "rows": 1000,
+        "different": 0,
+        "receipt_rows": 1000
+      },
+      "world_settlements": {
+        "rows": 1069,
+        "different": 0,
+        "receipt_rows": 1069
+      },
+      "world_deliveries": {
+        "rows": 2017,
+        "different": 0,
+        "receipt_rows": 2017
+      },
+      "world_manifest": {
+        "rows": 1,
+        "different": 0,
+        "receipt_rows": 1
+      },
+      "world_meta": {
+        "rows": 3,
+        "different": 0,
+        "receipt_rows": 3
+      },
+      "op_actions": {
+        "rows": 1,
+        "different": 0,
+        "receipt_rows": 1
+      },
+      "op_annotations": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_attempt_contract": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_attachments": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_briefs": {
+        "rows": 16,
+        "different": 0,
+        "receipt_rows": 16
+      },
+      "op_changes": {
+        "rows": 8,
+        "different": 0,
+        "receipt_rows": 8
+      },
+      "op_client_billing": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_disputes": {
+        "rows": 3,
+        "different": 0,
+        "receipt_rows": 3
+      },
+      "op_enrollments": {
+        "rows": 1,
+        "different": 0,
+        "receipt_rows": 1
+      },
+      "op_events": {
+        "rows": 12,
+        "different": 0,
+        "receipt_rows": 12
+      },
+      "op_findings": {
+        "rows": 19,
+        "different": 0,
+        "receipt_rows": 19
+      },
+      "op_imports": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_incidents": {
+        "rows": 2,
+        "different": 0,
+        "receipt_rows": 2
+      },
+      "op_items": {
+        "rows": 15,
+        "different": 0,
+        "receipt_rows": 15
+      },
+      "op_members": {
+        "rows": 1072,
+        "different": 0,
+        "receipt_rows": 1072
+      },
+      "op_milestones": {
+        "rows": 16,
+        "different": 0,
+        "receipt_rows": 16
+      },
+      "op_notes": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_qualifications": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_quotas": {
+        "rows": 36,
+        "different": 0,
+        "receipt_rows": 36
+      },
+      "op_releases": {
+        "rows": 3,
+        "different": 0,
+        "receipt_rows": 3
+      },
+      "op_sample_releases": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_samples": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_shifts": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_skills": {
+        "rows": 127,
+        "different": 0,
+        "receipt_rows": 127
+      },
+      "op_speakers": {
+        "rows": 1,
+        "different": 0,
+        "receipt_rows": 1
+      },
+      "op_task_meta": {
+        "rows": 1,
+        "different": 0,
+        "receipt_rows": 1
+      },
+      "op_training": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_versions": {
+        "rows": 12,
+        "different": 0,
+        "receipt_rows": 12
+      },
+      "op_withdrawals": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "finance_invoice_lines": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "finance_invoices": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "finance_receipts": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "finance_requests": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "finance_reversals": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "plan_sprints": {
+        "rows": 8,
+        "different": 0,
+        "receipt_rows": 8
+      },
+      "plan_sprint_items": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "plan_risks": {
+        "rows": 8,
+        "different": 0,
+        "receipt_rows": 8
+      },
+      "research_bands": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "research_dispositions": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "research_risk": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "research_runs": {
+        "rows": 5,
+        "different": 0,
+        "receipt_rows": 5
+      },
+      "research_trace_authors": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "research_ratings": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "organizations": {
+        "rows": 5,
+        "different": 0,
+        "receipt_rows": 5
+      },
+      "organization_memberships": {
+        "rows": 137,
+        "different": 0,
+        "receipt_rows": 137
+      },
+      "teams": {
+        "rows": 8,
+        "different": 0,
+        "receipt_rows": 8
+      },
+      "team_memberships": {
+        "rows": 137,
+        "different": 0,
+        "receipt_rows": 137
+      },
+      "contracts": {
+        "rows": 8,
+        "different": 0,
+        "receipt_rows": 8
+      },
+      "contract_statements": {
+        "rows": 16,
+        "different": 0,
+        "receipt_rows": 16
+      },
+      "rubric_dimensions": {
+        "rows": 36,
+        "different": 0,
+        "receipt_rows": 36
+      },
+      "rubric_anchors": {
+        "rows": 108,
+        "different": 0,
+        "receipt_rows": 108
+      },
+      "event_organizations": {
+        "rows": 12,
+        "different": 0,
+        "receipt_rows": 12
+      },
+      "dashboard_snapshots": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "brief_packages": {
+        "rows": 112,
+        "different": 0,
+        "receipt_rows": 112
+      },
+      "dataset_versions": {
+        "rows": 1,
+        "different": 0,
+        "receipt_rows": 1
+      },
+      "dataset_members": {
+        "rows": 11,
+        "different": 0,
+        "receipt_rows": 11
+      },
+      "dataset_quarantine": {
+        "rows": 1,
+        "different": 0,
+        "receipt_rows": 1
+      },
+      "dataset_release_links": {
+        "rows": 1,
+        "different": 0,
+        "receipt_rows": 1
+      },
+      "op_adjudications": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_notifications": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_milestone_sharing": {
+        "rows": 16,
+        "different": 0,
+        "receipt_rows": 16
+      },
+      "op_speaker_permissions": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_language_reviews": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_language_lineage": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_language_decisions": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      },
+      "op_segments": {
+        "rows": 0,
+        "different": 0,
+        "receipt_rows": 0
+      }
+    },
+    "passed": true
+  },
+  "historical_full": {
+    "file": "data/pg-handover/full.sql",
+    "source": "data/world-v2-full/atlas.sqlite",
+    "sha256": "819facdaa6e945be891759dc8037cee3faf0c7ff2536201cd0071d2c91eb0b18",
+    "registered_hash_matches": true,
+    "tables": {
+      "clients": {
+        "rows": 10,
+        "different": 0,
+        "receipt_rows": 10
+      },
+      "domains": {
+        "rows": 20,
+        "different": 0,
+        "receipt_rows": 20
+      },
+      "users": {
+        "rows": 2890,
+        "different": 0,
+        "receipt_rows": 2890
+      },
+      "projects": {
+        "rows": 30,
+        "different": 0,
+        "receipt_rows": 30
+      },
+      "world_calendar": {
+        "rows": 548,
+        "different": 0,
+        "receipt_rows": 548
+      },
+      "world_quotas": {
+        "rows": 102,
+        "different": 0,
+        "receipt_rows": 102
+      },
+      "world_workers": {
+        "rows": 2875,
+        "different": 0,
+        "receipt_rows": 2875
+      },
+      "world_rates": {
+        "rows": 5750,
+        "different": 0,
+        "receipt_rows": 5750
+      },
+      "world_templates": {
+        "rows": 160,
+        "different": 0,
+        "receipt_rows": 160
+      },
+      "work_items": {
+        "rows": 493820,
+        "different": 0,
+        "receipt_rows": 493820
+      },
+      "attempts": {
+        "rows": 500000,
+        "different": 0,
+        "receipt_rows": 500000
+      },
+      "reviews": {
+        "rows": 350000,
+        "different": 0,
+        "receipt_rows": 350000
+      },
+      "ledger": {
+        "rows": 1037527,
+        "different": 0,
+        "receipt_rows": 1037527
+      },
+      "payments": {
+        "rows": 100000,
+        "different": 0,
+        "receipt_rows": 100000
+      },
+      "world_settlements": {
+        "rows": 106280,
+        "different": 0,
+        "receipt_rows": 106280
+      },
+      "world_deliveries": {
+        "rows": 201674,
+        "different": 0,
+        "receipt_rows": 201674
+      },
+      "world_manifest": {
+        "rows": 1,
+        "different": 0,
+        "receipt_rows": 1
+      },
+      "world_meta": {
+        "rows": 3,
+        "different": 0,
+        "receipt_rows": 3
+      }
+    },
+    "passed": true
+  }
+}

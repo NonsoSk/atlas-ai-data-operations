@@ -1,0 +1,277 @@
+{
+  "test_run_exit": 0,
+  "verified": {
+    "adjudication/appeal": [
+      "tests/test_ops_workflows.py::test_blind_review_and_appeal"
+    ],
+    "adjudication/decide": [
+      "tests/test_ops_workflows.py::test_blind_review_and_appeal"
+    ],
+    "audit/advance": [
+      "tests/test_ops_workflows.py::test_blind_assignment_conflicts_eligibility_and_expiry",
+      "tests/test_ops_workflows.py::test_bulk_notes_attachments_and_expiration",
+      "tests/test_ops_workflows.py::test_qualification_appeal_schedule_and_allocation"
+    ],
+    "client/feedback": [
+      "tests/test_ops_workflows.py::test_workflow_and_download"
+    ],
+    "datasets/adjudicate-sample": [
+      "tests/test_ops_workflows.py::test_audio_capture_segments_adjudication_and_consent_package"
+    ],
+    "datasets/audit": [
+      "tests/test_ops_workflows.py::test_audio_capture_segments_adjudication_and_consent_package",
+      "tests/test_ops_workflows.py::test_consent_and_immutable_rollback",
+      "tests/test_ops_workflows.py::test_contract_blocks_unknown_tools_and_missing_pinned_fields",
+      "tests/test_ops_workflows.py::test_contract_freeze_accepts_fifty_thousand_distinct_submissions",
+      "tests/test_ops_workflows.py::test_release_gate_fails_audit_and_duplicate_freeze",
+      "tests/test_ops_workflows.py::test_same_source_across_templates_requires_split_repair",
+      "tests/test_ops_workflows.py::test_workflow_and_download",
+      "tests/test_pg_downloads.py::test_named_registry_generation_changes_on_copy_and_reset",
+      "tests/test_pg_downloads.py::test_native_stream_and_authorization_precede_registry",
+      "tests/test_pg_downloads.py::test_opted_in_registry_failure_is_bounded_and_redacted",
+      "tests/test_pg_downloads.py::test_rechecks_withdrawal_after_registry_verification"
+    ],
+    "datasets/freeze": [
+      "tests/test_ops_workflows.py::test_audio_capture_segments_adjudication_and_consent_package",
+      "tests/test_ops_workflows.py::test_consent_and_immutable_rollback",
+      "tests/test_ops_workflows.py::test_contract_blocks_unknown_tools_and_missing_pinned_fields",
+      "tests/test_ops_workflows.py::test_contract_freeze_accepts_fifty_thousand_distinct_submissions",
+      "tests/test_ops_workflows.py::test_same_source_across_templates_requires_split_repair",
+      "tests/test_ops_workflows.py::test_workflow_and_download",
+      "tests/test_pg_downloads.py::test_named_registry_generation_changes_on_copy_and_reset",
+      "tests/test_pg_downloads.py::test_native_stream_and_authorization_precede_registry",
+      "tests/test_pg_downloads.py::test_opted_in_registry_failure_is_bounded_and_redacted",
+      "tests/test_pg_downloads.py::test_rechecks_withdrawal_after_registry_verification"
+    ],
+    "datasets/publish": [
+      "tests/test_ops_workflows.py::test_audio_capture_segments_adjudication_and_consent_package",
+      "tests/test_ops_workflows.py::test_consent_and_immutable_rollback",
+      "tests/test_ops_workflows.py::test_contract_freeze_accepts_fifty_thousand_distinct_submissions",
+      "tests/test_ops_workflows.py::test_same_source_across_templates_requires_split_repair",
+      "tests/test_ops_workflows.py::test_workflow_and_download",
+      "tests/test_pg_downloads.py::test_named_registry_generation_changes_on_copy_and_reset",
+      "tests/test_pg_downloads.py::test_native_stream_and_authorization_precede_registry",
+      "tests/test_pg_downloads.py::test_opted_in_registry_failure_is_bounded_and_redacted",
+      "tests/test_pg_downloads.py::test_rechecks_withdrawal_after_registry_verification"
+    ],
+    "datasets/rollback": [
+      "tests/test_ops_workflows.py::test_consent_and_immutable_rollback"
+    ],
+    "datasets/sample": [
+      "tests/test_ops_workflows.py::test_audio_capture_segments_adjudication_and_consent_package",
+      "tests/test_ops_workflows.py::test_consent_and_immutable_rollback",
+      "tests/test_pg_downloads.py::test_named_registry_generation_changes_on_copy_and_reset",
+      "tests/test_pg_downloads.py::test_native_stream_and_authorization_precede_registry",
+      "tests/test_pg_downloads.py::test_opted_in_registry_failure_is_bounded_and_redacted",
+      "tests/test_pg_downloads.py::test_rechecks_withdrawal_after_registry_verification"
+    ],
+    "datasets/segment": [
+      "tests/test_ops_workflows.py::test_audio_capture_segments_adjudication_and_consent_package"
+    ],
+    "datasets/speaker": [
+      "tests/test_ops_workflows.py::test_audio_capture_segments_adjudication_and_consent_package",
+      "tests/test_ops_workflows.py::test_consent_and_immutable_rollback",
+      "tests/test_pg_downloads.py::test_named_registry_generation_changes_on_copy_and_reset",
+      "tests/test_pg_downloads.py::test_native_stream_and_authorization_precede_registry",
+      "tests/test_pg_downloads.py::test_opted_in_registry_failure_is_bounded_and_redacted",
+      "tests/test_pg_downloads.py::test_rechecks_withdrawal_after_registry_verification"
+    ],
+    "datasets/verify-sample": [
+      "tests/test_ops_workflows.py::test_audio_capture_segments_adjudication_and_consent_package",
+      "tests/test_ops_workflows.py::test_consent_and_immutable_rollback",
+      "tests/test_pg_downloads.py::test_named_registry_generation_changes_on_copy_and_reset",
+      "tests/test_pg_downloads.py::test_native_stream_and_authorization_precede_registry",
+      "tests/test_pg_downloads.py::test_opted_in_registry_failure_is_bounded_and_redacted",
+      "tests/test_pg_downloads.py::test_rechecks_withdrawal_after_registry_verification"
+    ],
+    "datasets/withdraw": [
+      "tests/test_ops_workflows.py::test_audio_capture_segments_adjudication_and_consent_package",
+      "tests/test_ops_workflows.py::test_consent_and_immutable_rollback",
+      "tests/test_pg_downloads.py::test_native_stream_and_authorization_precede_registry",
+      "tests/test_pg_downloads.py::test_rechecks_withdrawal_after_registry_verification"
+    ],
+    "incidents/comment": [
+      "tests/test_ops_workflows.py::test_workforce_intake_comments_and_finding_disposition"
+    ],
+    "incidents/declare": [
+      "tests/test_ops_workflows.py::test_incident_risk_milestones_and_change_validation"
+    ],
+    "incidents/hold": [
+      "tests/test_ops_workflows.py::test_incident_risk_milestones_and_change_validation"
+    ],
+    "incidents/remediate": [
+      "tests/test_ops_workflows.py::test_incident_risk_milestones_and_change_validation"
+    ],
+    "incidents/reopen": [
+      "tests/test_ops_workflows.py::test_incident_risk_milestones_and_change_validation"
+    ],
+    "incidents/verify": [
+      "tests/test_ops_workflows.py::test_incident_risk_milestones_and_change_validation"
+    ],
+    "projects/comment": [
+      "tests/test_ops_workflows.py::test_expired_sessions_scoped_milestones_and_economic_audit"
+    ],
+    "projects/create": [
+      "tests/test_ops_workflows.py::test_expired_sessions_scoped_milestones_and_economic_audit",
+      "tests/test_ops_workflows.py::test_incident_risk_milestones_and_change_validation"
+    ],
+    "projects/read-alert": [
+      "tests/test_ops_workflows.py::test_expired_sessions_scoped_milestones_and_economic_audit"
+    ],
+    "projects/share": [
+      "tests/test_ops_workflows.py::test_expired_sessions_scoped_milestones_and_economic_audit"
+    ],
+    "projects/subscribe": [
+      "tests/test_ops_workflows.py::test_expired_sessions_scoped_milestones_and_economic_audit",
+      "tests/test_ops_workflows.py::test_incident_risk_milestones_and_change_validation"
+    ],
+    "projects/update": [
+      "tests/test_ops_workflows.py::test_expired_sessions_scoped_milestones_and_economic_audit",
+      "tests/test_ops_workflows.py::test_incident_risk_milestones_and_change_validation"
+    ],
+    "quality/resolve": [
+      "tests/test_ops_workflows.py::test_workforce_intake_comments_and_finding_disposition"
+    ],
+    "requirements/clarify": [
+      "tests/test_ops_workflows.py::test_change_training_and_pinning"
+    ],
+    "requirements/comment": [
+      "tests/test_ops_workflows.py::test_workforce_intake_comments_and_finding_disposition"
+    ],
+    "requirements/estimate": [
+      "tests/test_ops_workflows.py::test_change_training_and_pinning"
+    ],
+    "requirements/pilot": [
+      "tests/test_ops_workflows.py::test_change_training_and_pinning"
+    ],
+    "requirements/request": [
+      "tests/test_ops_workflows.py::test_change_training_and_pinning"
+    ],
+    "requirements/sign": [
+      "tests/test_ops_workflows.py::test_change_training_and_pinning"
+    ],
+    "review/annotate": [
+      "tests/test_ops_workflows.py::test_blind_review_and_appeal"
+    ],
+    "review/escalate": [
+      "tests/test_ops_workflows.py::test_source_references_and_explicit_expert_escalation"
+    ],
+    "review/reserve": [
+      "tests/test_ops_workflows.py::test_blind_assignment_conflicts_eligibility_and_expiry"
+    ],
+    "review/unreserve": [
+      "tests/test_ops_workflows.py::test_blind_assignment_conflicts_eligibility_and_expiry"
+    ],
+    "review/vote": [
+      "tests/test_ops_workflows.py::test_audio_capture_segments_adjudication_and_consent_package",
+      "tests/test_ops_workflows.py::test_blind_assignment_conflicts_eligibility_and_expiry",
+      "tests/test_ops_workflows.py::test_blind_review_and_appeal",
+      "tests/test_ops_workflows.py::test_consent_and_immutable_rollback",
+      "tests/test_ops_workflows.py::test_workflow_and_download",
+      "tests/test_pg_downloads.py::test_named_registry_generation_changes_on_copy_and_reset",
+      "tests/test_pg_downloads.py::test_native_stream_and_authorization_precede_registry",
+      "tests/test_pg_downloads.py::test_opted_in_registry_failure_is_bounded_and_redacted",
+      "tests/test_pg_downloads.py::test_rechecks_withdrawal_after_registry_verification"
+    ],
+    "tasks/assign": [
+      "tests/test_ops_workflows.py::test_bulk_notes_attachments_and_expiration"
+    ],
+    "tasks/attach": [
+      "tests/test_ops_workflows.py::test_bulk_notes_attachments_and_expiration"
+    ],
+    "tasks/claim": [
+      "tests/test_ops_workflows.py::test_audio_capture_segments_adjudication_and_consent_package",
+      "tests/test_ops_workflows.py::test_blind_assignment_conflicts_eligibility_and_expiry",
+      "tests/test_ops_workflows.py::test_blind_review_and_appeal",
+      "tests/test_ops_workflows.py::test_bulk_notes_attachments_and_expiration",
+      "tests/test_ops_workflows.py::test_change_training_and_pinning",
+      "tests/test_ops_workflows.py::test_concurrent_claims",
+      "tests/test_ops_workflows.py::test_consent_and_immutable_rollback",
+      "tests/test_ops_workflows.py::test_source_references_and_explicit_expert_escalation",
+      "tests/test_ops_workflows.py::test_workflow_and_download",
+      "tests/test_ops_workflows.py::test_workforce_intake_comments_and_finding_disposition",
+      "tests/test_pg_downloads.py::test_named_registry_generation_changes_on_copy_and_reset",
+      "tests/test_pg_downloads.py::test_native_stream_and_authorization_precede_registry",
+      "tests/test_pg_downloads.py::test_opted_in_registry_failure_is_bounded_and_redacted",
+      "tests/test_pg_downloads.py::test_rechecks_withdrawal_after_registry_verification"
+    ],
+    "tasks/comment": [
+      "tests/test_ops_workflows.py::test_bulk_notes_attachments_and_expiration"
+    ],
+    "tasks/create": [
+      "tests/test_ops_workflows.py::test_audio_capture_segments_adjudication_and_consent_package",
+      "tests/test_ops_workflows.py::test_blind_assignment_conflicts_eligibility_and_expiry",
+      "tests/test_ops_workflows.py::test_blind_review_and_appeal",
+      "tests/test_ops_workflows.py::test_change_training_and_pinning",
+      "tests/test_ops_workflows.py::test_concurrent_claims",
+      "tests/test_ops_workflows.py::test_consent_and_immutable_rollback",
+      "tests/test_ops_workflows.py::test_onboarding_creates_allocatable_worker_after_verified_transition",
+      "tests/test_ops_workflows.py::test_qualification_appeal_schedule_and_allocation",
+      "tests/test_ops_workflows.py::test_source_references_and_explicit_expert_escalation",
+      "tests/test_ops_workflows.py::test_workflow_and_download",
+      "tests/test_ops_workflows.py::test_workforce_intake_comments_and_finding_disposition",
+      "tests/test_pg_downloads.py::test_named_registry_generation_changes_on_copy_and_reset",
+      "tests/test_pg_downloads.py::test_native_stream_and_authorization_precede_registry",
+      "tests/test_pg_downloads.py::test_opted_in_registry_failure_is_bounded_and_redacted",
+      "tests/test_pg_downloads.py::test_rechecks_withdrawal_after_registry_verification"
+    ],
+    "tasks/draft": [
+      "tests/test_ops_workflows.py::test_bulk_notes_attachments_and_expiration"
+    ],
+    "tasks/import": [
+      "tests/test_ops_workflows.py::test_bulk_notes_attachments_and_expiration"
+    ],
+    "tasks/migrate": [
+      "tests/test_ops_workflows.py::test_change_training_and_pinning"
+    ],
+    "tasks/preview": [
+      "tests/test_ops_workflows.py::test_bulk_notes_attachments_and_expiration"
+    ],
+    "tasks/submit": [
+      "tests/test_ops_workflows.py::test_audio_capture_segments_adjudication_and_consent_package",
+      "tests/test_ops_workflows.py::test_blind_assignment_conflicts_eligibility_and_expiry",
+      "tests/test_ops_workflows.py::test_blind_review_and_appeal",
+      "tests/test_ops_workflows.py::test_change_training_and_pinning",
+      "tests/test_ops_workflows.py::test_consent_and_immutable_rollback",
+      "tests/test_ops_workflows.py::test_source_references_and_explicit_expert_escalation",
+      "tests/test_ops_workflows.py::test_workflow_and_download",
+      "tests/test_ops_workflows.py::test_workforce_intake_comments_and_finding_disposition",
+      "tests/test_pg_downloads.py::test_named_registry_generation_changes_on_copy_and_reset",
+      "tests/test_pg_downloads.py::test_native_stream_and_authorization_precede_registry",
+      "tests/test_pg_downloads.py::test_opted_in_registry_failure_is_bounded_and_redacted",
+      "tests/test_pg_downloads.py::test_rechecks_withdrawal_after_registry_verification"
+    ],
+    "workforce/allocate": [
+      "tests/test_ops_workflows.py::test_onboarding_creates_allocatable_worker_after_verified_transition",
+      "tests/test_ops_workflows.py::test_qualification_appeal_schedule_and_allocation"
+    ],
+    "workforce/answer-assessment": [
+      "tests/test_ops_workflows.py::test_qualification_appeal_schedule_and_allocation"
+    ],
+    "workforce/appeal-restriction": [
+      "tests/test_ops_workflows.py::test_qualification_appeal_schedule_and_allocation"
+    ],
+    "workforce/assess": [
+      "tests/test_ops_workflows.py::test_qualification_appeal_schedule_and_allocation"
+    ],
+    "workforce/complete-training": [
+      "tests/test_ops_workflows.py::test_change_training_and_pinning"
+    ],
+    "workforce/intake": [
+      "tests/test_ops_workflows.py::test_onboarding_creates_allocatable_worker_after_verified_transition",
+      "tests/test_ops_workflows.py::test_workforce_intake_comments_and_finding_disposition"
+    ],
+    "workforce/qualification": [
+      "tests/test_ops_workflows.py::test_qualification_appeal_schedule_and_allocation"
+    ],
+    "workforce/qualify": [
+      "tests/test_ops_workflows.py::test_onboarding_creates_allocatable_worker_after_verified_transition",
+      "tests/test_ops_workflows.py::test_workforce_intake_comments_and_finding_disposition"
+    ],
+    "workforce/schedule": [
+      "tests/test_ops_workflows.py::test_blind_assignment_conflicts_eligibility_and_expiry",
+      "tests/test_ops_workflows.py::test_qualification_appeal_schedule_and_allocation"
+    ]
+  },
+  "unobserved_in_this_pytest_run": []
+}

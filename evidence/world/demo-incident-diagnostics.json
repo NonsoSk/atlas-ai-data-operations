@@ -1,0 +1,381 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "population": 5000,
+  "portfolio_mix": {
+    "label": "Synthetic data \u2022 Portfolio simulation",
+    "kind": "mix",
+    "scope_project_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "report_cutoff": "2026-12-01",
+    "stratification": "difficulty tier",
+    "cohort": "all",
+    "windows": [
+      {
+        "window": "reference",
+        "start": "2026-08-26",
+        "end_exclusive": "2026-09-17",
+        "decided": 118,
+        "first_pass": 104,
+        "rate": 0.8813559322033898
+      },
+      {
+        "window": "alert",
+        "start": "2026-09-17",
+        "end_exclusive": "2026-10-09",
+        "decided": 182,
+        "first_pass": 153,
+        "rate": 0.8406593406593407
+      },
+      {
+        "window": "follow_up",
+        "start": "2026-10-09",
+        "end_exclusive": "2026-10-31",
+        "decided": 119,
+        "first_pass": 102,
+        "rate": 0.8571428571428571
+      }
+    ],
+    "decomposition": {
+      "overall_pp": -4.069659154404914,
+      "common_support_pp": -4.069659154404914,
+      "composition_pp": -0.0705112076986758,
+      "within_strata_pp": -3.999147946706236,
+      "reference_coverage": 1.0,
+      "alert_coverage": 1.0,
+      "matched_strata": 3,
+      "unmatched_reference_tasks": 0,
+      "unmatched_alert_tasks": 0
+    },
+    "strata": [
+      {
+        "stratum": "Tier 3",
+        "reference_n": 10,
+        "reference_first_pass": 10,
+        "alert_n": 118,
+        "alert_first_pass": 99,
+        "reference_weight": 0.0847457627118644,
+        "alert_weight": 0.6483516483516484,
+        "composition_pp": 51.82308355247166,
+        "within_strata_pp": -5.902055428053705
+      },
+      {
+        "stratum": "Tier 1",
+        "reference_n": 71,
+        "reference_first_pass": 61,
+        "alert_n": 17,
+        "alert_first_pass": 17,
+        "reference_weight": 0.6016949152542372,
+        "alert_weight": 0.09340659340659341,
+        "composition_pp": -47.2493369604852,
+        "within_strata_pp": 4.895081046907259
+      },
+      {
+        "stratum": "Tier 2",
+        "reference_n": 37,
+        "reference_first_pass": 33,
+        "alert_n": 47,
+        "alert_first_pass": 37,
+        "reference_weight": 0.3135593220338983,
+        "alert_weight": 0.25824175824175827,
+        "composition_pp": -4.644257799685133,
+        "within_strata_pp": -2.992173565559789
+      }
+    ],
+    "guideline_counts": [
+      {
+        "window": "reference",
+        "guideline_version": 1,
+        "decided": 118,
+        "first_pass": 104
+      },
+      {
+        "window": "alert",
+        "guideline_version": 1,
+        "decided": 182,
+        "first_pass": 153
+      },
+      {
+        "window": "follow_up",
+        "guideline_version": 1,
+        "decided": 119,
+        "first_pass": 102
+      }
+    ],
+    "source_examples": [
+      {
+        "window": "reference",
+        "stratum": "Tier 1",
+        "project_id": 3,
+        "task_id": 4013,
+        "status": "accepted",
+        "guideline_version": 1,
+        "attempt_id": 4013,
+        "evidence": "trend.svg#case=4013;line=10",
+        "submitted_at": "2026-08-26T08:55:24Z"
+      },
+      {
+        "window": "reference",
+        "stratum": "Tier 2",
+        "project_id": 3,
+        "task_id": 4015,
+        "status": "accepted",
+        "guideline_version": 1,
+        "attempt_id": 4015,
+        "evidence": "signal.wav#case=4015;line=3",
+        "submitted_at": "2026-08-26T08:36:00Z"
+      },
+      {
+        "window": "alert",
+        "stratum": "Tier 3",
+        "project_id": 2,
+        "task_id": 4231,
+        "status": "rework",
+        "guideline_version": 1,
+        "attempt_id": 4231,
+        "evidence": "signal.wav#case=4231;line=3",
+        "submitted_at": "2026-09-17T04:05:06Z"
+      },
+      {
+        "window": "alert",
+        "stratum": "Tier 2",
+        "project_id": 2,
+        "task_id": 4234,
+        "status": "rework",
+        "guideline_version": 1,
+        "attempt_id": 4234,
+        "evidence": "policy.txt#case=4234;line=6",
+        "submitted_at": "2026-09-17T13:57:30Z"
+      },
+      {
+        "window": "follow_up",
+        "stratum": "Tier 1",
+        "project_id": 4,
+        "task_id": 4531,
+        "status": "accepted",
+        "guideline_version": 1,
+        "attempt_id": 4531,
+        "evidence": "signal.wav#case=4531;line=6",
+        "submitted_at": "2026-10-09T03:54:36Z"
+      },
+      {
+        "window": "follow_up",
+        "stratum": "Tier 2",
+        "project_id": 4,
+        "task_id": 4532,
+        "status": "accepted",
+        "guideline_version": 1,
+        "attempt_id": 4532,
+        "evidence": "inspection.png#case=4532;line=7",
+        "submitted_at": "2026-10-09T08:42:12Z"
+      }
+    ],
+    "recovery_examples": [
+      {
+        "project_id": 2,
+        "task_id": 4541,
+        "cohort": "Cedar",
+        "guideline_version": 1,
+        "original_attempt_id": 4541,
+        "original_at": "2026-10-11T00:38:00Z",
+        "original_evidence": "signal.wav#case=4541;line=7",
+        "corrected_attempt_id": 4542,
+        "corrected_at": "2026-10-11T01:09:29Z",
+        "corrected_evidence": "signal.wav#case=4541;line=7"
+      },
+      {
+        "project_id": 3,
+        "task_id": 4491,
+        "cohort": "Harbor",
+        "guideline_version": 1,
+        "original_attempt_id": 4491,
+        "original_at": "2026-10-06T14:27:06Z",
+        "original_evidence": "actions.json#case=4491;line=2",
+        "corrected_attempt_id": 4492,
+        "corrected_at": "2026-10-06T15:12:46Z",
+        "corrected_evidence": "actions.json#case=4491;line=2"
+      },
+      {
+        "project_id": 3,
+        "task_id": 4441,
+        "cohort": "Juniper",
+        "guideline_version": 1,
+        "original_attempt_id": 4441,
+        "original_at": "2026-10-02T09:07:06Z",
+        "original_evidence": "actions.json#case=4441;line=6",
+        "corrected_attempt_id": 4442,
+        "corrected_at": "2026-10-02T09:41:21Z",
+        "corrected_evidence": "actions.json#case=4441;line=6"
+      },
+      {
+        "project_id": 2,
+        "task_id": 4401,
+        "cohort": "Cedar",
+        "guideline_version": 1,
+        "original_attempt_id": 4401,
+        "original_at": "2026-09-30T14:29:36Z",
+        "original_evidence": "",
+        "corrected_attempt_id": 4402,
+        "corrected_at": "2026-09-30T15:20:04Z",
+        "corrected_evidence": "inventory.sqlite#case=4401;line=2"
+      },
+      {
+        "project_id": 7,
+        "task_id": 4381,
+        "cohort": "Harbor",
+        "guideline_version": 1,
+        "original_attempt_id": 4381,
+        "original_at": "2026-09-29T07:44:42Z",
+        "original_evidence": "inventory.sqlite#case=4381;line=9",
+        "corrected_attempt_id": 4382,
+        "corrected_at": "2026-09-29T08:19:59Z",
+        "corrected_evidence": "inventory.sqlite#case=4381;line=9"
+      }
+    ],
+    "supported": true,
+    "interpretation": "The larger contribution to the observed decline came from changing acceptance rates within comparable task strata.",
+    "limitations": "Creation cohorts use the final observed state of each task. Windows and strata are predeclared. Decomposition is descriptive. Other shifts in demand, staffing or sources can affect the rates. Individual corrections show case recovery; they do not establish population recovery or cause."
+  },
+  "northstar_juniper": {
+    "label": "Synthetic data \u2022 Portfolio simulation",
+    "kind": "within_cohort",
+    "scope_project_ids": [
+      1
+    ],
+    "report_cutoff": "2026-12-01",
+    "stratification": "professional domain and difficulty tier",
+    "cohort": "Juniper",
+    "windows": [
+      {
+        "window": "reference",
+        "start": "2026-10-24",
+        "end_exclusive": "2026-11-10",
+        "decided": 22,
+        "first_pass": 18,
+        "rate": 0.8181818181818182
+      },
+      {
+        "window": "alert",
+        "start": "2026-11-10",
+        "end_exclusive": "2026-11-28",
+        "decided": 16,
+        "first_pass": 8,
+        "rate": 0.5
+      },
+      {
+        "window": "follow_up",
+        "start": "2026-11-28",
+        "end_exclusive": "2026-12-01",
+        "decided": 0,
+        "first_pass": 0,
+        "rate": null
+      }
+    ],
+    "decomposition": {
+      "overall_pp": -31.818181818181824,
+      "common_support_pp": 50.0,
+      "composition_pp": -2.7755575615628914e-15,
+      "within_strata_pp": 49.99999999999999,
+      "reference_coverage": 0.18181818181818182,
+      "alert_coverage": 0.1875,
+      "matched_strata": 2,
+      "unmatched_reference_tasks": 18,
+      "unmatched_alert_tasks": 13
+    },
+    "strata": [
+      {
+        "stratum": "Insurance / tier 1",
+        "reference_n": 2,
+        "reference_first_pass": 1,
+        "alert_n": 2,
+        "alert_first_pass": 2,
+        "reference_weight": 0.5,
+        "alert_weight": 0.6666666666666666,
+        "composition_pp": 12.499999999999996,
+        "within_strata_pp": 29.166666666666664
+      },
+      {
+        "stratum": "Logistics / tier 1",
+        "reference_n": 2,
+        "reference_first_pass": 1,
+        "alert_n": 1,
+        "alert_first_pass": 1,
+        "reference_weight": 0.5,
+        "alert_weight": 0.3333333333333333,
+        "composition_pp": -12.5,
+        "within_strata_pp": 20.833333333333332
+      }
+    ],
+    "guideline_counts": [
+      {
+        "window": "reference",
+        "guideline_version": 1,
+        "decided": 22,
+        "first_pass": 18
+      },
+      {
+        "window": "alert",
+        "guideline_version": 2,
+        "decided": 16,
+        "first_pass": 8
+      }
+    ],
+    "source_examples": [
+      {
+        "window": "reference",
+        "stratum": "Customer support / tier 2",
+        "project_id": 1,
+        "task_id": 4692,
+        "status": "accepted",
+        "guideline_version": 1,
+        "attempt_id": 4692,
+        "evidence": "trend.svg#case=4692;line=5",
+        "submitted_at": "2026-10-27T04:01:24Z"
+      },
+      {
+        "window": "reference",
+        "stratum": "Legal document classification / tier 2",
+        "project_id": 1,
+        "task_id": 4721,
+        "status": "accepted",
+        "guideline_version": 1,
+        "attempt_id": 4721,
+        "evidence": "invoice.csv#case=4721;line=7",
+        "submitted_at": "2026-10-30T08:32:18Z"
+      },
+      {
+        "window": "alert",
+        "stratum": "Accounting / tier 2",
+        "project_id": 1,
+        "task_id": 4864,
+        "status": "rework",
+        "guideline_version": 2,
+        "attempt_id": 4864,
+        "evidence": "inspection.png#case=4864;line=6",
+        "submitted_at": "2026-11-16T09:22:54Z"
+      },
+      {
+        "window": "alert",
+        "stratum": "Accounting / tier 3",
+        "project_id": 1,
+        "task_id": 4966,
+        "status": "rework",
+        "guideline_version": 2,
+        "attempt_id": 4966,
+        "evidence": "actions.json#case=4966;line=9",
+        "submitted_at": "2026-11-26T09:31:54Z"
+      }
+    ],
+    "recovery_examples": [],
+    "supported": false,
+    "interpretation": "Insufficient comparable task history to interpret this change.",
+    "limitations": "Creation cohorts use the final observed state of each task. Windows and strata are predeclared. Decomposition is descriptive. Other shifts in demand, staffing or sources can affect the rates. Individual corrections show case recovery; they do not establish population recovery or cause."
+  }
+}

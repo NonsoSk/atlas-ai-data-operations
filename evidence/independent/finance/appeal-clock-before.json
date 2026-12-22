@@ -1,0 +1,11 @@
+{
+  "basis": "first resolved acceptance per distinct task, events through 2026-12-31",
+  "before": {
+    "2026-12": 1
+  },
+  "after_later_appeal": {},
+  "expected": {
+    "2026-12": 1
+  },
+  "matches": false
+}

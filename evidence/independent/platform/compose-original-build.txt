@@ -1,0 +1,276 @@
+
+permission denied while trying to connect to the docker API at unix:///var/run/docker.sock
+Removed '/etc/systemd/system/containerd.service'.
+Removed '/etc/systemd/system/docker.socket'.
+Removed '/etc/systemd/system/docker.service'.
+29.10.2
+Docker Compose version v5.8.1
+ Image atlasoriginal-atlas Building
+#1 [internal] load local bake definitions
+#1 reading from stdin 504B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 586B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.14-slim
+#3 DONE 15.3s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 113B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 2.76MB 0.0s done
+#5 DONE 0.1s
+
+#6 [1/5] FROM docker.io/library/python:3.14-slim@sha256:f184ac0582d6fbb935f7398493e0e2dc0a378afb0ee0ce9fe9cf42529e419f76
+#6 resolve docker.io/library/python:3.14-slim@sha256:f184ac0582d6fbb935f7398493e0e2dc0a378afb0ee0ce9fe9cf42529e419f76 0.0s done
+#6 sha256:0ae2d03beb7340f68a2bd1df5aa2fe05ab966f74e46d33d462c4dffc1824dd48 0B / 250B 0.2s
+#6 sha256:0ae2d03beb7340f68a2bd1df5aa2fe05ab966f74e46d33d462c4dffc1824dd48 250B / 250B 0.3s done
+#6 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 0B / 12.54MB 0.2s
+#6 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 0B / 30.28MB 0.2s
+#6 sha256:c7c16d3ef33b3cb0c930934eafb896736e93e772348aa1bb8e2a92f35bcddc3a 0B / 1.23MB 0.2s
+#6 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 1.05MB / 12.54MB 1.4s
+#6 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 2.10MB / 12.54MB 2.4s
+#6 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 3.15MB / 12.54MB 3.5s
+#6 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 2.10MB / 30.28MB 3.8s
+#6 sha256:c7c16d3ef33b3cb0c930934eafb896736e93e772348aa1bb8e2a92f35bcddc3a 1.05MB / 1.23MB 3.9s
+#6 sha256:c7c16d3ef33b3cb0c930934eafb896736e93e772348aa1bb8e2a92f35bcddc3a 1.23MB / 1.23MB 4.2s done
+#6 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 4.19MB / 12.54MB 5.0s
+#6 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 4.19MB / 30.28MB 5.1s
+#6 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 5.24MB / 12.54MB 6.0s
+#6 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 6.29MB / 30.28MB 6.5s
+#6 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 6.29MB / 12.54MB 7.2s
+#6 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 8.39MB / 30.28MB 7.5s
+#6 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 7.34MB / 12.54MB 8.4s
+#6 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 10.49MB / 30.28MB 8.4s
+#6 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 12.58MB / 30.28MB 9.5s
+#6 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 8.39MB / 12.54MB 10.5s
+#6 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 14.68MB / 30.28MB 10.5s
+#6 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 16.78MB / 30.28MB 11.4s
+#6 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 18.87MB / 30.28MB 12.8s
+#6 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 9.44MB / 12.54MB 13.1s
+#6 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 20.97MB / 30.28MB 14.1s
+#6 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 10.49MB / 12.54MB 15.3s
+#6 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 23.07MB / 30.28MB 15.5s
+#6 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 25.17MB / 30.28MB 16.5s
+#6 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 27.26MB / 30.28MB 17.4s
+#6 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 11.53MB / 12.54MB 17.9s
+#6 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 29.36MB / 30.28MB 18.5s
+#6 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 30.28MB / 30.28MB 18.8s done
+#6 extracting sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed
+#6 extracting sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 0.4s done
+#6 extracting sha256:c7c16d3ef33b3cb0c930934eafb896736e93e772348aa1bb8e2a92f35bcddc3a 0.0s done
+#6 sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 12.54MB / 12.54MB 19.4s done
+#6 extracting sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca
+#6 extracting sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 0.2s done
+#6 DONE 19.6s
+
+#6 [1/5] FROM docker.io/library/python:3.14-slim@sha256:f184ac0582d6fbb935f7398493e0e2dc0a378afb0ee0ce9fe9cf42529e419f76
+#6 extracting sha256:0ae2d03beb7340f68a2bd1df5aa2fe05ab966f74e46d33d462c4dffc1824dd48 done
+#6 DONE 19.6s
+
+#7 [2/5] WORKDIR /app
+#7 DONE 0.1s
+
+#8 [3/5] COPY requirements.lock .
+#8 DONE 0.0s
+
+#9 [4/5] RUN pip install --no-cache-dir -r requirements.lock && useradd --uid 10001 --create-home atlas && mkdir /data && chown atlas /data
+#9 1.659 Collecting alembic==1.20.1 (from -r requirements.lock (line 2))
+#9 2.176   Downloading alembic-1.20.1-py3-none-any.whl.metadata (7.3 kB)
+#9 2.328 Collecting annotated-doc==0.0.7 (from -r requirements.lock (line 3))
+#9 2.466   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+#9 2.623 Collecting annotated-types==0.8.0 (from -r requirements.lock (line 4))
+#9 2.756   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#9 2.970 Collecting anyio==4.16.0 (from -r requirements.lock (line 5))
+#9 3.178   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#9 3.336 Collecting asn1crypto==1.5.1 (from -r requirements.lock (line 6))
+#9 3.472   Downloading asn1crypto-1.5.1-py2.py3-none-any.whl.metadata (13 kB)
+#9 3.653 Collecting certifi==2026.7.22 (from -r requirements.lock (line 7))
+#9 3.782   Downloading certifi-2026.7.22-py3-none-any.whl.metadata (2.5 kB)
+#9 4.260 Collecting charset-normalizer==3.5.3 (from -r requirements.lock (line 8))
+#9 4.452   Downloading charset_normalizer-3.5.3-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (43 kB)
+#9 4.718 Collecting click==8.5.1 (from -r requirements.lock (line 9))
+#9 4.856   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#9 5.000 Collecting cloudpickle==3.1.2 (from -r requirements.lock (line 10))
+#9 5.134   Downloading cloudpickle-3.1.2-py3-none-any.whl.metadata (7.1 kB)
+#9 5.284 Collecting et-xmlfile==2.0.0 (from -r requirements.lock (line 11))
+#9 5.430   Downloading et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)
+#9 5.756 Collecting fastapi==0.168.4 (from -r requirements.lock (line 12))
+#9 5.911   Downloading fastapi-0.168.4-py3-none-any.whl.metadata (27 kB)
+#9 6.089 Collecting h11==0.16.0 (from -r requirements.lock (line 13))
+#9 6.238   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#9 6.410 Collecting httpcore==1.0.9 (from -r requirements.lock (line 14))
+#9 6.562   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+#9 6.759 Collecting httpx==0.29.0 (from -r requirements.lock (line 15))
+#9 6.963   Downloading httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+#9 7.129 Collecting idna==3.22 (from -r requirements.lock (line 16))
+#9 7.292   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+#9 7.444 Collecting iniconfig==2.3.1 (from -r requirements.lock (line 17))
+#9 7.593   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+#9 7.747 Collecting joblib==1.6.0 (from -r requirements.lock (line 18))
+#9 7.887   Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+#9 8.044 Collecting mako==1.4.3 (from -r requirements.lock (line 19))
+#9 8.295   Downloading mako-1.4.3-py3-none-any.whl.metadata (2.9 kB)
+#9 8.589 Collecting markupsafe==3.0.4 (from -r requirements.lock (line 20))
+#9 8.731   Downloading markupsafe-3.0.4-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (2.7 kB)
+#9 8.905 Collecting narwhals==2.28.0 (from -r requirements.lock (line 21))
+#9 9.043   Downloading narwhals-2.28.0-py3-none-any.whl.metadata (15 kB)
+#9 9.814 Collecting numpy==2.5.4 (from -r requirements.lock (line 22))
+#9 9.958   Downloading numpy-2.5.4-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (6.6 kB)
+#9 10.11 Collecting openpyxl==3.1.5 (from -r requirements.lock (line 23))
+#9 10.24   Downloading openpyxl-3.1.5-py2.py3-none-any.whl.metadata (2.5 kB)
+#9 10.41 Collecting opentelemetry-api==1.46.2 (from -r requirements.lock (line 24))
+#9 10.55   Downloading opentelemetry_api-1.46.2-py3-none-any.whl.metadata (1.5 kB)
+#9 10.82 Collecting packaging==26.3 (from -r requirements.lock (line 25))
+#9 10.95   Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+#9 11.45 Collecting pandas==3.0.6 (from -r requirements.lock (line 26))
+#9 11.59   Downloading pandas-3.0.6-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl.metadata (79 kB)
+#9 11.81 Collecting pg8000==1.31.8 (from -r requirements.lock (line 27))
+#9 11.96   Downloading pg8000-1.31.8-py3-none-any.whl.metadata (88 kB)
+#9 12.66 Collecting pillow==13.0.0 (from -r requirements.lock (line 28))
+#9 12.79   Downloading pillow-13.0.0-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (9.1 kB)
+#9 12.96 Collecting pluggy==1.7.0 (from -r requirements.lock (line 29))
+#9 13.10   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+#9 13.39 Collecting psutil==7.2.2 (from -r requirements.lock (line 30))
+#9 13.53   Downloading psutil-7.2.2-cp36-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (22 kB)
+#9 13.81 Collecting pyarrow==27.0.0 (from -r requirements.lock (line 31))
+#9 13.94   Downloading pyarrow-27.0.0-cp314-cp314-manylinux_2_28_aarch64.whl.metadata (3.0 kB)
+#9 14.21 Collecting pydantic==2.14.4 (from -r requirements.lock (line 32))
+#9 14.35   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#9 15.47 Collecting pydantic-core==2.50.5 (from -r requirements.lock (line 33))
+#9 15.61   Downloading pydantic_core-2.50.5-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (6.6 kB)
+#9 15.77 Collecting pygments==2.21.0 (from -r requirements.lock (line 34))
+#9 15.92   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+#9 16.07 Collecting pytest==9.2.0 (from -r requirements.lock (line 35))
+#9 16.20   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+#9 16.37 Collecting python-dateutil==2.9.0.post0 (from -r requirements.lock (line 36))
+#9 16.50   Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+#9 16.75 Collecting reportlab==5.1.3 (from -r requirements.lock (line 37))
+#9 16.88   Downloading reportlab-5.1.3-py3-none-any.whl.metadata (1.7 kB)
+#9 17.22 Collecting scikit-learn==1.9.1 (from -r requirements.lock (line 38))
+#9 17.35   Downloading scikit_learn-1.9.1-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (9.3 kB)
+#9 17.65 Collecting scipy==1.18.1 (from -r requirements.lock (line 39))
+#9 17.79   Downloading scipy-1.18.1-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (62 kB)
+#9 17.97 Collecting scramp==1.5.0 (from -r requirements.lock (line 40))
+#9 18.12   Downloading scramp-1.5.0-py3-none-any.whl.metadata (34 kB)
+#9 18.30 Collecting six==1.17.0 (from -r requirements.lock (line 41))
+#9 18.51   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+#9 19.06 Collecting sqlalchemy==2.1.10 (from -r requirements.lock (line 42))
+#9 19.20   Downloading sqlalchemy-2.1.10-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (9.7 kB)
+#9 19.35 Collecting starlette==1.11.2 (from -r requirements.lock (line 43))
+#9 19.50   Downloading starlette-1.11.2-py3-none-any.whl.metadata (6.8 kB)
+#9 19.64 Collecting threadpoolctl==3.8.0 (from -r requirements.lock (line 44))
+#9 19.84   Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+#9 20.01 Collecting typing-extensions==4.16.0 (from -r requirements.lock (line 45))
+#9 20.16   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#9 20.30 Collecting typing-inspection==0.4.5 (from -r requirements.lock (line 46))
+#9 20.44   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#9 20.59 Collecting uvicorn==0.58.0 (from -r requirements.lock (line 47))
+#9 20.73   Downloading uvicorn-0.58.0-py3-none-any.whl.metadata (6.8 kB)
+#9 20.90 Downloading alembic-1.20.1-py3-none-any.whl (270 kB)
+#9 21.34 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#9 21.48 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#9 21.64 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#9 21.84 Downloading asn1crypto-1.5.1-py2.py3-none-any.whl (105 kB)
+#9 22.03 Downloading certifi-2026.7.22-py3-none-any.whl (136 kB)
+#9 22.26 Downloading charset_normalizer-3.5.3-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (240 kB)
+#9 22.55 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#9 22.75 Downloading cloudpickle-3.1.2-py3-none-any.whl (22 kB)
+#9 22.90 Downloading et_xmlfile-2.0.0-py3-none-any.whl (18 kB)
+#9 23.05 Downloading fastapi-0.168.4-py3-none-any.whl (165 kB)
+#9 23.26 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#9 23.43 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+#9 23.67 Downloading httpx-0.29.0-py3-none-any.whl (73 kB)
+#9 23.93 Downloading idna-3.22-py3-none-any.whl (70 kB)
+#9 24.12 Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+#9 24.27 Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+#9 24.59 Downloading mako-1.4.3-py3-none-any.whl (80 kB)
+#9 24.82 Downloading markupsafe-3.0.4-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (24 kB)
+#9 25.03 Downloading narwhals-2.28.0-py3-none-any.whl (490 kB)
+#9 25.44 Downloading numpy-2.5.4-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (15.7 MB)
+#9 32.43    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 2.1 MB/s  0:00:07
+#9 32.68 Downloading openpyxl-3.1.5-py2.py3-none-any.whl (250 kB)
+#9 32.93 Downloading opentelemetry_api-1.46.2-py3-none-any.whl (66 kB)
+#9 33.09 Downloading packaging-26.3-py3-none-any.whl (129 kB)
+#9 33.30 Downloading pandas-3.0.6-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl (10.4 MB)
+#9 38.79    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.4/10.4 MB 2.0 MB/s  0:00:05
+#9 38.94 Downloading pg8000-1.31.8-py3-none-any.whl (58 kB)
+#9 39.14 Downloading pillow-13.0.0-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (6.5 MB)
+#9 53.23    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.5/6.5 MB 426.9 kB/s  0:00:15
+#9 53.36 Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+#9 53.60 Downloading psutil-7.2.2-cp36-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (156 kB)
+#9 53.88 Downloading pyarrow-27.0.0-cp314-cp314-manylinux_2_28_aarch64.whl (60.0 MB)
+#9 115.8    ━━━━━━━━━━━━━━━━━━━━━━                   33.0/60.0 MB 437.6 kB/s eta 0:01:02
+#9 115.8 WARNING: Connection interrupted while downloading.
+#9 115.8 WARNING: Attempting to resume incomplete download (33.0 MB/60.0 MB, attempt 1)
+#9 115.8 WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='files.pythonhosted.org', port=443): Failed to resolve 'files.pythonhosted.org' ([Errno -2] Name or service not known)")': /packages/4b/e3/5f75d52b298c8cf278fcae3dcbc1a4c5eb2160b600b72edb2397d2e84d5a/pyarrow-27.0.0-cp314-cp314-manylinux_2_28_aarch64.whl
+#9 116.3 WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='files.pythonhosted.org', port=443): Failed to resolve 'files.pythonhosted.org' ([Errno -2] Name or service not known)")': /packages/4b/e3/5f75d52b298c8cf278fcae3dcbc1a4c5eb2160b600b72edb2397d2e84d5a/pyarrow-27.0.0-cp314-cp314-manylinux_2_28_aarch64.whl
+#9 117.3 WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='files.pythonhosted.org', port=443): Failed to resolve 'files.pythonhosted.org' ([Errno -2] Name or service not known)")': /packages/4b/e3/5f75d52b298c8cf278fcae3dcbc1a4c5eb2160b600b72edb2397d2e84d5a/pyarrow-27.0.0-cp314-cp314-manylinux_2_28_aarch64.whl
+#9 119.3 WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='files.pythonhosted.org', port=443): Failed to resolve 'files.pythonhosted.org' ([Errno -2] Name or service not known)")': /packages/4b/e3/5f75d52b298c8cf278fcae3dcbc1a4c5eb2160b600b72edb2397d2e84d5a/pyarrow-27.0.0-cp314-cp314-manylinux_2_28_aarch64.whl
+#9 120.1 Resuming download pyarrow-27.0.0-cp314-cp314-manylinux_2_28_aarch64.whl (33.0 MB/60.0 MB)
+#9 131.2    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 60.0/60.0 MB 2.4 MB/s  0:00:11
+#9 131.4 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#9 131.6 Downloading pydantic_core-2.50.5-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (2.1 MB)
+#9 132.3    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 4.5 MB/s  0:00:00
+#9 132.4 Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+#9 132.7    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 5.5 MB/s  0:00:00
+#9 132.8 Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+#9 133.0 Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+#9 133.2 Downloading reportlab-5.1.3-py3-none-any.whl (2.0 MB)
+#9 134.3    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 1.8 MB/s  0:00:01
+#9 134.4 Downloading scikit_learn-1.9.1-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (8.9 MB)
+#9 141.2    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.9/8.9 MB 1.3 MB/s  0:00:06
+#9 141.3 Downloading scipy-1.18.1-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (34.1 MB)
+#9 162.3    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 34.1/34.1 MB 1.6 MB/s  0:00:21
+#9 162.5 Downloading scramp-1.5.0-py3-none-any.whl (20 kB)
+#9 162.6 Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+#9 162.8 Downloading sqlalchemy-2.1.10-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (4.6 MB)
+#9 165.4    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.6/4.6 MB 1.7 MB/s  0:00:02
+#9 165.6 Downloading starlette-1.11.2-py3-none-any.whl (81 kB)
+#9 165.8 Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+#9 166.1 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#9 166.3 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#9 166.4 Downloading uvicorn-0.58.0-py3-none-any.whl (89 kB)
+#9 166.9 Installing collected packages: asn1crypto, typing-extensions, threadpoolctl, six, scramp, pygments, pyarrow, psutil, pluggy, pillow, packaging, numpy, narwhals, markupsafe, iniconfig, idna, h11, et-xmlfile, cloudpickle, click, charset-normalizer, certifi, annotated-types, annotated-doc, uvicorn, typing-inspection, sqlalchemy, scipy, reportlab, python-dateutil, pytest, pydantic-core, opentelemetry-api, openpyxl, mako, joblib, httpcore, anyio, starlette, scikit-learn, pydantic, pg8000, pandas, httpx, alembic, fastapi
+#9 180.6
+#9 180.6 Successfully installed alembic-1.20.1 annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 asn1crypto-1.5.1 certifi-2026.7.22 charset-normalizer-3.5.3 click-8.5.1 cloudpickle-3.1.2 et-xmlfile-2.0.0 fastapi-0.168.4 h11-0.16.0 httpcore-1.0.9 httpx-0.29.0 idna-3.22 iniconfig-2.3.1 joblib-1.6.0 mako-1.4.3 markupsafe-3.0.4 narwhals-2.28.0 numpy-2.5.4 openpyxl-3.1.5 opentelemetry-api-1.46.2 packaging-26.3 pandas-3.0.6 pg8000-1.31.8 pillow-13.0.0 pluggy-1.7.0 psutil-7.2.2 pyarrow-27.0.0 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 pytest-9.2.0 python-dateutil-2.9.0.post0 reportlab-5.1.3 scikit-learn-1.9.1 scipy-1.18.1 scramp-1.5.0 six-1.17.0 sqlalchemy-2.1.10 starlette-1.11.2 threadpoolctl-3.8.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.58.0
+#9 180.6 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 180.6
+#9 180.6 [notice] A new release of pip is available: 26.3 -> 26.3.1
+#9 180.6 [notice] To update, run: pip install --upgrade pip
+#9 DONE 181.0s
+
+#10 [5/5] COPY . .
+#10 DONE 0.1s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 13.8s done
+#11 exporting manifest sha256:214fe45d1edb112290c42f70d278d592ab4c3388963fcf4c616efe6d4c0fe5a5 0.0s done
+#11 exporting config sha256:2c8769adeb375f221ed63fa6cb67dce2424ff3cc7fa2b325ca203f85b8d87b1d 0.0s done
+#11 exporting attestation manifest sha256:6852b3a8b11bff19beac1916064ecbc904395610ed4d9df5f82a2045f185ebf9 0.0s done
+#11 exporting manifest list sha256:3f944e2668fad067612fe7f0ea3e32f23aebd64c0e5e5c7c58684b19891860c9 0.0s done
+#11 naming to docker.io/library/atlasoriginal-atlas:latest done
+#11 unpacking to docker.io/library/atlasoriginal-atlas:latest
+#11 unpacking to docker.io/library/atlasoriginal-atlas:latest 2.9s done
+#11 DONE 16.7s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.0s
+ Image atlasoriginal-atlas Built
+ Network atlasoriginal_default Creating
+ Volume atlasoriginal_demo-data Creating
+ Volume atlasoriginal_demo-data Created
+ Network atlasoriginal_default Created
+ Container atlasoriginal-atlas-1 Creating
+ Container atlasoriginal-atlas-1 Created
+ Container atlasoriginal-atlas-1 Starting
+ Container atlasoriginal-atlas-1 Started
+ Container atlasoriginal-atlas-1 Waiting
+ Container atlasoriginal-atlas-1 Healthy
+NAME                    IMAGE                 COMMAND                  SERVICE   CREATED         STATUS                   PORTS
+atlasoriginal-atlas-1   atlasoriginal-atlas   "python atlasctl.py …"   atlas     6 seconds ago   Up 5 seconds (healthy)   127.0.0.1:8765->8765/tcp

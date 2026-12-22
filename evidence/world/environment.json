@@ -1,0 +1,12 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "captured_at": "2026-12-21T18:19:54.897973+00:00",
+  "machine": "arm64",
+  "os": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+  "logical_cpus": 10,
+  "memory_bytes": 17179869184,
+  "disk_total_bytes": 994610155520,
+  "disk_free_bytes": 692809146368,
+  "python": "3.14.8",
+  "sqlite": "3.50.4"
+}

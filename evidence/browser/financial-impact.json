@@ -1,0 +1,104 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "report_run_id": "6d3c73a429c6200d",
+  "passed": true,
+  "project_id": 1,
+  "task_id": 5098,
+  "release_id": 3,
+  "attempts": [
+    {
+      "id": 5001,
+      "attempt_no": 1,
+      "status": "rework",
+      "answer": "20800",
+      "tool": "spreadsheet",
+      "evidence": "Northstar sheet cells B2:B4 including credit",
+      "active_minutes": 12.0
+    },
+    {
+      "id": 5002,
+      "attempt_no": 2,
+      "status": "accepted",
+      "answer": "19550",
+      "tool": "spreadsheet",
+      "evidence": "Northstar sheet cells B2:B4 including credit",
+      "active_minutes": 12.0
+    }
+  ],
+  "reviews": [
+    {
+      "id": 9993,
+      "attempt_id": 5001,
+      "reviewer": "Ari Moss 101",
+      "decision": "return",
+      "rationale": "Include the negative credit in the total.",
+      "evidence": "Signed credit at B4"
+    },
+    {
+      "id": 9994,
+      "attempt_id": 5002,
+      "reviewer": "Ari Moss 101",
+      "decision": "accept",
+      "rationale": "Independent recomputation agrees.",
+      "evidence": "B2:B4 sums to 19550 cents"
+    }
+  ],
+  "release_items": [
+    {
+      "task_id": 5098,
+      "attempt_id": 5002,
+      "correct": 1,
+      "auditor_id": 132,
+      "client_decision": "accepted",
+      "feedback": "Correct and reproducible."
+    }
+  ],
+  "ledger": [
+    {
+      "id": 40001,
+      "kind": "cost",
+      "amount_cents": 600,
+      "source_key": "handling-5001",
+      "event_at": "2026-12-01T00:00:00Z"
+    },
+    {
+      "id": 40002,
+      "kind": "cost",
+      "amount_cents": 350,
+      "source_key": "review-5001-101",
+      "event_at": "2026-12-01T00:00:00Z"
+    },
+    {
+      "id": 40003,
+      "kind": "cost",
+      "amount_cents": 600,
+      "source_key": "handling-5002",
+      "event_at": "2026-12-01T00:00:00Z"
+    },
+    {
+      "id": 40004,
+      "kind": "cost",
+      "amount_cents": 350,
+      "source_key": "review-5002-101",
+      "event_at": "2026-12-01T00:00:00Z"
+    },
+    {
+      "id": 40005,
+      "kind": "revenue",
+      "amount_cents": 3000,
+      "source_key": "client-accept-5098",
+      "event_at": "2026-12-01T00:00:00Z"
+    }
+  ],
+  "baseline_ledger_cents": {
+    "cost": 362183,
+    "revenue": 300000
+  },
+  "after_ledger_cents": {
+    "cost": 364083,
+    "revenue": 303000
+  },
+  "incremental_cost_cents": 1900,
+  "incremental_revenue_cents": 3000,
+  "contribution_cents": 1100
+}

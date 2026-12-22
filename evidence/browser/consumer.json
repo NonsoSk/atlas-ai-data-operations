@@ -1,0 +1,13 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "release": "Browser independent pilot",
+  "version": 1,
+  "records": 1,
+  "formats": [
+    "CSV",
+    "JSONL",
+    "Parquet"
+  ],
+  "verified_checksums": 10,
+  "passed": true
+}

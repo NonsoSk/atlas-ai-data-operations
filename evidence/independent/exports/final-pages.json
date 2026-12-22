@@ -1,0 +1,137 @@
+[
+  {
+    "s": "dashboard",
+    "file": "atlas-production.csv",
+    "endpoint": "/api/insights?project_id=1&months=6&cutoff=2026-11-30",
+    "rows": 6,
+    "cells": 24,
+    "sha256": "edb2b45e2e144bb731f4f1b8979595d11d6b5bb384d9e7074d87e76e50be18a7",
+    "differences": []
+  },
+  {
+    "s": "requirements",
+    "file": "atlas-requirements.csv",
+    "endpoint": "/api/modules/requirements?project_id=1&page=1&q=&sort=&direction=asc&order=asc",
+    "rows": 2,
+    "cells": 6,
+    "sha256": "7eff409f586e02addbc51624e7a1ab8a64a37eb69fd3522137cbf2c4e357a4e3",
+    "differences": []
+  },
+  {
+    "s": "projects",
+    "file": "atlas-projects.csv",
+    "endpoint": "/api/modules/projects?project_id=1&page=1&q=&sort=&direction=asc&order=asc",
+    "rows": 2,
+    "cells": 10,
+    "sha256": "9d3e3897bd423badf60f108b744b5797ea0afe1739da2aa4ccbc841fdddc146f",
+    "differences": []
+  },
+  {
+    "s": "workforce",
+    "file": "atlas-workforce.csv",
+    "endpoint": "/api/modules/workforce?project_id=1&page=1&q=&sort=&direction=asc&order=asc",
+    "rows": 1,
+    "cells": 6,
+    "sha256": "55b8c7b498afe96cac4f13522a2a2b04efd2a9b9c3850fe69968110afd605086",
+    "differences": []
+  },
+  {
+    "s": "tasks",
+    "file": "atlas-tasks.csv",
+    "endpoint": "/api/modules/tasks?project_id=1&page=1&q=&sort=&direction=asc&order=asc",
+    "rows": 20,
+    "cells": 160,
+    "sha256": "0e602d8f80f5e99ddd0b5bde9576b806d04520cd7d560962669531183137738a",
+    "differences": []
+  },
+  {
+    "s": "review",
+    "file": "atlas-review.csv",
+    "endpoint": "/api/modules/review?project_id=1&page=1&q=&sort=&direction=asc&order=asc",
+    "rows": 20,
+    "cells": 140,
+    "sha256": "8b6bd26ed8add3fb5cf5e74c0f22f6086eac3fee2dc0135b16572048f5f72a57",
+    "differences": []
+  },
+  {
+    "s": "quality",
+    "file": "atlas-quality.csv",
+    "endpoint": "/api/modules/quality?project_id=1&page=1&q=&sort=&direction=asc&order=asc",
+    "rows": 19,
+    "cells": 114,
+    "sha256": "9ecd7f5fbde06ab9bbc7e2a618c52c437536373258394690db95a87b24282de0",
+    "differences": []
+  },
+  {
+    "s": "adjudication",
+    "file": "atlas-adjudication.csv",
+    "endpoint": "/api/modules/adjudication?project_id=1&page=1&q=&sort=&direction=asc&order=asc",
+    "rows": 3,
+    "cells": 18,
+    "sha256": "480cf0563bfcd31058c1d18c899feb9cfb3fa620ab2f697956d53b4d95140853",
+    "differences": []
+  },
+  {
+    "s": "benchmark",
+    "file": "atlas-benchmark.csv",
+    "endpoint": "/api/modules/benchmark?project_id=1&page=1&q=&sort=&direction=asc&order=asc",
+    "rows": 1,
+    "cells": 4,
+    "sha256": "31aca8f1446255aeaab498cb80aad4e3978d7cd7da6e4a1c42fd4891fb0b377d",
+    "differences": []
+  },
+  {
+    "s": "finance",
+    "file": "atlas-finance.csv",
+    "endpoint": "/api/modules/finance?project_id=1&page=1&q=&sort=&direction=asc&order=asc",
+    "rows": 20,
+    "cells": 120,
+    "sha256": "a776f53388cb8d44e316c6ec8718829fde7aa9f4d06d2359d20cd058c4d9d9ac",
+    "differences": []
+  },
+  {
+    "s": "incidents",
+    "file": "atlas-incidents.csv",
+    "endpoint": "/api/modules/incidents?project_id=1&page=1&q=&sort=&direction=asc&order=asc",
+    "rows": 2,
+    "cells": 12,
+    "sha256": "f28ea8886f91bd434124ff6743b4e835123c791f62d811a29de906d1bbdebd2b",
+    "differences": []
+  },
+  {
+    "s": "datasets",
+    "file": "atlas-datasets.csv",
+    "endpoint": "/api/modules/datasets?project_id=1&page=1&q=&sort=&direction=asc&order=asc",
+    "rows": 2,
+    "cells": 10,
+    "sha256": "e783c9f97002e62395f12160395df6446b6b1f1d8951bfd4490ccd8080a822b6",
+    "differences": []
+  },
+  {
+    "s": "client",
+    "file": "atlas-client.csv",
+    "endpoint": "/api/modules/client?project_id=1&page=1&q=&sort=&direction=asc&order=asc",
+    "rows": 1,
+    "cells": 5,
+    "sha256": "8c7e59e72edc725f75ab4c4d2f0942f2262f809cff78ec0dab56d2f54a94e3e6",
+    "differences": []
+  },
+  {
+    "s": "assistant",
+    "file": "atlas-assistant.csv",
+    "endpoint": "/api/modules/assistant?project_id=1&page=1&q=&sort=&direction=asc&order=asc",
+    "rows": 10,
+    "cells": 40,
+    "sha256": "1638f8f1a512d22e64f914aac33c737ce595b6b02597e390dd5a0a05d2350b85",
+    "differences": []
+  },
+  {
+    "s": "audit",
+    "file": "atlas-audit.csv",
+    "endpoint": "/api/modules/audit?project_id=1&page=1&q=&sort=&direction=asc&order=asc",
+    "rows": 20,
+    "cells": 160,
+    "sha256": "1c11a664f5852472f363be353bf13a7abd54337633ba30221564aed9fd67f16c",
+    "differences": []
+  }
+]

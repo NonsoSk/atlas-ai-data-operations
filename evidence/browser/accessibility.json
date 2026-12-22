@@ -1,0 +1,81 @@
+{
+  "label": "Synthetic data • Portfolio simulation",
+  "axe_version": "4.10.3",
+  "screens": [
+    {
+      "screen": "dashboard",
+      "passes": 22,
+      "violations": []
+    },
+    {
+      "screen": "requirements",
+      "passes": 21,
+      "violations": []
+    },
+    {
+      "screen": "projects",
+      "passes": 21,
+      "violations": []
+    },
+    {
+      "screen": "workforce",
+      "passes": 21,
+      "violations": []
+    },
+    {
+      "screen": "tasks",
+      "passes": 22,
+      "violations": []
+    },
+    {
+      "screen": "review",
+      "passes": 22,
+      "violations": []
+    },
+    {
+      "screen": "quality",
+      "passes": 22,
+      "violations": []
+    },
+    {
+      "screen": "adjudication",
+      "passes": 21,
+      "violations": []
+    },
+    {
+      "screen": "benchmark",
+      "passes": 20,
+      "violations": []
+    },
+    {
+      "screen": "finance",
+      "passes": 22,
+      "violations": []
+    },
+    {
+      "screen": "incidents",
+      "passes": 21,
+      "violations": []
+    },
+    {
+      "screen": "datasets",
+      "passes": 21,
+      "violations": []
+    },
+    {
+      "screen": "client",
+      "passes": 21,
+      "violations": []
+    },
+    {
+      "screen": "assistant",
+      "passes": 20,
+      "violations": []
+    },
+    {
+      "screen": "audit",
+      "passes": 21,
+      "violations": []
+    }
+  ]
+}

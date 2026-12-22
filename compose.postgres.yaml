@@ -1,0 +1,52 @@
+services:
+  registry:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: atlas_release
+      POSTGRES_USER: atlas_registry_owner
+      POSTGRES_PASSWORD_FILE: /run/secrets/registry_owner_password
+      PGDATA: /var/lib/atlas-registry/data
+    secrets:
+      - registry_owner_password
+      - registry_app_password
+    volumes:
+      - pg-registry-data:/var/lib/atlas-registry
+      - ./infra/compose/init-roles.sh:/docker-entrypoint-initdb.d/atlas-roles.sh:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "atlas_registry_owner", "-d", "atlas_release"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+  registry-init:
+    build:
+      context: .
+      dockerfile: infra/Dockerfile
+    entrypoint: ["python", "-m", "atlas.pg_registry", "init"]
+    environment:
+      ATLAS_PG_REGISTRY_URL_FILE: /run/secrets/registry_owner_url
+    secrets:
+      - registry_owner_url
+    depends_on:
+      registry:
+        condition: service_healthy
+  atlas:
+    environment:
+      ATLAS_PG_REGISTRY_URL_FILE: /run/secrets/registry_app_url
+    secrets:
+      - registry_app_url
+    depends_on:
+      registry-init:
+        condition: service_completed_successfully
+
+volumes:
+  pg-registry-data:
+
+secrets:
+  registry_owner_password:
+    file: ./data/compose-registry/owner-password
+  registry_app_password:
+    file: ./data/compose-registry/app-password
+  registry_owner_url:
+    file: ./data/compose-registry/owner-url
+  registry_app_url:
+    file: ./data/compose-registry/app-url

@@ -1,0 +1,26 @@
+{
+  "original_head": "0002_scheduling",
+  "current_head": "0003_language_consent",
+  "original_rows_preserved": 2,
+  "preserved_artifacts": {
+    "models/intent-model.joblib": "7414a49e98a9b586d9dc783adc5211cf7ae528c086b56c46130bfb279100fe2f",
+    "models/risk-model.joblib": "ee4161025bc8554731e9003cfd2832779618d1fd5cd5942b5c805e9059afb8c9",
+    "seed-research/intent-card.json": "d2da472da070d2f0630406e1bf127e1664ce2b23b835c4382267dec515f39094",
+    "seed-research/benchmark.json": "de7d2c473ffcdb6580ed235b56c857b7da822625c3842cd91c56f8b3c97be829",
+    "seed-research/model-card.json": "bd422a4a1fe6d268249847c5c6b2b82aa70a569d93fbb005ec2a95330e67b7aa",
+    "seed-research/benchmark-replays.zip": "274ab51fe91d31a2bc0bff69c7c1b580d6c8c219c5b4bcfeba937f7375a86ecf"
+  },
+  "versions": {
+    "models": [
+      "quality-1.2",
+      "quality-1.1"
+    ],
+    "benchmarks": [
+      "office-suite-2.0",
+      "office-suite-1.0"
+    ]
+  },
+  "repeat_prepare_unchanged": true,
+  "historical_replay_steps_and_rubric_match_archive": true,
+  "independent_rating_applied_to_original_contract": true
+}

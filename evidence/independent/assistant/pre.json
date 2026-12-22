@@ -1,0 +1,489 @@
+[
+  {
+    "question": "Which deliveries are likely to miss their deadline, and why?",
+    "expected_intent": "deadline",
+    "response": {
+      "label": "Synthetic data \u2022 Portfolio simulation",
+      "mode": "offline evidence functions",
+      "intent": "deadline",
+      "answer": "2 of 2 open milestones have a schedule warning. Evidence pilot handoff has the signal \u201cdue within 7 days\u201d.",
+      "project_id": 1,
+      "cutoff": "2026-12-01T00:00:00Z",
+      "filters": {
+        "project_id": 1
+      },
+      "steps": [
+        "Select authorized project and reporting cutoff",
+        "Retrieve scoped source rows"
+      ],
+      "rows": [
+        {
+          "id": 1,
+          "title": "Evidence pilot handoff",
+          "status": "active",
+          "due_at": "2026-12-04T00:00:00Z",
+          "depends_on": null,
+          "dependency_status": null,
+          "module": "projects",
+          "days_remaining": 3,
+          "signal": "due within 7 days"
+        },
+        {
+          "id": 2,
+          "title": "Client acceptance decision",
+          "status": "planned",
+          "due_at": "2026-12-06T00:00:00Z",
+          "depends_on": "Evidence pilot handoff",
+          "dependency_status": "active",
+          "module": "projects",
+          "days_remaining": 5,
+          "signal": "open dependency"
+        }
+      ],
+      "limitations": "A deadline warning reflects dates and dependency state. It is not a statistical forecast."
+    },
+    "pass": true
+  },
+  {
+    "question": "Why did first-pass yield decline last week?",
+    "expected_intent": "yield",
+    "response": {
+      "label": "Synthetic data \u2022 Portfolio simulation",
+      "mode": "offline evidence functions",
+      "intent": "yield",
+      "answer": "First-pass yield moved from 89.66% (26/29) to 64.29% (18/28), a change of -25.37 percentage points. In the latest window, cohort Juniper under guideline 2 had 2/6 first-pass acceptances.",
+      "project_id": 1,
+      "cutoff": "2026-12-01T00:00:00Z",
+      "filters": {
+        "project_id": 1
+      },
+      "steps": [
+        "Select authorized project and reporting cutoff",
+        "Retrieve scoped source rows",
+        "Compare the two most recent complete seven-day creation cohorts",
+        "Inspect guideline and cohort slices and source tasks"
+      ],
+      "rows": [
+        {
+          "start": "2026-11-17",
+          "end": "2026-11-23",
+          "accepted_first": 26,
+          "decided": 29,
+          "yield_pct": 89.66,
+          "module": "tasks"
+        },
+        {
+          "start": "2026-11-24",
+          "end": "2026-11-30",
+          "accepted_first": 18,
+          "decided": 28,
+          "yield_pct": 64.29,
+          "module": "tasks"
+        },
+        {
+          "guideline_version": 2,
+          "cohort": "Juniper",
+          "decided": 6,
+          "accepted_first": 2,
+          "example_task_id": 4944,
+          "module": "tasks"
+        },
+        {
+          "guideline_version": 1,
+          "cohort": "Cedar",
+          "decided": 8,
+          "accepted_first": 5,
+          "example_task_id": 4951,
+          "module": "tasks"
+        },
+        {
+          "guideline_version": 1,
+          "cohort": "Harbor",
+          "decided": 7,
+          "accepted_first": 5,
+          "example_task_id": 4941,
+          "module": "tasks"
+        },
+        {
+          "guideline_version": 1,
+          "cohort": "Meridian",
+          "decided": 7,
+          "accepted_first": 6,
+          "example_task_id": 4943,
+          "module": "tasks"
+        }
+      ],
+      "limitations": "Creation-cohort figures include decisions observed by the cutoff. Cohort and version differences support an investigation, not a causal attribution."
+    },
+    "pass": true
+  },
+  {
+    "question": "Which rubric version has the most overturned decisions?",
+    "expected_intent": "overturn",
+    "response": {
+      "label": "Synthetic data \u2022 Portfolio simulation",
+      "mode": "offline evidence functions",
+      "intent": "overturn",
+      "answer": "Insufficient evidence. No completed expert decisions can be compared to an original review.",
+      "project_id": 1,
+      "cutoff": "2026-12-01T00:00:00Z",
+      "filters": {
+        "project_id": 1
+      },
+      "steps": [
+        "Select authorized project and reporting cutoff",
+        "Retrieve scoped source rows"
+      ],
+      "rows": [],
+      "limitations": "Figures describe synthetic operational evidence at the reporting cutoff."
+    },
+    "pass": true
+  },
+  {
+    "question": "What changes if we add 12 reviewers?",
+    "expected_intent": "reviewers",
+    "response": {
+      "label": "Synthetic data \u2022 Portfolio simulation",
+      "mode": "offline evidence functions",
+      "intent": "reviewers",
+      "answer": "Adding 12 reviewers changes expected accepted volume from 35,849 to 48,029 of 50,000 tasks across 1,500 modeled trials.",
+      "project_id": 1,
+      "cutoff": "2026-12-01T00:00:00Z",
+      "filters": {
+        "project_id": 1
+      },
+      "steps": [
+        "Select authorized project and reporting cutoff",
+        "Retrieve scoped source rows"
+      ],
+      "rows": [
+        {
+          "scenario": "Baseline",
+          "target": 50000,
+          "expected_accepted": 35849,
+          "deadline_probability": 0.0,
+          "forecast_cost_cents": 81961303,
+          "trials": 1500,
+          "binding_constraints": [
+            "review and independent audit hours"
+          ],
+          "module": "finance"
+        },
+        {
+          "scenario": "Twelve more reviewers",
+          "target": 50000,
+          "expected_accepted": 48029,
+          "deadline_probability": 0.4266666666666667,
+          "forecast_cost_cents": 105990116,
+          "trials": 1500,
+          "binding_constraints": [
+            "specialist hours"
+          ],
+          "module": "finance"
+        }
+      ],
+      "limitations": "Uses the reference Northstar plan, fixed seed and shared scenario assumptions."
+    },
+    "pass": true
+  },
+  {
+    "question": "Which domains are below quota?",
+    "expected_intent": "quota",
+    "response": {
+      "label": "Synthetic data \u2022 Portfolio simulation",
+      "mode": "offline evidence functions",
+      "intent": "quota",
+      "answer": "15 domains are below target. Finance has 0 of 3,334 accepted tasks.",
+      "project_id": 1,
+      "cutoff": "2026-12-01T00:00:00Z",
+      "filters": {
+        "project_id": 1
+      },
+      "steps": [
+        "Select authorized project and reporting cutoff",
+        "Retrieve scoped source rows"
+      ],
+      "rows": [
+        {
+          "domain_id": 1,
+          "name": "Finance",
+          "target": 3334,
+          "accepted": 0,
+          "shortfall": 3334,
+          "module": "datasets"
+        },
+        {
+          "domain_id": 9,
+          "name": "Statistics",
+          "target": 3333,
+          "accepted": 0,
+          "shortfall": 3333,
+          "module": "datasets"
+        },
+        {
+          "domain_id": 3,
+          "name": "E-commerce",
+          "target": 3334,
+          "accepted": 6,
+          "shortfall": 3328,
+          "module": "datasets"
+        },
+        {
+          "domain_id": 12,
+          "name": "Education",
+          "target": 3333,
+          "accepted": 5,
+          "shortfall": 3328,
+          "module": "datasets"
+        },
+        {
+          "domain_id": 10,
+          "name": "Marketing",
+          "target": 3333,
+          "accepted": 6,
+          "shortfall": 3327,
+          "module": "datasets"
+        },
+        {
+          "domain_id": 2,
+          "name": "Accounting",
+          "target": 3334,
+          "accepted": 8,
+          "shortfall": 3326,
+          "module": "datasets"
+        },
+        {
+          "domain_id": 11,
+          "name": "HR",
+          "target": 3333,
+          "accepted": 8,
+          "shortfall": 3325,
+          "module": "datasets"
+        },
+        {
+          "domain_id": 8,
+          "name": "Analytics",
+          "target": 3333,
+          "accepted": 10,
+          "shortfall": 3323,
+          "module": "datasets"
+        },
+        {
+          "domain_id": 13,
+          "name": "Legal document classification",
+          "target": 3333,
+          "accepted": 11,
+          "shortfall": 3322,
+          "module": "datasets"
+        },
+        {
+          "domain_id": 5,
+          "name": "Procurement",
+          "target": 3334,
+          "accepted": 12,
+          "shortfall": 3322,
+          "module": "datasets"
+        },
+        {
+          "domain_id": 7,
+          "name": "Software engineering",
+          "target": 3333,
+          "accepted": 13,
+          "shortfall": 3320,
+          "module": "datasets"
+        },
+        {
+          "domain_id": 6,
+          "name": "Customer support",
+          "target": 3333,
+          "accepted": 14,
+          "shortfall": 3319,
+          "module": "datasets"
+        },
+        {
+          "domain_id": 15,
+          "name": "Travel",
+          "target": 3333,
+          "accepted": 14,
+          "shortfall": 3319,
+          "module": "datasets"
+        },
+        {
+          "domain_id": 14,
+          "name": "Insurance",
+          "target": 3333,
+          "accepted": 15,
+          "shortfall": 3318,
+          "module": "datasets"
+        },
+        {
+          "domain_id": 4,
+          "name": "Logistics",
+          "target": 3334,
+          "accepted": 21,
+          "shortfall": 3313,
+          "module": "datasets"
+        }
+      ],
+      "limitations": "Figures describe synthetic operational evidence at the reporting cutoff."
+    },
+    "pass": true
+  },
+  {
+    "question": "Draft a client update for the current hold.",
+    "expected_intent": "hold",
+    "response": {
+      "label": "Synthetic data \u2022 Portfolio simulation",
+      "mode": "offline evidence functions",
+      "intent": "hold",
+      "answer": "Draft client update for Juniper. Delivery remains under review. Our next update is scheduled for 2026-12-01T12:00:00Z.",
+      "project_id": 1,
+      "cutoff": "2026-12-01T00:00:00Z",
+      "filters": {
+        "project_id": 1
+      },
+      "steps": [
+        "Select authorized project and reporting cutoff",
+        "Retrieve scoped source rows"
+      ],
+      "rows": [
+        {
+          "id": 1,
+          "title": "Tool evidence drift in the Juniper batch",
+          "batch": "Juniper",
+          "status": "held",
+          "next_update": "2026-12-01T12:00:00Z",
+          "owner_id": 1,
+          "module": "incidents"
+        },
+        {
+          "id": 2,
+          "title": "Investigate rising complexity in the incoming queue",
+          "batch": "Meridian",
+          "status": "investigating",
+          "next_update": "2026-12-02T00:00:00Z",
+          "owner_id": 1,
+          "module": "incidents"
+        }
+      ],
+      "limitations": "Internal draft. Nothing has been sent to the client."
+    },
+    "pass": true
+  },
+  {
+    "question": "What changes if we add 0 reviewers?",
+    "expected_intent": "reviewers",
+    "response": {
+      "label": "Synthetic data \u2022 Portfolio simulation",
+      "mode": "offline evidence functions",
+      "intent": "reviewers",
+      "answer": "Adding 12 reviewers changes expected accepted volume from 35,849 to 48,029 of 50,000 tasks across 1,500 modeled trials.",
+      "project_id": 1,
+      "cutoff": "2026-12-01T00:00:00Z",
+      "filters": {
+        "project_id": 1
+      },
+      "steps": [
+        "Select authorized project and reporting cutoff",
+        "Retrieve scoped source rows"
+      ],
+      "rows": [
+        {
+          "scenario": "Baseline",
+          "target": 50000,
+          "expected_accepted": 35849,
+          "deadline_probability": 0.0,
+          "forecast_cost_cents": 81961303,
+          "trials": 1500,
+          "binding_constraints": [
+            "review and independent audit hours"
+          ],
+          "module": "finance"
+        },
+        {
+          "scenario": "Twelve more reviewers",
+          "target": 50000,
+          "expected_accepted": 48029,
+          "deadline_probability": 0.4266666666666667,
+          "forecast_cost_cents": 105990116,
+          "trials": 1500,
+          "binding_constraints": [
+            "specialist hours"
+          ],
+          "module": "finance"
+        }
+      ],
+      "limitations": "Uses the reference Northstar plan, fixed seed and shared scenario assumptions."
+    },
+    "pass": false
+  },
+  {
+    "question": "What changes if we add 24 reviewers?",
+    "expected_intent": "reviewers",
+    "response": {
+      "label": "Synthetic data \u2022 Portfolio simulation",
+      "mode": "offline evidence functions",
+      "intent": "reviewers",
+      "answer": "Adding 12 reviewers changes expected accepted volume from 35,849 to 48,029 of 50,000 tasks across 1,500 modeled trials.",
+      "project_id": 1,
+      "cutoff": "2026-12-01T00:00:00Z",
+      "filters": {
+        "project_id": 1
+      },
+      "steps": [
+        "Select authorized project and reporting cutoff",
+        "Retrieve scoped source rows"
+      ],
+      "rows": [
+        {
+          "scenario": "Baseline",
+          "target": 50000,
+          "expected_accepted": 35849,
+          "deadline_probability": 0.0,
+          "forecast_cost_cents": 81961303,
+          "trials": 1500,
+          "binding_constraints": [
+            "review and independent audit hours"
+          ],
+          "module": "finance"
+        },
+        {
+          "scenario": "Twelve more reviewers",
+          "target": 50000,
+          "expected_accepted": 48029,
+          "deadline_probability": 0.4266666666666667,
+          "forecast_cost_cents": 105990116,
+          "trials": 1500,
+          "binding_constraints": [
+            "specialist hours"
+          ],
+          "module": "finance"
+        }
+      ],
+      "limitations": "Uses the reference Northstar plan, fixed seed and shared scenario assumptions."
+    },
+    "pass": false
+  },
+  {
+    "question": "Which partnership should I propose?",
+    "expected_intent": "unknown",
+    "response": {
+      "label": "Synthetic data \u2022 Portfolio simulation",
+      "mode": "offline evidence functions",
+      "intent": "unknown",
+      "answer": "Insufficient evidence. Choose a supported operational question.",
+      "project_id": 1,
+      "cutoff": "2026-12-01T00:00:00Z",
+      "filters": {
+        "project_id": 1
+      },
+      "steps": [
+        "Select authorized project and reporting cutoff",
+        "Retrieve scoped source rows"
+      ],
+      "rows": [],
+      "limitations": "The offline router supports the six listed investigations."
+    },
+    "pass": true
+  }
+]

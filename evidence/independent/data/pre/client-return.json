@@ -1,0 +1,18 @@
+{
+  "task_id": 494512,
+  "attempt_id": 494512,
+  "decided_at": "2026-11-16T14:57:47Z",
+  "answer": "Balance reconciliation. Source case 494512. 2660.70 USD",
+  "evidence": "invoice.csv#case=494512;line=9",
+  "attempt_no": 1,
+  "source": "data/full/atlas.sqlite",
+  "independently_recomputed_invoice_cents": 266070,
+  "client_decision": "returned",
+  "unchanged": true,
+  "first_failed_criteria": [
+    "Fresh independent probability audit"
+  ],
+  "publish_ready_after_fresh_audit": true,
+  "remaining_criteria": [],
+  "actually_published": false
+}

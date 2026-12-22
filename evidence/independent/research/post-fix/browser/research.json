@@ -1,0 +1,23 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "checks": [
+    "Scenario created through editable staffing form and survived reload",
+    "Formula workbook case ran and saved trace replayed",
+    "Quota investigation returned scoped links and denominators",
+    "Agreement statistics and paired calibration exercise loaded",
+    "Scoped QA scan, routing thresholds and human false-positive disposition persisted",
+    "Second authenticated session rated a blinded trace and stored disagreement"
+  ],
+  "uncaught_browser_errors": [],
+  "fresh_demo": {
+    "seed": 42,
+    "profile": "demo",
+    "attempts_before_browser": 5000,
+    "prepared_runs": {
+      "benchmark": 1,
+      "training": 1
+    },
+    "persisted_blind_ratings": 1,
+    "persisted_qa_dispositions": 1
+  }
+}

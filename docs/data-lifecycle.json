@@ -1,0 +1,1141 @@
+{
+  "alembic_version": {
+    "custodian": "Administrator and originating actor",
+    "family": "Audit and execution",
+    "grain": "One applied transactional schema head per operating database",
+    "lifecycle": "Persist request ownership, execution state, provenance and event history. Retry only within the original identity and scope.",
+    "references": [],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "app_jobs": {
+    "custodian": "Administrator and originating actor",
+    "family": "Audit and execution",
+    "grain": "One durable tenant- and owner-scoped job",
+    "lifecycle": "Persist request ownership, execution state, provenance and event history. Retry only within the original identity and scope.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "attempts": {
+    "custodian": "Project lead, contributor, reviewer and expert within scope",
+    "family": "Production and review",
+    "grain": "One immutable submission payload for a task revision; verdict can evolve",
+    "lifecycle": "Create and assign work, submit a version, record independent decisions and resolve or return for correction. Retain earlier submissions and votes.",
+    "references": [
+      "users",
+      "work_items"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "brief_packages": {
+    "custodian": "Project lead and client approver",
+    "family": "Project and contract",
+    "grain": "One assigned testable requirement of a brief revision",
+    "lifecycle": "Draft, approve or supersede the version. Track changes and signed requirements under the owning project.",
+    "references": [
+      "op_briefs",
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "clients": {
+    "custodian": "Administrator",
+    "family": "Identity and access",
+    "grain": "One fictional buying organization",
+    "lifecycle": "Provision membership, apply effective dates and enforce project or tenant scope.",
+    "references": [],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "contract_statements": {
+    "custodian": "Project lead and client approver",
+    "family": "Project and contract",
+    "grain": "One dated signed or draft brief version attached to its project agreement",
+    "lifecycle": "Draft, approve or supersede the version. Track changes and signed requirements under the owning project.",
+    "references": [
+      "contracts",
+      "op_briefs"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "contracts": {
+    "custodian": "Project lead and client approver",
+    "family": "Project and contract",
+    "grain": "One project agreement between the client and operating organizations",
+    "lifecycle": "Draft, approve or supersede the version. Track changes and signed requirements under the owning project.",
+    "references": [
+      "organizations",
+      "projects"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "dashboard_snapshots": {
+    "custodian": "Authorized analyst, finance planner or trace evaluator",
+    "family": "Research and reporting",
+    "grain": "One checksummed set of scoped metrics at a recorded economic and system time",
+    "lifecycle": "Save input configuration and result, compare versions and record human dispositions. Frozen metric snapshots preserve their observation cutoff.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "dataset_members": {
+    "custodian": "Project lead, QA auditor and authorized client",
+    "family": "Dataset delivery",
+    "grain": "One immutable record in a candidate version with source, lineage and split",
+    "lifecycle": "Preview, quarantine and version candidates. Freeze membership, audit the predeclared selection, publish eligible bytes and record client decisions. Corrections create linked versions.",
+    "references": [
+      "attempts",
+      "dataset_versions",
+      "domains",
+      "work_items"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "dataset_previews": {
+    "custodian": "Project lead, QA auditor and authorized client",
+    "family": "Dataset delivery",
+    "grain": "One operator-private draft import or accepted-work snapshot preview",
+    "lifecycle": "Preview, quarantine and version candidates. Freeze membership, audit the predeclared selection, publish eligible bytes and record client decisions. Corrections create linked versions.",
+    "references": [
+      "dataset_versions",
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "dataset_quarantine": {
+    "custodian": "Project lead, QA auditor and authorized client",
+    "family": "Dataset delivery",
+    "grain": "One rejected input row with its validation reason per candidate version",
+    "lifecycle": "Preview, quarantine and version candidates. Freeze membership, audit the predeclared selection, publish eligible bytes and record client decisions. Corrections create linked versions.",
+    "references": [
+      "dataset_versions"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "dataset_release_links": {
+    "custodian": "Project lead, QA auditor and authorized client",
+    "family": "Dataset delivery",
+    "grain": "One checksummed handoff from a candidate version to an audited release workflow",
+    "lifecycle": "Preview, quarantine and version candidates. Freeze membership, audit the predeclared selection, publish eligible bytes and record client decisions. Corrections create linked versions.",
+    "references": [
+      "dataset_versions",
+      "op_releases",
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "dataset_versions": {
+    "custodian": "Project lead, QA auditor and authorized client",
+    "family": "Dataset delivery",
+    "grain": "One immutable candidate dataset revision",
+    "lifecycle": "Preview, quarantine and version candidates. Freeze membership, audit the predeclared selection, publish eligible bytes and record client decisions. Corrections create linked versions.",
+    "references": [
+      "dataset_previews",
+      "dataset_versions",
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "domains": {
+    "custodian": "Project lead, contributor, reviewer and expert within scope",
+    "family": "Production and review",
+    "grain": "One professional domain",
+    "lifecycle": "Create and assign work, submit a version, record independent decisions and resolve or return for correction. Retain earlier submissions and votes.",
+    "references": [],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "event_organizations": {
+    "custodian": "Administrator and originating actor",
+    "family": "Audit and execution",
+    "grain": "One recorded organization for the actor of an audit event",
+    "lifecycle": "Persist request ownership, execution state, provenance and event history. Retry only within the original identity and scope.",
+    "references": [
+      "op_events",
+      "organizations"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "finance_invoice_lines": {
+    "custodian": "Finance approver",
+    "family": "Finance",
+    "grain": "One invoice allocation to an earned ledger posting",
+    "lifecycle": "Post integer minor units at source grain. Record settlement, reversing entry or correction against the original event. Issued invoices have immutable bytes.",
+    "references": [
+      "finance_invoices",
+      "ledger"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "finance_invoices": {
+    "custodian": "Finance approver",
+    "family": "Finance",
+    "grain": "One immutable simulated invoice PDF and its checksum",
+    "lifecycle": "Post integer minor units at source grain. Record settlement, reversing entry or correction against the original event. Issued invoices have immutable bytes.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "finance_receipts": {
+    "custodian": "Finance approver",
+    "family": "Finance",
+    "grain": "One recorded settlement per invoice",
+    "lifecycle": "Post integer minor units at source grain. Record settlement, reversing entry or correction against the original event. Issued invoices have immutable bytes.",
+    "references": [
+      "finance_invoices",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "finance_requests": {
+    "custodian": "Finance approver",
+    "family": "Finance",
+    "grain": "One adjustment awaiting independent authorization",
+    "lifecycle": "Post integer minor units at source grain. Record settlement, reversing entry or correction against the original event. Issued invoices have immutable bytes.",
+    "references": [
+      "ledger",
+      "projects",
+      "users",
+      "work_items"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "finance_reversals": {
+    "custodian": "Finance approver",
+    "family": "Finance",
+    "grain": "One authorized reversal against a source posting",
+    "lifecycle": "Post integer minor units at source grain. Record settlement, reversing entry or correction against the original event. Issued invoices have immutable bytes.",
+    "references": [
+      "ledger",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "ledger": {
+    "custodian": "Finance approver",
+    "family": "Finance",
+    "grain": "One economic posting with a unique source key and nonnegative USD cents",
+    "lifecycle": "Post integer minor units at source grain. Record settlement, reversing entry or correction against the original event. Issued invoices have immutable bytes.",
+    "references": [
+      "attempts",
+      "projects",
+      "users",
+      "work_items"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_accounts": {
+    "custodian": "Administrator",
+    "family": "Identity and access",
+    "grain": "One local login for a demo subject",
+    "lifecycle": "Provision membership, apply effective dates and enforce project or tenant scope.",
+    "references": [
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_actions": {
+    "custodian": "QA analyst and accountable lead",
+    "family": "Quality and incidents",
+    "grain": "One corrective action",
+    "lifecycle": "Open an evidence-backed finding or incident, assign corrective work, verify closure and preserve decisions or reopen.",
+    "references": [
+      "op_incidents",
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_adjudications": {
+    "custodian": "Project lead, contributor, reviewer and expert within scope",
+    "family": "Production and review",
+    "grain": "One immutable independent expert ruling on a dispute",
+    "lifecycle": "Create and assign work, submit a version, record independent decisions and resolve or return for correction. Retain earlier submissions and votes.",
+    "references": [
+      "attempts",
+      "op_disputes",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_annotations": {
+    "custodian": "Project lead, contributor, reviewer and expert within scope",
+    "family": "Production and review",
+    "grain": "One evidence-linked annotation",
+    "lifecycle": "Create and assign work, submit a version, record independent decisions and resolve or return for correction. Retain earlier submissions and votes.",
+    "references": [
+      "attempts",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_assessments": {
+    "custodian": "Operations manager",
+    "family": "Workforce",
+    "grain": "One blinded workforce assessment round",
+    "lifecycle": "Enroll, assess and qualify by domain. Effective shifts and rates govern assignments through the economic cutoff.",
+    "references": [
+      "domains",
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_attachments": {
+    "custodian": "Project lead, contributor, reviewer and expert within scope",
+    "family": "Production and review",
+    "grain": "One original validated attachment",
+    "lifecycle": "Create and assign work, submit a version, record independent decisions and resolve or return for correction. Retain earlier submissions and votes.",
+    "references": [
+      "projects",
+      "users",
+      "work_items"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_attempt_contract": {
+    "custodian": "Project lead, contributor, reviewer and expert within scope",
+    "family": "Production and review",
+    "grain": "One pinned contract revision per submission attempt",
+    "lifecycle": "Create and assign work, submit a version, record independent decisions and resolve or return for correction. Retain earlier submissions and votes.",
+    "references": [
+      "attempts"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_audio": {
+    "custodian": "Participant within project, QA reviewer and independent expert",
+    "family": "Language collection",
+    "grain": "One validated synthetic or consented audio recording",
+    "lifecycle": "Record consent and purpose, segment or revise the source, review independently, adjudicate and gate access on current consent.",
+    "references": [
+      "op_samples"
+    ],
+    "retention": "Withdrawal denies playback and future exports. Keep historical synthetic bytes inside the private namespace or private backup pending reset."
+  },
+  "op_blind_assignments": {
+    "custodian": "Project lead, contributor, reviewer and expert within scope",
+    "family": "Production and review",
+    "grain": "One time-bounded independent reviewer reservation for an attempt",
+    "lifecycle": "Create and assign work, submit a version, record independent decisions and resolve or return for correction. Retain earlier submissions and votes.",
+    "references": [
+      "attempts",
+      "projects",
+      "reviews",
+      "users"
+    ],
+    "retention": "Two-hour reservation expires on economic or real UTC time, or ends on release or vote. Retain claim history within the namespace."
+  },
+  "op_briefs": {
+    "custodian": "Project lead and client approver",
+    "family": "Project and contract",
+    "grain": "One revision of project requirements",
+    "lifecycle": "Draft, approve or supersede the version. Track changes and signed requirements under the owning project.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_changes": {
+    "custodian": "Project lead and client approver",
+    "family": "Project and contract",
+    "grain": "One change with alternatives and decision",
+    "lifecycle": "Draft, approve or supersede the version. Track changes and signed requirements under the owning project.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_client_billing": {
+    "custodian": "Finance approver",
+    "family": "Finance",
+    "grain": "One billable accepted distinct task",
+    "lifecycle": "Post integer minor units at source grain. Record settlement, reversing entry or correction against the original event. Issued invoices have immutable bytes.",
+    "references": [
+      "op_items",
+      "work_items"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_disputes": {
+    "custodian": "Project lead, contributor, reviewer and expert within scope",
+    "family": "Production and review",
+    "grain": "One dispute or appeal on an attempt",
+    "lifecycle": "Create and assign work, submit a version, record independent decisions and resolve or return for correction. Retain earlier submissions and votes.",
+    "references": [
+      "attempts",
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_drafts": {
+    "custodian": "Project lead, contributor, reviewer and expert within scope",
+    "family": "Production and review",
+    "grain": "One saved task draft per author",
+    "lifecycle": "Create and assign work, submit a version, record independent decisions and resolve or return for correction. Retain earlier submissions and votes.",
+    "references": [
+      "users",
+      "work_items"
+    ],
+    "retention": "Keep the latest saved draft per task and author. Ownership, lease and revision checks control restoration. Reset restores fixture drafts."
+  },
+  "op_enrollment_workers": {
+    "custodian": "Operations manager",
+    "family": "Workforce",
+    "grain": "One provisioned worker identity linked to a candidate enrollment",
+    "lifecycle": "Enroll, assess and qualify by domain. Effective shifts and rates govern assignments through the economic cutoff.",
+    "references": [
+      "op_enrollments",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_enrollments": {
+    "custodian": "Operations manager",
+    "family": "Workforce",
+    "grain": "One candidate intake and progression",
+    "lifecycle": "Enroll, assess and qualify by domain. Effective shifts and rates govern assignments through the economic cutoff.",
+    "references": [
+      "domains",
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_events": {
+    "custodian": "Administrator and originating actor",
+    "family": "Audit and execution",
+    "grain": "One append-only action with economic and system times",
+    "lifecycle": "Persist request ownership, execution state, provenance and event history. Retry only within the original identity and scope.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_findings": {
+    "custodian": "QA analyst and accountable lead",
+    "family": "Quality and incidents",
+    "grain": "One validation finding with disposition",
+    "lifecycle": "Open an evidence-backed finding or incident, assign corrective work, verify closure and preserve decisions or reopen.",
+    "references": [
+      "attempts",
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_imports": {
+    "custodian": "Project lead, QA auditor and authorized client",
+    "family": "Dataset delivery",
+    "grain": "One previewed or accepted import batch fingerprint",
+    "lifecycle": "Preview, quarantine and version candidates. Freeze membership, audit the predeclared selection, publish eligible bytes and record client decisions. Corrections create linked versions.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_incidents": {
+    "custodian": "QA analyst and accountable lead",
+    "family": "Quality and incidents",
+    "grain": "One incident with owner and client update cutoff",
+    "lifecycle": "Open an evidence-backed finding or incident, assign corrective work, verify closure and preserve decisions or reopen.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_items": {
+    "custodian": "Project lead, QA auditor and authorized client",
+    "family": "Dataset delivery",
+    "grain": "One frozen task/attempt per release and its audit/client decision",
+    "lifecycle": "Preview, quarantine and version candidates. Freeze membership, audit the predeclared selection, publish eligible bytes and record client decisions. Corrections create linked versions.",
+    "references": [
+      "attempts",
+      "domains",
+      "op_releases",
+      "users",
+      "work_items"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_language_decisions": {
+    "custodian": "Participant within project, QA reviewer and independent expert",
+    "family": "Language collection",
+    "grain": "One language adjudication decision",
+    "lifecycle": "Record consent and purpose, segment or revise the source, review independently, adjudicate and gate access on current consent.",
+    "references": [
+      "op_samples",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_language_export_consents": {
+    "custodian": "Participant within project, QA reviewer and independent expert",
+    "family": "Language collection",
+    "grain": "One recorded client delivery and transfer grant per speaker and consent version",
+    "lifecycle": "Record consent and purpose, segment or revise the source, review independently, adjudicate and gate access on current consent.",
+    "references": [
+      "op_speakers",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_language_lineage": {
+    "custodian": "Participant within project, QA reviewer and independent expert",
+    "family": "Language collection",
+    "grain": "One sample dependency between language revisions",
+    "lifecycle": "Record consent and purpose, segment or revise the source, review independently, adjudicate and gate access on current consent.",
+    "references": [
+      "op_samples"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_language_reviews": {
+    "custodian": "Participant within project, QA reviewer and independent expert",
+    "family": "Language collection",
+    "grain": "One independent language review",
+    "lifecycle": "Record consent and purpose, segment or revise the source, review independently, adjudicate and gate access on current consent.",
+    "references": [
+      "op_samples",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_linguistic_qualifications": {
+    "custodian": "Participant within project, QA reviewer and independent expert",
+    "family": "Language collection",
+    "grain": "One human-documented reviewer qualification by project, reviewer, language and dialect",
+    "lifecycle": "Record consent and purpose, segment or revise the source, review independently, adjudicate and gate access on current consent.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_login_fail": {
+    "custodian": "Administrator",
+    "family": "Identity and access",
+    "grain": "One failed-login bucket",
+    "lifecycle": "Provision membership, apply effective dates and enforce project or tenant scope.",
+    "references": [],
+    "retention": "Five-minute real-time rate window. Later sign-in clears expired buckets. Successful sign-in removes the subject's bucket."
+  },
+  "op_members": {
+    "custodian": "Administrator",
+    "family": "Identity and access",
+    "grain": "One user-project membership",
+    "lifecycle": "Provision membership, apply effective dates and enforce project or tenant scope.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_milestone_sharing": {
+    "custodian": "Project lead and client approver",
+    "family": "Project and contract",
+    "grain": "One client visibility authorization for a milestone version",
+    "lifecycle": "Draft, approve or supersede the version. Track changes and signed requirements under the owning project.",
+    "references": [
+      "op_milestones",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_milestones": {
+    "custodian": "Project lead and client approver",
+    "family": "Project and contract",
+    "grain": "One project milestone with optional predecessor",
+    "lifecycle": "Draft, approve or supersede the version. Track changes and signed requirements under the owning project.",
+    "references": [
+      "op_milestones",
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_notes": {
+    "custodian": "QA analyst and accountable lead",
+    "family": "Quality and incidents",
+    "grain": "One internal note on a resource",
+    "lifecycle": "Open an evidence-backed finding or incident, assign corrective work, verify closure and preserve decisions or reopen.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_notifications": {
+    "custodian": "QA analyst and accountable lead",
+    "family": "Quality and incidents",
+    "grain": "One persisted in-app notice for a project member",
+    "lifecycle": "Open an evidence-backed finding or incident, assign corrective work, verify closure and preserve decisions or reopen.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_participant_collections": {
+    "custodian": "Participant within project, QA reviewer and independent expert",
+    "family": "Language collection",
+    "grain": "One registration identifying a future participant collection with independent language review",
+    "lifecycle": "Record consent and purpose, segment or revise the source, review independently, adjudicate and gate access on current consent.",
+    "references": [
+      "op_speakers"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_qualifications": {
+    "custodian": "Operations manager",
+    "family": "Workforce",
+    "grain": "One project/domain worker qualification and reason",
+    "lifecycle": "Enroll, assess and qualify by domain. Effective shifts and rates govern assignments through the economic cutoff.",
+    "references": [
+      "domains",
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_quotas": {
+    "custodian": "Project lead and client approver",
+    "family": "Project and contract",
+    "grain": "One active domain target per project",
+    "lifecycle": "Draft, approve or supersede the version. Track changes and signed requirements under the owning project.",
+    "references": [
+      "domains",
+      "projects"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_releases": {
+    "custodian": "Project lead, QA auditor and authorized client",
+    "family": "Dataset delivery",
+    "grain": "One frozen version of a sandbox release",
+    "lifecycle": "Preview, quarantine and version candidates. Freeze membership, audit the predeclared selection, publish eligible bytes and record client decisions. Corrections create linked versions.",
+    "references": [
+      "op_releases",
+      "projects"
+    ],
+    "retention": "Retain frozen membership, original published bytes and revisions through namespace lifetime. A withdrawal flags a prior release and blocks subsequent download."
+  },
+  "op_requests": {
+    "custodian": "Administrator and originating actor",
+    "family": "Audit and execution",
+    "grain": "One idempotent request by owner",
+    "lifecycle": "Persist request ownership, execution state, provenance and event history. Retry only within the original identity and scope.",
+    "references": [],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_sample_releases": {
+    "custodian": "Participant within project, QA reviewer and independent expert",
+    "family": "Language collection",
+    "grain": "One inclusion of a sample in a versioned release",
+    "lifecycle": "Record consent and purpose, segment or revise the source, review independently, adjudicate and gate access on current consent.",
+    "references": [
+      "op_releases",
+      "op_samples"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_samples": {
+    "custodian": "Participant within project, QA reviewer and independent expert",
+    "family": "Language collection",
+    "grain": "One source sample per subject",
+    "lifecycle": "Record consent and purpose, segment or revise the source, review independently, adjudicate and gate access on current consent.",
+    "references": [
+      "op_speakers",
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_saved_views": {
+    "custodian": "Authorized analyst, finance planner or trace evaluator",
+    "family": "Research and reporting",
+    "grain": "One named persisted filter set per project/user",
+    "lifecycle": "Save input configuration and result, compare versions and record human dispositions. Frozen metric snapshots preserve their observation cutoff.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_segments": {
+    "custodian": "Participant within project, QA reviewer and independent expert",
+    "family": "Language collection",
+    "grain": "One timestamped annotation within a recording",
+    "lifecycle": "Record consent and purpose, segment or revise the source, review independently, adjudicate and gate access on current consent.",
+    "references": [
+      "op_samples",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_sessions": {
+    "custodian": "Administrator",
+    "family": "Identity and access",
+    "grain": "One expiring local session",
+    "lifecycle": "Provision membership, apply effective dates and enforce project or tenant scope.",
+    "references": [
+      "op_accounts"
+    ],
+    "retention": "Expires after eight real hours. Logout removes the session immediately. Successful sign-in reclaims all expired session records."
+  },
+  "op_shifts": {
+    "custodian": "Operations manager",
+    "family": "Workforce",
+    "grain": "One dated worker availability shift",
+    "lifecycle": "Enroll, assess and qualify by domain. Effective shifts and rates govern assignments through the economic cutoff.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_skills": {
+    "custodian": "Operations manager",
+    "family": "Workforce",
+    "grain": "One qualification per user and domain",
+    "lifecycle": "Enroll, assess and qualify by domain. Effective shifts and rates govern assignments through the economic cutoff.",
+    "references": [
+      "domains",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_speaker_permissions": {
+    "custodian": "Participant within project, QA reviewer and independent expert",
+    "family": "Language collection",
+    "grain": "One scoped consent decision per speaker",
+    "lifecycle": "Record consent and purpose, segment or revise the source, review independently, adjudicate and gate access on current consent.",
+    "references": [
+      "op_speakers",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_speakers": {
+    "custodian": "Participant within project, QA reviewer and independent expert",
+    "family": "Language collection",
+    "grain": "One synthetic consent subject",
+    "lifecycle": "Record consent and purpose, segment or revise the source, review independently, adjudicate and gate access on current consent.",
+    "references": [
+      "projects"
+    ],
+    "retention": "Withdrawal revokes access and future inclusion. Preserve the consent and withdrawal decisions through the namespace lifetime."
+  },
+  "op_subscriptions": {
+    "custodian": "QA analyst and accountable lead",
+    "family": "Quality and incidents",
+    "grain": "One project/resource subscription",
+    "lifecycle": "Open an evidence-backed finding or incident, assign corrective work, verify closure and preserve decisions or reopen.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_task_meta": {
+    "custodian": "Project lead, contributor, reviewer and expert within scope",
+    "family": "Production and review",
+    "grain": "One interactive task source specification",
+    "lifecycle": "Create and assign work, submit a version, record independent decisions and resolve or return for correction. Retain earlier submissions and votes.",
+    "references": [
+      "work_items"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_training": {
+    "custodian": "Operations manager",
+    "family": "Workforce",
+    "grain": "One assignment to train a worker on a version",
+    "lifecycle": "Enroll, assess and qualify by domain. Effective shifts and rates govern assignments through the economic cutoff.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_versions": {
+    "custodian": "Project lead and client approver",
+    "family": "Project and contract",
+    "grain": "One versioned schema/guideline/rubric bundle",
+    "lifecycle": "Draft, approve or supersede the version. Track changes and signed requirements under the owning project.",
+    "references": [
+      "op_changes",
+      "projects"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "op_withdrawals": {
+    "custodian": "Participant within project, QA reviewer and independent expert",
+    "family": "Language collection",
+    "grain": "One remediation record for an affected subject/release",
+    "lifecycle": "Record consent and purpose, segment or revise the source, review independently, adjudicate and gate access on current consent.",
+    "references": [
+      "op_releases",
+      "op_speakers"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "organization_memberships": {
+    "custodian": "Administrator",
+    "family": "Identity and access",
+    "grain": "One dated organizational role for a worker or client",
+    "lifecycle": "Provision membership, apply effective dates and enforce project or tenant scope.",
+    "references": [
+      "organizations",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "organizations": {
+    "custodian": "Administrator",
+    "family": "Identity and access",
+    "grain": "One operator or client legal organization, with an optional parent",
+    "lifecycle": "Provision membership, apply effective dates and enforce project or tenant scope.",
+    "references": [
+      "clients",
+      "organizations"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "payments": {
+    "custodian": "Finance approver",
+    "family": "Finance",
+    "grain": "One simulated cash settlement for a beneficiary",
+    "lifecycle": "Post integer minor units at source grain. Record settlement, reversing entry or correction against the original event. Issued invoices have immutable bytes.",
+    "references": [
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "plan_risks": {
+    "custodian": "Project lead and client approver",
+    "family": "Project and contract",
+    "grain": "One owned project risk with probability, impact and response",
+    "lifecycle": "Draft, approve or supersede the version. Track changes and signed requirements under the owning project.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "plan_sprint_items": {
+    "custodian": "Project lead and client approver",
+    "family": "Project and contract",
+    "grain": "One task assigned to a dated sprint",
+    "lifecycle": "Draft, approve or supersede the version. Track changes and signed requirements under the owning project.",
+    "references": [
+      "plan_sprints",
+      "users",
+      "work_items"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "plan_sprints": {
+    "custodian": "Project lead and client approver",
+    "family": "Project and contract",
+    "grain": "One project sprint with goal, dates and owner",
+    "lifecycle": "Draft, approve or supersede the version. Track changes and signed requirements under the owning project.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "projects": {
+    "custodian": "Project lead and client approver",
+    "family": "Project and contract",
+    "grain": "One engagement under a client contract",
+    "lifecycle": "Draft, approve or supersede the version. Track changes and signed requirements under the owning project.",
+    "references": [
+      "clients",
+      "domains"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "research_bands": {
+    "custodian": "Authorized analyst, finance planner or trace evaluator",
+    "family": "Research and reporting",
+    "grain": "One project routing threshold set",
+    "lifecycle": "Save input configuration and result, compare versions and record human dispositions. Frozen metric snapshots preserve their observation cutoff.",
+    "references": [
+      "projects"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "research_dispositions": {
+    "custodian": "Authorized analyst, finance planner or trace evaluator",
+    "family": "Research and reporting",
+    "grain": "One human disposition for a scored attempt",
+    "lifecycle": "Save input configuration and result, compare versions and record human dispositions. Frozen metric snapshots preserve their observation cutoff.",
+    "references": [
+      "research_risk",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "research_ratings": {
+    "custodian": "Authorized analyst, finance planner or trace evaluator",
+    "family": "Research and reporting",
+    "grain": "One blinded human score per evaluator and recorded trace",
+    "lifecycle": "Save input configuration and result, compare versions and record human dispositions. Frozen metric snapshots preserve their observation cutoff.",
+    "references": [
+      "research_runs",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "research_requests": {
+    "custodian": "Administrator and originating actor",
+    "family": "Audit and execution",
+    "grain": "One idempotent request for a research action by actor",
+    "lifecycle": "Persist request ownership, execution state, provenance and event history. Retry only within the original identity and scope.",
+    "references": [
+      "projects",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "research_risk": {
+    "custodian": "Authorized analyst, finance planner or trace evaluator",
+    "family": "Research and reporting",
+    "grain": "One scored attempt",
+    "lifecycle": "Save input configuration and result, compare versions and record human dispositions. Frozen metric snapshots preserve their observation cutoff.",
+    "references": [
+      "attempts",
+      "projects"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "research_runs": {
+    "custodian": "Authorized analyst, finance planner or trace evaluator",
+    "family": "Research and reporting",
+    "grain": "One scenario, benchmark, or evidence-backed model run",
+    "lifecycle": "Save input configuration and result, compare versions and record human dispositions. Frozen metric snapshots preserve their observation cutoff.",
+    "references": [
+      "projects"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "research_trace_authors": {
+    "custodian": "Authorized analyst, finance planner or trace evaluator",
+    "family": "Research and reporting",
+    "grain": "One author identity pinned to a trace to enforce independent rating",
+    "lifecycle": "Save input configuration and result, compare versions and record human dispositions. Frozen metric snapshots preserve their observation cutoff.",
+    "references": [
+      "research_runs",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "reviews": {
+    "custodian": "Project lead, contributor, reviewer and expert within scope",
+    "family": "Production and review",
+    "grain": "One independent review by one reviewer on an attempt",
+    "lifecycle": "Create and assign work, submit a version, record independent decisions and resolve or return for correction. Retain earlier submissions and votes.",
+    "references": [
+      "attempts",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "rubric_anchors": {
+    "custodian": "Project lead and client approver",
+    "family": "Project and contract",
+    "grain": "One rating anchor and criterion for a rubric dimension and score",
+    "lifecycle": "Draft, approve or supersede the version. Track changes and signed requirements under the owning project.",
+    "references": [
+      "rubric_dimensions"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "rubric_dimensions": {
+    "custodian": "Project lead and client approver",
+    "family": "Project and contract",
+    "grain": "One weighted evaluation dimension within a project rubric revision",
+    "lifecycle": "Draft, approve or supersede the version. Track changes and signed requirements under the owning project.",
+    "references": [
+      "op_versions"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "team_memberships": {
+    "custodian": "Administrator",
+    "family": "Identity and access",
+    "grain": "One dated team assignment of an organization member",
+    "lifecycle": "Provision membership, apply effective dates and enforce project or tenant scope.",
+    "references": [
+      "organization_memberships",
+      "teams"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "teams": {
+    "custodian": "Administrator",
+    "family": "Identity and access",
+    "grain": "One named team in an organization",
+    "lifecycle": "Provision membership, apply effective dates and enforce project or tenant scope.",
+    "references": [
+      "organizations"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "users": {
+    "custodian": "Administrator",
+    "family": "Identity and access",
+    "grain": "One fictional identity with one primary role",
+    "lifecycle": "Provision membership, apply effective dates and enforce project or tenant scope.",
+    "references": [
+      "clients"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "work_items": {
+    "custodian": "Project lead, contributor, reviewer and expert within scope",
+    "family": "Production and review",
+    "grain": "One distinct task, across all corrections and reviews",
+    "lifecycle": "Create and assign work, submit a version, record independent decisions and resolve or return for correction. Retain earlier submissions and votes.",
+    "references": [
+      "domains",
+      "projects",
+      "users",
+      "world_templates"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "world_calendar": {
+    "custodian": "Administrator and originating actor",
+    "family": "Audit and execution",
+    "grain": "One day in the generator window",
+    "lifecycle": "Persist request ownership, execution state, provenance and event history. Retry only within the original identity and scope.",
+    "references": [],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "world_deliveries": {
+    "custodian": "Project lead, QA auditor and authorized client",
+    "family": "Dataset delivery",
+    "grain": "One historical delivery and optional client decision per task",
+    "lifecycle": "Preview, quarantine and version candidates. Freeze membership, audit the predeclared selection, publish eligible bytes and record client decisions. Corrections create linked versions.",
+    "references": [
+      "attempts",
+      "work_items"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "world_manifest": {
+    "custodian": "Administrator and originating actor",
+    "family": "Audit and execution",
+    "grain": "One immutable simulated baseline sign-off per namespace",
+    "lifecycle": "Persist request ownership, execution state, provenance and event history. Retry only within the original identity and scope.",
+    "references": [
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "world_meta": {
+    "custodian": "Administrator and originating actor",
+    "family": "Audit and execution",
+    "grain": "One namespace setting",
+    "lifecycle": "Persist request ownership, execution state, provenance and event history. Retry only within the original identity and scope.",
+    "references": [],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "world_migrations": {
+    "custodian": "Administrator and originating actor",
+    "family": "Audit and execution",
+    "grain": "One applied schema revision",
+    "lifecycle": "Persist request ownership, execution state, provenance and event history. Retry only within the original identity and scope.",
+    "references": [],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "world_quotas": {
+    "custodian": "Project lead and client approver",
+    "family": "Project and contract",
+    "grain": "One contractual domain target per project",
+    "lifecycle": "Draft, approve or supersede the version. Track changes and signed requirements under the owning project.",
+    "references": [
+      "domains",
+      "projects"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "world_rates": {
+    "custodian": "Operations manager",
+    "family": "Workforce",
+    "grain": "One effective-dated USD rate per worker",
+    "lifecycle": "Enroll, assess and qualify by domain. Effective shifts and rates govern assignments through the economic cutoff.",
+    "references": [
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "world_schedule": {
+    "custodian": "Operations manager",
+    "family": "Workforce",
+    "grain": "One capacity-constrained contributor or reviewer interval in a chronological v3 history",
+    "lifecycle": "Enroll, assess and qualify by domain. Effective shifts and rates govern assignments through the economic cutoff.",
+    "references": [
+      "attempts",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "world_seed_log": {
+    "custodian": "Administrator and originating actor",
+    "family": "Audit and execution",
+    "grain": "One resumable generator stage",
+    "lifecycle": "Persist request ownership, execution state, provenance and event history. Retry only within the original identity and scope.",
+    "references": [],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "world_settlements": {
+    "custodian": "Finance approver",
+    "family": "Finance",
+    "grain": "One allocated earned posting per payment",
+    "lifecycle": "Post integer minor units at source grain. Record settlement, reversing entry or correction against the original event. Issued invoices have immutable bytes.",
+    "references": [
+      "ledger",
+      "payments"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "world_templates": {
+    "custodian": "Project lead, contributor, reviewer and expert within scope",
+    "family": "Production and review",
+    "grain": "One domain-specific task template and source modality",
+    "lifecycle": "Create and assign work, submit a version, record independent decisions and resolve or return for correction. Retain earlier submissions and votes.",
+    "references": [
+      "domains"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  },
+  "world_workers": {
+    "custodian": "Operations manager",
+    "family": "Workforce",
+    "grain": "One worker availability/qualification profile",
+    "lifecycle": "Enroll, assess and qualify by domain. Effective shifts and rates govern assignments through the economic cutoff.",
+    "references": [
+      "domains",
+      "users"
+    ],
+    "retention": "Retain within this disposable namespace until its verified reset to the signed baseline. A separately created private backup has its own operator-controlled lifetime."
+  }
+}

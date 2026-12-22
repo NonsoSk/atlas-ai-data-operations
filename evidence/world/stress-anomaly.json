@@ -1,0 +1,45 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "method": "Offline complete-population scan; flag a missing source, then compare to restricted injected correctness. No model fitting.",
+  "generator": {
+    "defect_rate": 0.085,
+    "end_date": "2026-11-30",
+    "generator_version": 2,
+    "locale": "en",
+    "profile": "stress",
+    "seed": 42,
+    "time_sigma": 0.42,
+    "volume": 1000000
+  },
+  "population": 1000000,
+  "missing_source": 48063,
+  "confusion": {
+    "true_positive": 36508,
+    "false_positive": 11555,
+    "false_negative": 70014,
+    "true_negative": 881923
+  },
+  "precision": 0.7595863762145517,
+  "recall": 0.34272732393308425,
+  "long_handling_comparison": {
+    "threshold_minutes": 60,
+    "attempts": 4574,
+    "synthetically_correct": 3897
+  },
+  "independent_sample": {
+    "seed": 713,
+    "design": "Simple random sample of attempt IDs without replacement. Separate from release eligibility.",
+    "n": 1000,
+    "observed_defects": 96,
+    "fraction": 0.096,
+    "wilson_two_sided_95": [
+      0.07925690009839675,
+      0.11583512075793179
+    ]
+  },
+  "elapsed_seconds": 0.386,
+  "peak_rss_bytes": 38453248,
+  "python": "3.14.8",
+  "sqlite": "3.50.4",
+  "limits": "Synthetic correctness and source completeness differ. Slow handling alone is not an adverse decision criterion. No real-world model performance or production savings is inferred."
+}

@@ -1,0 +1,965 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "population": 500000,
+  "portfolio_mix": {
+    "label": "Synthetic data \u2022 Portfolio simulation",
+    "kind": "mix",
+    "scope_project_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "report_cutoff": "2026-12-01",
+    "stratification": "difficulty tier",
+    "cohort": "all",
+    "windows": [
+      {
+        "window": "reference",
+        "start": "2026-08-26",
+        "end_exclusive": "2026-09-17",
+        "decided": 11720,
+        "first_pass": 10057,
+        "rate": 0.8581058020477815
+      },
+      {
+        "window": "alert",
+        "start": "2026-09-17",
+        "end_exclusive": "2026-10-09",
+        "decided": 18704,
+        "first_pass": 15824,
+        "rate": 0.8460222412318221
+      },
+      {
+        "window": "follow_up",
+        "start": "2026-10-09",
+        "end_exclusive": "2026-10-31",
+        "decided": 11758,
+        "first_pass": 10306,
+        "rate": 0.8765096104779725
+      }
+    ],
+    "decomposition": {
+      "overall_pp": -1.2083560815959404,
+      "common_support_pp": -1.2083560815959404,
+      "composition_pp": -2.5527029630057707,
+      "within_strata_pp": 1.3443468814098154,
+      "reference_coverage": 1.0,
+      "alert_coverage": 1.0,
+      "matched_strata": 3,
+      "unmatched_reference_tasks": 0,
+      "unmatched_alert_tasks": 0
+    },
+    "strata": [
+      {
+        "stratum": "Tier 1",
+        "reference_n": 6548,
+        "reference_first_pass": 5718,
+        "alert_n": 2082,
+        "alert_first_pass": 1849,
+        "reference_weight": 0.558703071672355,
+        "alert_weight": 0.11131308810949529,
+        "composition_pp": -39.400117301325565,
+        "within_strata_pp": 0.4973073678040153
+      },
+      {
+        "stratum": "Tier 3",
+        "reference_n": 1303,
+        "reference_first_pass": 1065,
+        "alert_n": 10329,
+        "alert_first_pass": 8563,
+        "reference_weight": 0.11117747440273038,
+        "alert_weight": 0.5522348160821214,
+        "composition_pp": 36.30717138098636,
+        "within_strata_pp": 0.3874488860368786
+      },
+      {
+        "stratum": "Tier 2",
+        "reference_n": 3869,
+        "reference_first_pass": 3274,
+        "alert_n": 6293,
+        "alert_first_pass": 5412,
+        "reference_weight": 0.33011945392491465,
+        "alert_weight": 0.33645209580838326,
+        "composition_pp": 0.5402429573334355,
+        "within_strata_pp": 0.4595906275689214
+      }
+    ],
+    "guideline_counts": [
+      {
+        "window": "reference",
+        "guideline_version": 1,
+        "decided": 11720,
+        "first_pass": 10057
+      },
+      {
+        "window": "alert",
+        "guideline_version": 1,
+        "decided": 18704,
+        "first_pass": 15824
+      },
+      {
+        "window": "follow_up",
+        "guideline_version": 1,
+        "decided": 11758,
+        "first_pass": 10306
+      }
+    ],
+    "source_examples": [
+      {
+        "window": "reference",
+        "stratum": "Tier 1",
+        "project_id": 14,
+        "task_id": 401286,
+        "status": "accepted",
+        "guideline_version": 1,
+        "attempt_id": 401286,
+        "evidence": "trend.svg#case=401286;line=5",
+        "submitted_at": "2026-08-26T08:26:24Z"
+      },
+      {
+        "window": "reference",
+        "stratum": "Tier 2",
+        "project_id": 14,
+        "task_id": 401281,
+        "status": "accepted",
+        "guideline_version": 1,
+        "attempt_id": 401281,
+        "evidence": "signal.wav#case=401281;line=9",
+        "submitted_at": "2026-08-26T09:01:06Z"
+      },
+      {
+        "window": "alert",
+        "stratum": "Tier 3",
+        "project_id": 7,
+        "task_id": 421253,
+        "status": "rework",
+        "guideline_version": 1,
+        "attempt_id": 421253,
+        "evidence": "actions.json#case=421253;line=10",
+        "submitted_at": "2026-09-17T00:19:00Z"
+      },
+      {
+        "window": "alert",
+        "stratum": "Tier 2",
+        "project_id": 7,
+        "task_id": 421255,
+        "status": "rework",
+        "guideline_version": 1,
+        "attempt_id": 421255,
+        "evidence": "policy.txt#case=421255;line=3",
+        "submitted_at": "2026-09-17T03:26:42Z"
+      },
+      {
+        "window": "follow_up",
+        "stratum": "Tier 1",
+        "project_id": 16,
+        "task_id": 453201,
+        "status": "accepted",
+        "guideline_version": 1,
+        "attempt_id": 453201,
+        "evidence": "inspection.png#case=453201;line=8",
+        "submitted_at": "2026-10-09T09:31:24Z"
+      },
+      {
+        "window": "follow_up",
+        "stratum": "Tier 2",
+        "project_id": 16,
+        "task_id": 453203,
+        "status": "accepted",
+        "guideline_version": 1,
+        "attempt_id": 453203,
+        "evidence": "signal.wav#case=453203;line=10",
+        "submitted_at": "2026-10-09T09:08:54Z"
+      }
+    ],
+    "recovery_examples": [
+      {
+        "project_id": 1,
+        "task_id": 472251,
+        "cohort": "Cedar",
+        "guideline_version": 1,
+        "original_attempt_id": 472251,
+        "original_at": "2026-10-30T13:38:00Z",
+        "original_evidence": "policy.txt#case=472251;line=5",
+        "corrected_attempt_id": 472252,
+        "corrected_at": "2026-10-30T15:09:33Z",
+        "corrected_evidence": "policy.txt#case=472251;line=5"
+      },
+      {
+        "project_id": 1,
+        "task_id": 472541,
+        "cohort": "Juniper",
+        "guideline_version": 1,
+        "original_attempt_id": 472541,
+        "original_at": "2026-10-30T08:53:36Z",
+        "original_evidence": "inventory.sqlite#case=472541;line=7",
+        "corrected_attempt_id": 472542,
+        "corrected_at": "2026-10-30T09:51:45Z",
+        "corrected_evidence": "inventory.sqlite#case=472541;line=7"
+      },
+      {
+        "project_id": 1,
+        "task_id": 472731,
+        "cohort": "Cedar",
+        "guideline_version": 1,
+        "original_attempt_id": 472731,
+        "original_at": "2026-10-30T08:52:18Z",
+        "original_evidence": "signal.wav#case=472731;line=8",
+        "corrected_attempt_id": 472732,
+        "corrected_at": "2026-10-30T09:41:17Z",
+        "corrected_evidence": "signal.wav#case=472731;line=8"
+      },
+      {
+        "project_id": 1,
+        "task_id": 472551,
+        "cohort": "Meridian",
+        "guideline_version": 1,
+        "original_attempt_id": 472551,
+        "original_at": "2026-10-30T08:36:48Z",
+        "original_evidence": "trend.svg#case=472551;line=8",
+        "corrected_attempt_id": 472552,
+        "corrected_at": "2026-10-30T09:28:55Z",
+        "corrected_evidence": "trend.svg#case=472551;line=8"
+      },
+      {
+        "project_id": 17,
+        "task_id": 472711,
+        "cohort": "Meridian",
+        "guideline_version": 1,
+        "original_attempt_id": 472711,
+        "original_at": "2026-10-30T07:36:24Z",
+        "original_evidence": "inventory.sqlite#case=472711;line=6",
+        "corrected_attempt_id": 472712,
+        "corrected_at": "2026-10-30T09:05:48Z",
+        "corrected_evidence": "inventory.sqlite#case=472711;line=6"
+      }
+    ],
+    "supported": true,
+    "interpretation": "The larger contribution to the observed decline came from a change in the mix of task strata.",
+    "limitations": "Creation cohorts use the final observed state of each task. Windows and strata are predeclared. Decomposition is descriptive. Other shifts in demand, staffing or sources can affect the rates. Individual corrections show case recovery; they do not establish population recovery or cause."
+  },
+  "northstar_juniper": {
+    "label": "Synthetic data \u2022 Portfolio simulation",
+    "kind": "within_cohort",
+    "scope_project_ids": [
+      1
+    ],
+    "report_cutoff": "2026-12-01",
+    "stratification": "professional domain and difficulty tier",
+    "cohort": "Juniper",
+    "windows": [
+      {
+        "window": "reference",
+        "start": "2026-10-24",
+        "end_exclusive": "2026-11-10",
+        "decided": 1513,
+        "first_pass": 1327,
+        "rate": 0.8770654329147389
+      },
+      {
+        "window": "alert",
+        "start": "2026-11-10",
+        "end_exclusive": "2026-11-28",
+        "decided": 1809,
+        "first_pass": 1184,
+        "rate": 0.6545052515201769
+      },
+      {
+        "window": "follow_up",
+        "start": "2026-11-28",
+        "end_exclusive": "2026-12-01",
+        "decided": 195,
+        "first_pass": 172,
+        "rate": 0.882051282051282
+      }
+    ],
+    "decomposition": {
+      "overall_pp": -22.256018139456202,
+      "common_support_pp": -22.256018139456202,
+      "composition_pp": -0.30868063414651487,
+      "within_strata_pp": -21.94733750530969,
+      "reference_coverage": 1.0,
+      "alert_coverage": 1.0,
+      "matched_strata": 45,
+      "unmatched_reference_tasks": 0,
+      "unmatched_alert_tasks": 0
+    },
+    "strata": [
+      {
+        "stratum": "Insurance / tier 1",
+        "reference_n": 131,
+        "reference_first_pass": 122,
+        "alert_n": 124,
+        "alert_first_pass": 85,
+        "reference_weight": 0.08658294778585592,
+        "alert_weight": 0.0685461580983969,
+        "composition_pp": -1.45807746725479,
+        "within_strata_pp": -1.9066440525603967
+      },
+      {
+        "stratum": "Customer support / tier 1",
+        "reference_n": 112,
+        "reference_first_pass": 104,
+        "alert_n": 113,
+        "alert_first_pass": 72,
+        "reference_weight": 0.07402511566424323,
+        "alert_weight": 0.06246545052515202,
+        "composition_pp": -0.9049712563062242,
+        "within_strata_pp": -1.988689981457371
+      },
+      {
+        "stratum": "Marketing / tier 1",
+        "reference_n": 97,
+        "reference_first_pass": 85,
+        "alert_n": 148,
+        "alert_first_pass": 99,
+        "reference_weight": 0.06411103767349637,
+        "alert_weight": 0.08181315644002211,
+        "composition_pp": 1.3676724038654244,
+        "within_strata_pp": -1.5130131160349136
+      },
+      {
+        "stratum": "Accounting / tier 1",
+        "reference_n": 115,
+        "reference_first_pass": 104,
+        "alert_n": 107,
+        "alert_first_pass": 73,
+        "reference_weight": 0.0760079312623926,
+        "alert_weight": 0.05914870093974572,
+        "composition_pp": -1.3374350003617836,
+        "within_strata_pp": -1.5009470776450387
+      },
+      {
+        "stratum": "Marketing / tier 2",
+        "reference_n": 63,
+        "reference_first_pass": 52,
+        "alert_n": 107,
+        "alert_first_pass": 65,
+        "reference_weight": 0.041639127561136816,
+        "alert_weight": 0.05914870093974572,
+        "composition_pp": 1.2544501503039858,
+        "within_strata_pp": -1.098185136239404
+      },
+      {
+        "stratum": "E-commerce / tier 1",
+        "reference_n": 48,
+        "reference_first_pass": 44,
+        "alert_n": 32,
+        "alert_first_pass": 20,
+        "reference_weight": 0.031725049570389956,
+        "alert_weight": 0.017689331122166942,
+        "composition_pp": -1.0819199637171906,
+        "within_strata_pp": -0.7206263850997879
+      },
+      {
+        "stratum": "Analytics / tier 1",
+        "reference_n": 34,
+        "reference_first_pass": 31,
+        "alert_n": 57,
+        "alert_first_pass": 32,
+        "reference_weight": 0.02247191011235955,
+        "alert_weight": 0.03150912106135987,
+        "composition_pp": 0.6656665959596468,
+        "within_strata_pp": -0.9456429351639702
+      },
+      {
+        "stratum": "Finance / tier 1",
+        "reference_n": 41,
+        "reference_first_pass": 38,
+        "alert_n": 34,
+        "alert_first_pass": 19,
+        "reference_weight": 0.027098479841374753,
+        "alert_weight": 0.018794914317302378,
+        "composition_pp": -0.6168107675880161,
+        "within_strata_pp": -0.8444516213558597
+      },
+      {
+        "stratum": "Statistics / tier 1",
+        "reference_n": 38,
+        "reference_first_pass": 35,
+        "alert_n": 58,
+        "alert_first_pass": 37,
+        "reference_weight": 0.02511566424322538,
+        "alert_weight": 0.032061912658927584,
+        "composition_pp": 0.5414543910243369,
+        "within_strata_pp": -0.8094103445313848
+      },
+      {
+        "stratum": "Insurance / tier 2",
+        "reference_n": 65,
+        "reference_first_pass": 57,
+        "alert_n": 83,
+        "alert_first_pass": 55,
+        "reference_weight": 0.04296100462656973,
+        "alert_weight": 0.04588170259812051,
+        "composition_pp": 0.22483148611400142,
+        "within_strata_pp": -0.9518273359753651
+      },
+      {
+        "stratum": "Education / tier 1",
+        "reference_n": 37,
+        "reference_first_pass": 36,
+        "alert_n": 33,
+        "alert_first_pass": 22,
+        "reference_weight": 0.024454725710508923,
+        "alert_weight": 0.01824212271973466,
+        "composition_pp": -0.509321506450863,
+        "within_strata_pp": -0.6539156966794065
+      },
+      {
+        "stratum": "Travel / tier 1",
+        "reference_n": 30,
+        "reference_first_pass": 29,
+        "alert_n": 21,
+        "alert_first_pass": 14,
+        "reference_weight": 0.01982815598149372,
+        "alert_weight": 0.011608623548922056,
+        "composition_pp": -0.6712618153266859,
+        "within_strata_pp": -0.4715516929562368
+      },
+      {
+        "stratum": "Procurement / tier 1",
+        "reference_n": 36,
+        "reference_first_pass": 33,
+        "alert_n": 45,
+        "alert_first_pass": 23,
+        "reference_weight": 0.023793787177792465,
+        "alert_weight": 0.024875621890547265,
+        "composition_pp": 0.07723097810499543,
+        "within_strata_pp": -0.9869074616635557
+      },
+      {
+        "stratum": "Logistics / tier 1",
+        "reference_n": 35,
+        "reference_first_pass": 33,
+        "alert_n": 46,
+        "alert_first_pass": 31,
+        "reference_weight": 0.023132848645076007,
+        "alert_weight": 0.02542841348811498,
+        "composition_pp": 0.18557003995125604,
+        "within_strata_pp": -0.6530132454556428
+      },
+      {
+        "stratum": "Insurance / tier 3",
+        "reference_n": 19,
+        "reference_first_pass": 16,
+        "alert_n": 35,
+        "alert_first_pass": 23,
+        "reference_weight": 0.01255783212161269,
+        "alert_weight": 0.019347705914870093,
+        "composition_pp": 0.5089852760810248,
+        "within_strata_pp": -0.29506625402160763
+      },
+      {
+        "stratum": "HR / tier 1",
+        "reference_n": 46,
+        "reference_first_pass": 41,
+        "alert_n": 56,
+        "alert_first_pass": 37,
+        "reference_weight": 0.03040317250495704,
+        "alert_weight": 0.03095632946379215,
+        "composition_pp": 0.04292549536923086,
+        "within_strata_pp": -0.7074445685061532
+      },
+      {
+        "stratum": "Analytics / tier 2",
+        "reference_n": 36,
+        "reference_first_pass": 28,
+        "alert_n": 29,
+        "alert_first_pass": 20,
+        "reference_weight": 0.023793787177792465,
+        "alert_weight": 0.016030956329463792,
+        "composition_pp": -0.5695716886800539,
+        "within_strata_pp": -0.17547300779059263
+      },
+      {
+        "stratum": "E-commerce / tier 2",
+        "reference_n": 18,
+        "reference_first_pass": 16,
+        "alert_n": 32,
+        "alert_first_pass": 23,
+        "reference_weight": 0.011896893588896233,
+        "alert_weight": 0.017689331122166942,
+        "composition_pp": 0.46560739199728096,
+        "within_strata_pp": -0.25168836993786375
+      },
+      {
+        "stratum": "Software engineering / tier 1",
+        "reference_n": 35,
+        "reference_first_pass": 31,
+        "alert_n": 46,
+        "alert_first_pass": 31,
+        "reference_weight": 0.023132848645076007,
+        "alert_weight": 0.02542841348811498,
+        "composition_pp": 0.17901128325685894,
+        "within_strata_pp": -0.5142667822179542
+      },
+      {
+        "stratum": "Accounting / tier 2",
+        "reference_n": 65,
+        "reference_first_pass": 53,
+        "alert_n": 73,
+        "alert_first_pass": 51,
+        "reference_weight": 0.04296100462656973,
+        "alert_weight": 0.040353786622443336,
+        "composition_pp": -0.197368326044721,
+        "within_strata_pp": -0.48636874975714667
+      },
+      {
+        "stratum": "Legal document classification / tier 1",
+        "reference_n": 34,
+        "reference_first_pass": 25,
+        "alert_n": 57,
+        "alert_first_pass": 42,
+        "reference_weight": 0.02247191011235955,
+        "alert_weight": 0.03150912106135987,
+        "composition_pp": 0.6652002796052093,
+        "within_strata_pp": 0.004178098388058527
+      },
+      {
+        "stratum": "Legal document classification / tier 2",
+        "reference_n": 23,
+        "reference_first_pass": 21,
+        "alert_n": 33,
+        "alert_first_pass": 22,
+        "reference_weight": 0.01520158625247852,
+        "alert_weight": 0.01824212271973466,
+        "composition_pp": 0.24015831516733277,
+        "within_strata_pp": -0.411987719222916
+      },
+      {
+        "stratum": "Statistics / tier 2",
+        "reference_n": 27,
+        "reference_first_pass": 25,
+        "alert_n": 33,
+        "alert_first_pass": 20,
+        "reference_weight": 0.01784534038334435,
+        "alert_weight": 0.01824212271973466,
+        "composition_pp": 0.03039325977400521,
+        "within_strata_pp": -0.5771563964297147
+      },
+      {
+        "stratum": "HR / tier 2",
+        "reference_n": 20,
+        "reference_first_pass": 19,
+        "alert_n": 28,
+        "alert_first_pass": 19,
+        "reference_weight": 0.013218770654329148,
+        "alert_weight": 0.015478164731896076,
+        "composition_pp": 0.18397923203044986,
+        "within_strata_pp": -0.38945840881305654
+      },
+      {
+        "stratum": "Customer support / tier 2",
+        "reference_n": 55,
+        "reference_first_pass": 45,
+        "alert_n": 63,
+        "alert_first_pass": 44,
+        "reference_weight": 0.036351619299405155,
+        "alert_weight": 0.03482587064676617,
+        "composition_pp": -0.1156971020146878,
+        "within_strata_pp": -0.4262432659114158
+      },
+      {
+        "stratum": "Marketing / tier 3",
+        "reference_n": 13,
+        "reference_first_pass": 9,
+        "alert_n": 24,
+        "alert_first_pass": 11,
+        "reference_weight": 0.008592200925313946,
+        "alert_weight": 0.013266998341625208,
+        "composition_pp": 0.2689506846884203,
+        "within_strata_pp": -0.2557246068087433
+      },
+      {
+        "stratum": "Education / tier 2",
+        "reference_n": 16,
+        "reference_first_pass": 15,
+        "alert_n": 23,
+        "alert_first_pass": 15,
+        "reference_weight": 0.010575016523463317,
+        "alert_weight": 0.01271420674405749,
+        "composition_pp": 0.17003074443581398,
+        "within_strata_pp": -0.33225114715892456
+      },
+      {
+        "stratum": "Logistics / tier 2",
+        "reference_n": 14,
+        "reference_first_pass": 11,
+        "alert_n": 27,
+        "alert_first_pass": 20,
+        "reference_weight": 0.009253139458030404,
+        "alert_weight": 0.014925373134328358,
+        "composition_pp": 0.43292048032062425,
+        "within_strata_pp": -0.05436967117329355
+      },
+      {
+        "stratum": "Legal document classification / tier 3",
+        "reference_n": 11,
+        "reference_first_pass": 9,
+        "alert_n": 6,
+        "alert_first_pass": 2,
+        "reference_weight": 0.007270323859881031,
+        "alert_weight": 0.003316749585406302,
+        "composition_pp": -0.22763003398490866,
+        "within_strata_pp": -0.2566563259463596
+      },
+      {
+        "stratum": "Accounting / tier 3",
+        "reference_n": 21,
+        "reference_first_pass": 17,
+        "alert_n": 23,
+        "alert_first_pass": 12,
+        "reference_weight": 0.013879709187045605,
+        "alert_weight": 0.01271420674405749,
+        "composition_pp": -0.077579510439064,
+        "within_strata_pp": -0.38266607809765324
+      },
+      {
+        "stratum": "Finance / tier 2",
+        "reference_n": 25,
+        "reference_first_pass": 20,
+        "alert_n": 26,
+        "alert_first_pass": 17,
+        "reference_weight": 0.016523463317911435,
+        "alert_weight": 0.014372581536760642,
+        "composition_pp": -0.15635256024519234,
+        "within_strata_pp": -0.22577878932260367
+      },
+      {
+        "stratum": "Software engineering / tier 2",
+        "reference_n": 21,
+        "reference_first_pass": 18,
+        "alert_n": 21,
+        "alert_first_pass": 15,
+        "reference_weight": 0.013879709187045605,
+        "alert_weight": 0.011608623548922056,
+        "composition_pp": -0.17844244299542175,
+        "within_strata_pp": -0.18205951954262606
+      },
+      {
+        "stratum": "Travel / tier 2",
+        "reference_n": 10,
+        "reference_first_pass": 10,
+        "alert_n": 8,
+        "alert_first_pass": 6,
+        "reference_weight": 0.006609385327164574,
+        "alert_weight": 0.004422332780541736,
+        "composition_pp": -0.19136709782949834,
+        "within_strata_pp": -0.13789647634632884
+      },
+      {
+        "stratum": "E-commerce / tier 3",
+        "reference_n": 5,
+        "reference_first_pass": 4,
+        "alert_n": 10,
+        "alert_first_pass": 4,
+        "reference_weight": 0.003304692663582287,
+        "alert_weight": 0.00552791597567717,
+        "composition_pp": 0.133393398725693,
+        "within_strata_pp": -0.17665217278518913
+      },
+      {
+        "stratum": "Education / tier 3",
+        "reference_n": 7,
+        "reference_first_pass": 6,
+        "alert_n": 12,
+        "alert_first_pass": 7,
+        "reference_weight": 0.004626569729015202,
+        "alert_weight": 0.006633499170812604,
+        "composition_pp": 0.14454670384374144,
+        "within_strata_pp": -0.15415570517621396
+      },
+      {
+        "stratum": "Procurement / tier 2",
+        "reference_n": 20,
+        "reference_first_pass": 15,
+        "alert_n": 28,
+        "alert_first_pass": 22,
+        "reference_weight": 0.013218770654329148,
+        "alert_weight": 0.015478164731896076,
+        "composition_pp": 0.1734891880988891,
+        "within_strata_pp": 0.05124452747540217
+      },
+      {
+        "stratum": "Travel / tier 3",
+        "reference_n": 10,
+        "reference_first_pass": 8,
+        "alert_n": 10,
+        "alert_first_pass": 6,
+        "reference_weight": 0.006609385327164574,
+        "alert_weight": 0.00552791597567717,
+        "composition_pp": -0.07570285460411828,
+        "within_strata_pp": -0.12137301302841748
+      },
+      {
+        "stratum": "Finance / tier 3",
+        "reference_n": 9,
+        "reference_first_pass": 7,
+        "alert_n": 13,
+        "alert_first_pass": 8,
+        "reference_weight": 0.005948446794448116,
+        "alert_weight": 0.007186290768380321,
+        "composition_pp": 0.08622588365425186,
+        "within_strata_pp": -0.10664957850159841
+      },
+      {
+        "stratum": "Logistics / tier 3",
+        "reference_n": 7,
+        "reference_first_pass": 7,
+        "alert_n": 7,
+        "alert_first_pass": 5,
+        "reference_weight": 0.004626569729015202,
+        "alert_weight": 0.003869541182974019,
+        "composition_pp": -0.06488816108924426,
+        "within_strata_pp": -0.12137301302841744
+      },
+      {
+        "stratum": "HR / tier 3",
+        "reference_n": 13,
+        "reference_first_pass": 9,
+        "alert_n": 14,
+        "alert_first_pass": 8,
+        "reference_weight": 0.008592200925313946,
+        "alert_weight": 0.007739082365948038,
+        "composition_pp": -0.05390584303685686,
+        "within_strata_pp": -0.09870555835378124
+      },
+      {
+        "stratum": "Software engineering / tier 3",
+        "reference_n": 4,
+        "reference_first_pass": 3,
+        "alert_n": 8,
+        "alert_first_pass": 6,
+        "reference_weight": 0.0026437541308658294,
+        "alert_weight": 0.004422332780541736,
+        "composition_pp": 0.13339339872569297,
+        "within_strata_pp": 0.0
+      },
+      {
+        "stratum": "Customer support / tier 3",
+        "reference_n": 23,
+        "reference_first_pass": 17,
+        "alert_n": 26,
+        "alert_first_pass": 18,
+        "reference_weight": 0.01520158625247852,
+        "alert_weight": 0.014372581536760642,
+        "composition_pp": -0.05933344788081137,
+        "within_strata_pp": -0.06923718211527558
+      },
+      {
+        "stratum": "Analytics / tier 3",
+        "reference_n": 7,
+        "reference_first_pass": 6,
+        "alert_n": 9,
+        "alert_first_pass": 6,
+        "reference_weight": 0.004626569729015202,
+        "alert_weight": 0.004975124378109453,
+        "composition_pp": 0.026556544692895284,
+        "within_strata_pp": -0.09144470578213955
+      },
+      {
+        "stratum": "Statistics / tier 3",
+        "reference_n": 9,
+        "reference_first_pass": 6,
+        "alert_n": 10,
+        "alert_first_pass": 8,
+        "reference_weight": 0.005948446794448116,
+        "alert_weight": 0.00552791597567717,
+        "composition_pp": -0.03083892670986942,
+        "within_strata_pp": 0.07650908513416863
+      },
+      {
+        "stratum": "Procurement / tier 3",
+        "reference_n": 8,
+        "reference_first_pass": 7,
+        "alert_n": 11,
+        "alert_first_pass": 9,
+        "reference_weight": 0.005287508261731659,
+        "alert_weight": 0.006080707573244887,
+        "composition_pp": 0.06715153262242671,
+        "within_strata_pp": -0.032296067713001524
+      }
+    ],
+    "guideline_counts": [
+      {
+        "window": "reference",
+        "guideline_version": 1,
+        "decided": 1513,
+        "first_pass": 1327
+      },
+      {
+        "window": "alert",
+        "guideline_version": 2,
+        "decided": 1809,
+        "first_pass": 1184
+      },
+      {
+        "window": "follow_up",
+        "guideline_version": 2,
+        "decided": 195,
+        "first_pass": 172
+      }
+    ],
+    "source_examples": [
+      {
+        "window": "reference",
+        "stratum": "Insurance / tier 1",
+        "project_id": 1,
+        "task_id": 467154,
+        "status": "accepted",
+        "guideline_version": 1,
+        "attempt_id": 467154,
+        "evidence": "signal.wav#case=467154;line=2",
+        "submitted_at": "2026-10-24T06:41:54Z"
+      },
+      {
+        "window": "reference",
+        "stratum": "Accounting / tier 1",
+        "project_id": 1,
+        "task_id": 466984,
+        "status": "accepted",
+        "guideline_version": 1,
+        "attempt_id": 466984,
+        "evidence": "policy.txt#case=466984;line=3",
+        "submitted_at": "2026-10-24T08:35:00Z"
+      },
+      {
+        "window": "alert",
+        "stratum": "Marketing / tier 1",
+        "project_id": 1,
+        "task_id": 481761,
+        "status": "accepted",
+        "guideline_version": 2,
+        "attempt_id": 481761,
+        "evidence": "policy.txt#case=481761;line=2",
+        "submitted_at": "2026-11-10T00:35:30Z"
+      },
+      {
+        "window": "alert",
+        "stratum": "Insurance / tier 1",
+        "project_id": 1,
+        "task_id": 481503,
+        "status": "rework",
+        "guideline_version": 2,
+        "attempt_id": 481503,
+        "evidence": "policy.txt#case=481503;line=5",
+        "submitted_at": "2026-11-10T03:44:00Z"
+      },
+      {
+        "window": "follow_up",
+        "stratum": "Marketing / tier 1",
+        "project_id": 1,
+        "task_id": 498383,
+        "status": "accepted",
+        "guideline_version": 2,
+        "attempt_id": 498383,
+        "evidence": "actions.json#case=498383;line=10",
+        "submitted_at": "2026-11-28T00:37:06Z"
+      },
+      {
+        "window": "follow_up",
+        "stratum": "Accounting / tier 1",
+        "project_id": 1,
+        "task_id": 498423,
+        "status": "accepted",
+        "guideline_version": 2,
+        "attempt_id": 498423,
+        "evidence": "policy.txt#case=498423;line=5",
+        "submitted_at": "2026-11-28T08:56:42Z"
+      }
+    ],
+    "recovery_examples": [
+      {
+        "project_id": 1,
+        "task_id": 499811,
+        "cohort": "Juniper",
+        "guideline_version": 2,
+        "original_attempt_id": 499811,
+        "original_at": "2026-11-30T00:51:06Z",
+        "original_evidence": "",
+        "corrected_attempt_id": 499812,
+        "corrected_at": "2026-11-30T01:40:36Z",
+        "corrected_evidence": "invoice.csv#case=499811;line=7"
+      },
+      {
+        "project_id": 1,
+        "task_id": 498531,
+        "cohort": "Juniper",
+        "guideline_version": 2,
+        "original_attempt_id": 498531,
+        "original_at": "2026-11-28T00:34:36Z",
+        "original_evidence": "policy.txt#case=498531;line=5",
+        "corrected_attempt_id": 498532,
+        "corrected_at": "2026-11-28T01:12:19Z",
+        "corrected_evidence": "policy.txt#case=498531;line=5"
+      },
+      {
+        "project_id": 1,
+        "task_id": 498131,
+        "cohort": "Juniper",
+        "guideline_version": 2,
+        "original_attempt_id": 498131,
+        "original_at": "2026-11-27T13:40:48Z",
+        "original_evidence": "actions.json#case=498131;line=10",
+        "corrected_attempt_id": 498132,
+        "corrected_at": "2026-11-27T14:43:40Z",
+        "corrected_evidence": "actions.json#case=498131;line=10"
+      },
+      {
+        "project_id": 1,
+        "task_id": 497311,
+        "cohort": "Juniper",
+        "guideline_version": 2,
+        "original_attempt_id": 497311,
+        "original_at": "2026-11-27T03:56:30Z",
+        "original_evidence": "",
+        "corrected_attempt_id": 497312,
+        "corrected_at": "2026-11-27T04:56:22Z",
+        "corrected_evidence": "policy.txt#case=497311;line=9"
+      },
+      {
+        "project_id": 1,
+        "task_id": 497501,
+        "cohort": "Juniper",
+        "guideline_version": 2,
+        "original_attempt_id": 497501,
+        "original_at": "2026-11-27T04:14:42Z",
+        "original_evidence": "signal.wav#case=497501;line=10",
+        "corrected_attempt_id": 497502,
+        "corrected_at": "2026-11-27T04:50:50Z",
+        "corrected_evidence": "signal.wav#case=497501;line=10"
+      }
+    ],
+    "supported": true,
+    "interpretation": "The larger contribution to the observed decline came from changing acceptance rates within comparable task strata.",
+    "limitations": "Creation cohorts use the final observed state of each task. Windows and strata are predeclared. Decomposition is descriptive. Other shifts in demand, staffing or sources can affect the rates. Individual corrections show case recovery; they do not establish population recovery or cause."
+  }
+}

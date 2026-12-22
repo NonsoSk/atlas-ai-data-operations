@@ -1,0 +1,246 @@
+{
+  "application_revision": "142ee8c89b7ab46e2f21e395554eb7db3f015a6b",
+  "profile": "demo",
+  "generator_version": 2,
+  "seed": 42,
+  "baseline_attempts": 5000,
+  "economic_cutoff": "2026-12-01T00:00:00Z",
+  "report_run_id": "0972c871e828c1f6",
+  "scope": "Project 1, Northstar Office Agent, all task creation dates and cohorts. Synthetic USD cents.",
+  "rerun": {
+    "before": {
+      "accepted_tasks": 142,
+      "earned_cents": 300000,
+      "cost_cents": 363032,
+      "contribution_cents": -63032
+    },
+    "after": {
+      "accepted_tasks": 143,
+      "earned_cents": 303000,
+      "cost_cents": 365233,
+      "contribution_cents": -62233
+    },
+    "seed_audit_costs": [
+      {
+        "source_key": "audit-1",
+        "amount_cents": 283
+      },
+      {
+        "source_key": "audit-2",
+        "amount_cents": 283
+      },
+      {
+        "source_key": "audit-3",
+        "amount_cents": 283
+      }
+    ],
+    "task_id": 5098,
+    "frozen_source": {
+      "cells": {
+        "B2": 12050,
+        "B3": 8750,
+        "B4": -1250
+      },
+      "currency": "USD",
+      "file": "northstar-ledger.csv",
+      "instruction": "Sum signed invoice line amounts in minor units, including the credit in B4. Cite the range reviewed."
+    },
+    "submitted_attempts": [
+      {
+        "id": 5001,
+        "attempt_no": 1,
+        "status": "rework",
+        "answer": "20800",
+        "tool": "spreadsheet",
+        "evidence": "Northstar sheet cells B2:B4 including credit",
+        "active_minutes": 12.0
+      },
+      {
+        "id": 5002,
+        "attempt_no": 2,
+        "status": "accepted",
+        "answer": "19550",
+        "tool": "spreadsheet",
+        "evidence": "Northstar sheet cells B2:B4 including credit",
+        "active_minutes": 12.0
+      }
+    ],
+    "review_decisions": [
+      {
+        "id": 9993,
+        "attempt_id": 5001,
+        "reviewer": "Ari Moss 101",
+        "decision": "return",
+        "rationale": "Include the negative credit in the total.",
+        "evidence": "Signed credit at B4"
+      },
+      {
+        "id": 9994,
+        "attempt_id": 5002,
+        "reviewer": "Ari Moss 101",
+        "decision": "accept",
+        "rationale": "Independent recomputation agrees.",
+        "evidence": "B2:B4 sums to 19550 cents"
+      }
+    ],
+    "release_id": 3,
+    "approved_brief_revision": 2,
+    "guideline_revision": 1,
+    "rubric_revision": 1,
+    "quotas": {
+      "7": 1
+    },
+    "release_scope": "pilot",
+    "audit_plan": "Census through 500 items. Otherwise one frozen simple random sample of 500, 95% one-sided Wilson lower bound ≥ 98%. Decisions expire after seven demo days.",
+    "gates": [
+      {
+        "criterion": "Schema and required tool evidence",
+        "passed": true
+      },
+      {
+        "criterion": "Contract tool allowlist",
+        "passed": true
+      },
+      {
+        "criterion": "Independent approvals",
+        "passed": true
+      },
+      {
+        "criterion": "Corrected client returns",
+        "passed": true
+      },
+      {
+        "criterion": "Frozen task source inputs",
+        "passed": true
+      },
+      {
+        "criterion": "Critical findings and prohibited identifiers",
+        "passed": true
+      },
+      {
+        "criterion": "Active rights and consent",
+        "passed": true
+      },
+      {
+        "criterion": "Batch containment",
+        "passed": true
+      },
+      {
+        "criterion": "Disjoint split groups",
+        "passed": true
+      },
+      {
+        "criterion": "Disjoint canonical source identities",
+        "passed": true
+      },
+      {
+        "criterion": "Contracted release quotas",
+        "passed": true
+      },
+      {
+        "criterion": "Fresh independent probability audit",
+        "passed": true
+      }
+    ],
+    "frozen_items": [
+      {
+        "task_id": 5098,
+        "attempt_id": 5002,
+        "correct": 1,
+        "auditor_id": 132,
+        "client_decision": "accepted",
+        "feedback": "Correct and reproducible."
+      }
+    ],
+    "ledger": [
+      {
+        "id": 40004,
+        "kind": "cost",
+        "amount_cents": 694,
+        "source_key": "handling-5001",
+        "event_at": "2026-12-01T00:00:00Z"
+      },
+      {
+        "id": 40005,
+        "kind": "cost",
+        "amount_cents": 265,
+        "source_key": "review-5001-101",
+        "event_at": "2026-12-01T00:00:00Z"
+      },
+      {
+        "id": 40006,
+        "kind": "cost",
+        "amount_cents": 694,
+        "source_key": "handling-5002",
+        "event_at": "2026-12-01T00:00:00Z"
+      },
+      {
+        "id": 40007,
+        "kind": "cost",
+        "amount_cents": 265,
+        "source_key": "review-5002-101",
+        "event_at": "2026-12-01T00:00:00Z"
+      },
+      {
+        "id": 40008,
+        "kind": "cost",
+        "amount_cents": 283,
+        "source_key": "audit-5",
+        "event_at": "2026-12-01T00:00:00Z"
+      },
+      {
+        "id": 40009,
+        "kind": "revenue",
+        "amount_cents": 3000,
+        "source_key": "client-accept-5098",
+        "event_at": "2026-12-01T00:00:00Z"
+      }
+    ],
+    "incremental_cost_cents": 2201,
+    "incremental_revenue_cents": 3000,
+    "contribution_cents": 799,
+    "checksum_readback": {
+      "label": "Synthetic data • Portfolio simulation",
+      "release": "Browser independent pilot",
+      "version": 1,
+      "records": 1,
+      "formats": [
+        "CSV",
+        "JSONL",
+        "Parquet"
+      ],
+      "verified_checksums": 11,
+      "passed": true
+    },
+    "restart": {
+      "label": "Synthetic data • Portfolio simulation",
+      "passed": true,
+      "release_id": 3,
+      "byte_identical_after_restart": true
+    }
+  },
+  "archived": {
+    "original_report_run_id": "6d3c73a429c6200d",
+    "original_baseline": {
+      "accepted_tasks": 142,
+      "earned_cents": 300000,
+      "cost_cents": 362183,
+      "contribution_cents": -62183
+    },
+    "original_corrected": {
+      "accepted_tasks": 143,
+      "earned_cents": 303000,
+      "cost_cents": 364083,
+      "contribution_cents": -61083
+    },
+    "original_cost_cents": 1900,
+    "original_contribution_cents": 1100,
+    "prior_audit_after": {
+      "accepted_tasks": 143,
+      "earned_cents": 303000,
+      "cost_cents": 364384,
+      "contribution_cents": -61384
+    },
+    "prior_audit_task": 799
+  }
+}

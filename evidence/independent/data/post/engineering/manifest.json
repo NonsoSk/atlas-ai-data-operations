@@ -1,0 +1,31 @@
+{
+  "source": {
+    "profile": "demo",
+    "generator_version": 2,
+    "seed": 42,
+    "baseline_content_sha256": "1d8a5652ef471d5bad98bccddbc9e8e90898868a7634ab244d9f49120924fcb1",
+    "selection": "attempt_id ascending",
+    "limit": 100
+  },
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "schema_version": 1,
+  "rows": 100,
+  "columns": [
+    "attempt_id",
+    "task_id",
+    "project",
+    "domain",
+    "submitted_at",
+    "attempt_no",
+    "status",
+    "active_minutes",
+    "source",
+    "answer"
+  ],
+  "sha256": {
+    "attempts-v1.csv": "b4f88e0bdc98494a98a8d50586abe31da3e32edba7522274bd30da762376f8b5",
+    "attempts-v1.jsonl": "2a7bfe0d0c901f65d0dfcdedf0769f684439eb5d7299188a7bbf37c3918c5d4e",
+    "attempts-v1.parquet": "ad362a705cee653ac7cb81a5cf10e9732040e5fdade42a9d6ab355ef87a3a908"
+  },
+  "purpose": "Engineering sample from ordered historical attempts, including unresolved cases. Internal simulation only."
+}

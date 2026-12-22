@@ -1,0 +1,85 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "steps": [
+    {
+      "step": "Python regression suite",
+      "passed": true,
+      "seconds": 22.013
+    },
+    {
+      "step": "Frontend tests",
+      "passed": true,
+      "seconds": 0.305
+    },
+    {
+      "step": "TypeScript and production build",
+      "passed": true,
+      "seconds": 2.034
+    },
+    {
+      "step": "Cross-role pilot, accessibility and restart",
+      "passed": true,
+      "seconds": 12.126
+    },
+    {
+      "step": "Precise annotations",
+      "passed": true,
+      "seconds": 5.391
+    },
+    {
+      "step": "Language consent and audio",
+      "passed": true,
+      "seconds": 3.621
+    },
+    {
+      "step": "Mapped dataset and release handoff",
+      "passed": true,
+      "seconds": 3.509
+    },
+    {
+      "step": "Research interactions",
+      "passed": true,
+      "seconds": 4.962
+    },
+    {
+      "step": "Transactional and specialist controls",
+      "passed": true,
+      "seconds": 19.77
+    },
+    {
+      "step": "Keyboard, navigation, filters and export controls",
+      "passed": true,
+      "seconds": 6.566
+    },
+    {
+      "step": "validate",
+      "passed": true,
+      "seconds": 0.081
+    },
+    {
+      "step": "report",
+      "passed": true,
+      "seconds": 0.413
+    },
+    {
+      "step": "backup",
+      "passed": true,
+      "seconds": 0.069
+    },
+    {
+      "step": "restore-test",
+      "passed": true,
+      "seconds": 0.068
+    },
+    {
+      "step": "Benchmark archive readback",
+      "passed": true,
+      "seconds": 0.498
+    },
+    {
+      "step": "Repository document links",
+      "passed": true,
+      "seconds": 0.028
+    }
+  ]
+}

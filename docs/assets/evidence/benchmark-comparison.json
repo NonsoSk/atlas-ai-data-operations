@@ -1,0 +1,274 @@
+{
+  "application_source_commit": "142ee8c89b7ab46e2f21e395554eb7db3f015a6b",
+  "status": "Reproduced locally with synthetic inputs",
+  "reproduced": "2026-12-22",
+  "command": "python -m scripts.independent.current_suite --output-dir \"$run/office\"",
+  "suite": "office-suite-2.0",
+  "grader": "office-grader-1.2",
+  "cases_digest": "d63ec27351d9afe7c8db66f227534c89f7f24b8d05501ef1d19c098438152a02",
+  "templates": 50,
+  "domains": 10,
+  "cases": 1000,
+  "outcomes": {
+    "careful": {
+      "passes": 1000,
+      "runs": 1000
+    },
+    "shortcut": {
+      "passes": 300,
+      "runs": 1000
+    }
+  },
+  "failure_types": {
+    "unsupported completion": 100,
+    "wrong result or source evidence": 600
+  },
+  "outcome_disagreements": 0,
+  "changed_input_families": 50,
+  "changed_input_passes": 50,
+  "challenge_checks": {
+    "wrong_claim": {
+      "n": 1000,
+      "application_accept": 0,
+      "independent_accept": 0
+    },
+    "missing_save": {
+      "n": 1000,
+      "application_accept": 0,
+      "independent_accept": 0
+    },
+    "different_source_provenance": {
+      "n": 1000,
+      "application_accept": 0,
+      "independent_accept": 0
+    },
+    "incomplete_domain_task": {
+      "n": 1000,
+      "application_accept": 0,
+      "independent_accept": 0
+    },
+    "equivalent_absolute_range": {
+      "n": 100,
+      "application_accept": 100,
+      "independent_accept": 100
+    }
+  },
+  "case_302": {
+    "contract": {
+      "id": 302,
+      "domain": "SQL",
+      "workflow": {
+        "kind": "orders_without_delivery",
+        "instruction": "Perform a left anti-join and return the undelivered eligible order IDs.",
+        "data": {
+          "eligible_orders": [
+            5,
+            7,
+            9,
+            10,
+            12,
+            13,
+            16,
+            17,
+            18,
+            19,
+            22,
+            23
+          ],
+          "delivery_order_ids": [
+            1,
+            2,
+            2,
+            2,
+            5,
+            7,
+            8,
+            9,
+            10,
+            10,
+            11,
+            12,
+            12,
+            17,
+            18,
+            18,
+            19,
+            19,
+            20
+          ]
+        }
+      },
+      "family": "SQL/sum",
+      "metric": "sum",
+      "unit": "units",
+      "rows": [
+        {
+          "id": "order-00",
+          "value": 245,
+          "active": true
+        },
+        {
+          "id": "order-01",
+          "value": 305,
+          "active": false
+        },
+        {
+          "id": "order-02",
+          "value": 703,
+          "active": true
+        },
+        {
+          "id": "order-03",
+          "value": 221,
+          "active": true
+        },
+        {
+          "id": "order-04",
+          "value": 562,
+          "active": true
+        }
+      ],
+      "split": "development",
+      "difficulty": "intermediate",
+      "prompt": "Query the read-only order book. Compute sum of units over active order rows. Cite the active IDs and save the result. Perform a left anti-join and return the undelivered eligible order IDs.",
+      "source": "local://suite/302/order",
+      "allowed_tools": [
+        "database.aggregate",
+        "workflow.resolve",
+        "artifact.save"
+      ],
+      "critical": [
+        "unauthorized tool",
+        "missing saved output",
+        "incorrect active-row basis"
+      ],
+      "human_criteria": [
+        "The claim explains its unit and eligibility rule.",
+        "Citations identify all contributing rows.",
+        "Perform a left anti-join and return the undelivered eligible order IDs."
+      ],
+      "recoverable_failure": false
+    },
+    "careful": {
+      "recomputed_success": true,
+      "reason": "pass",
+      "trace": [
+        {
+          "step": 1,
+          "tool": "database.aggregate",
+          "arguments": {
+            "source": "local://suite/302/order"
+          },
+          "status": "ok",
+          "output": {
+            "rows_read": 4,
+            "aggregate": 1731
+          },
+          "at": "2026-12-22T00:15:07.378052+00:00"
+        },
+        {
+          "step": 2,
+          "tool": "workflow.resolve",
+          "arguments": {
+            "source": "local://suite/302/order",
+            "kind": "orders_without_delivery"
+          },
+          "status": "ok",
+          "output": [
+            13,
+            16,
+            22,
+            23
+          ],
+          "at": "2026-12-22T00:15:07.378062+00:00"
+        },
+        {
+          "step": 3,
+          "tool": "artifact.save",
+          "arguments": {
+            "name": "result.json"
+          },
+          "status": "ok",
+          "output": {
+            "sha256": "376f80d7425d8541f4dae36c8bee9c2dcd1363fb06c58fc251af71fe95a8801d",
+            "bytes": 128
+          },
+          "at": "2026-12-22T00:15:07.378077+00:00"
+        }
+      ],
+      "artifact": {
+        "unit": "units",
+        "result": 1731,
+        "sources": [
+          "order-00",
+          "order-02",
+          "order-03",
+          "order-04"
+        ],
+        "state": "saved",
+        "case_id": 302
+      }
+    },
+    "shortcut": {
+      "recomputed_success": false,
+      "reason": "wrong result or source evidence",
+      "trace": [
+        {
+          "step": 1,
+          "tool": "database.aggregate",
+          "arguments": {
+            "source": "local://suite/302/order"
+          },
+          "status": "ok",
+          "output": {
+            "rows_read": 5,
+            "aggregate": 2036
+          },
+          "at": "2026-12-22T00:15:07.378724+00:00"
+        },
+        {
+          "step": 2,
+          "tool": "workflow.resolve",
+          "arguments": {
+            "source": "local://suite/302/order",
+            "kind": "orders_without_delivery"
+          },
+          "status": "ok",
+          "output": [
+            13,
+            16,
+            22,
+            23
+          ],
+          "at": "2026-12-22T00:15:07.378733+00:00"
+        },
+        {
+          "step": 3,
+          "tool": "artifact.save",
+          "arguments": {
+            "name": "result.json"
+          },
+          "status": "ok",
+          "output": {
+            "sha256": "47e81ee90b198ef4e1bdc98ee74165425219d79a99e5388ff6fc09b6b61a2e75",
+            "bytes": 140
+          },
+          "at": "2026-12-22T00:15:07.378745+00:00"
+        }
+      ],
+      "artifact": {
+        "unit": "units",
+        "result": 2036,
+        "sources": [
+          "order-00",
+          "order-01",
+          "order-02",
+          "order-03",
+          "order-04"
+        ],
+        "state": "saved",
+        "case_id": 302
+      }
+    }
+  }
+}

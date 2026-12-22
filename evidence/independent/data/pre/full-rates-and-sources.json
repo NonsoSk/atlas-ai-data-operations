@@ -1,0 +1,94 @@
+{
+  "source": "data/full/baseline.sqlite",
+  "profile": "full",
+  "generator_version": 3,
+  "locator_definition": "Matches title source case, registered template asset and exact case-appropriate region.",
+  "locators": {
+    "trend.svg": {
+      "nonempty_citations": 59724
+    },
+    "inventory.sqlite": {
+      "nonempty_citations": 59071
+    },
+    "inspection.png": {
+      "nonempty_citations": 59605
+    },
+    "policy.txt": {
+      "nonempty_citations": 119257
+    },
+    "actions.json": {
+      "nonempty_citations": 59762
+    },
+    "signal.wav": {
+      "nonempty_citations": 59323
+    },
+    "invoice.csv": {
+      "nonempty_citations": 59378
+    }
+  },
+  "charges": {
+    "attempt": {
+      "paid_service_lines": 500000,
+      "posted_cents": 472666186,
+      "decimal_repriced_cents": 472666197,
+      "different_lines": 79,
+      "absolute_difference_cents": 79,
+      "delta_cents": -11,
+      "ties_with_difference": 79
+    },
+    "review": {
+      "paid_service_lines": 350000,
+      "posted_cents": 111521142,
+      "decimal_repriced_cents": 111521142,
+      "different_lines": 0,
+      "absolute_difference_cents": 0,
+      "delta_cents": 0,
+      "ties_with_difference": 0
+    }
+  },
+  "decimal_examples": [
+    {
+      "ledger_id": 67504,
+      "posted": 979,
+      "decimal": 978,
+      "exact_numerator": 3522600,
+      "exact_denominator": 3600
+    },
+    {
+      "ledger_id": 196776,
+      "posted": 943,
+      "decimal": 944,
+      "exact_numerator": 3396600,
+      "exact_denominator": 3600
+    },
+    {
+      "ledger_id": 307144,
+      "posted": 1669,
+      "decimal": 1670,
+      "exact_numerator": 6010200,
+      "exact_denominator": 3600
+    },
+    {
+      "ledger_id": 326592,
+      "posted": 1691,
+      "decimal": 1690,
+      "exact_numerator": 6085800,
+      "exact_denominator": 3600
+    },
+    {
+      "ledger_id": 384064,
+      "posted": 481,
+      "decimal": 480,
+      "exact_numerator": 1729800,
+      "exact_denominator": 3600
+    },
+    {
+      "ledger_id": 410576,
+      "posted": 717,
+      "decimal": 718,
+      "exact_numerator": 2583000,
+      "exact_denominator": 3600
+    }
+  ],
+  "rounding": "Compare exact integer-rational ties-to-even with historically recorded whole cents."
+}

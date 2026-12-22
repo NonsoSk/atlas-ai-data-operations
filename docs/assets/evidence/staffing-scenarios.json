@@ -1,0 +1,184 @@
+{
+  "profile": "Synthetic Northstar contract",
+  "workbook_sha256": "4f7aca4b64f88216867ccf5857d286b16820daa955e881c1b33e7c117d1b9a64",
+  "workbook": {
+    "Baseline": {
+      "case": "Baseline",
+      "changed_assumptions": {},
+      "reviewers": 27,
+      "days": 40,
+      "accepted_tasks": 35882,
+      "gap": 14118,
+      "cost_usd": 804189.72,
+      "earned_usd": 1076460,
+      "profit_usd": 272270.28,
+      "binding_attempt_capacity": "reviewer",
+      "max_attempts": {
+        "contributor": 72150,
+        "specialist": 60804,
+        "reviewer": 42215,
+        "budget": 78977
+      }
+    },
+    "Overtime": {
+      "case": "Overtime",
+      "changed_assumptions": {},
+      "reviewers": 27,
+      "days": 40,
+      "accepted_tasks": 44853,
+      "gap": 5147,
+      "cost_usd": 1080445.28,
+      "earned_usd": 1345590,
+      "profit_usd": 265144.72,
+      "binding_attempt_capacity": "reviewer",
+      "max_attempts": {
+        "contributor": 90187,
+        "specialist": 76005,
+        "reviewer": 52769,
+        "budget": 71928
+      }
+    },
+    "Twelve more reviewers": {
+      "case": "Twelve more reviewers",
+      "changed_assumptions": {},
+      "reviewers": 39,
+      "days": 40,
+      "accepted_tasks": 50000,
+      "gap": 0,
+      "cost_usd": 1098409.13,
+      "earned_usd": 1500000,
+      "profit_usd": 401590.87,
+      "binding_attempt_capacity": "specialist",
+      "max_attempts": {
+        "contributor": 72150,
+        "specialist": 60804,
+        "reviewer": 60978,
+        "budget": 78838
+      }
+    },
+    "Ten-day extension": {
+      "case": "Ten-day extension",
+      "changed_assumptions": {},
+      "reviewers": 27,
+      "days": 50,
+      "accepted_tasks": 45084,
+      "gap": 4916,
+      "cost_usd": 994353.22,
+      "earned_usd": 1352520,
+      "profit_usd": 358166.78,
+      "binding_attempt_capacity": "reviewer",
+      "max_attempts": {
+        "contributor": 90650,
+        "specialist": 76395,
+        "reviewer": 53040,
+        "budget": 78977
+      }
+    },
+    "37 reviewers": {
+      "case": "Baseline",
+      "changed_assumptions": {
+        "C16": 37
+      },
+      "reviewers": 37,
+      "days": 40,
+      "accepted_tasks": 49173,
+      "gap": 827,
+      "cost_usd": 1080908.37,
+      "earned_usd": 1475190,
+      "profit_usd": 394281.63,
+      "binding_attempt_capacity": "reviewer",
+      "max_attempts": {
+        "contributor": 72150,
+        "specialist": 60804,
+        "reviewer": 57851,
+        "budget": 78861
+      }
+    },
+    "38 reviewers": {
+      "case": "Baseline",
+      "changed_assumptions": {
+        "C16": 38
+      },
+      "reviewers": 38,
+      "days": 40,
+      "accepted_tasks": 50000,
+      "gap": 0,
+      "cost_usd": 1098205.13,
+      "earned_usd": 1500000,
+      "profit_usd": 401794.87,
+      "binding_attempt_capacity": "reviewer",
+      "max_attempts": {
+        "contributor": 72150,
+        "specialist": 60804,
+        "reviewer": 59414,
+        "budget": 78849
+      }
+    },
+    "39 reviewers at 80% yield": {
+      "case": "Twelve more reviewers",
+      "changed_assumptions": {
+        "C38": 0.8
+      },
+      "reviewers": 39,
+      "days": 40,
+      "accepted_tasks": 48643,
+      "gap": 1357,
+      "cost_usd": 1133191.92,
+      "earned_usd": 1459290,
+      "profit_usd": 326098.08,
+      "binding_attempt_capacity": "specialist",
+      "max_attempts": {
+        "contributor": 72150,
+        "specialist": 60804,
+        "reviewer": 60978,
+        "budget": 78838
+      }
+    },
+    "39 reviewers at 25% complex": {
+      "case": "Twelve more reviewers",
+      "changed_assumptions": {
+        "C33": 0.25
+      },
+      "reviewers": 39,
+      "days": 40,
+      "accepted_tasks": 45481,
+      "gap": 4519,
+      "cost_usd": 1018378.2,
+      "earned_usd": 1364430,
+      "profit_usd": 346051.8,
+      "binding_attempt_capacity": "specialist",
+      "max_attempts": {
+        "contributor": 70707,
+        "specialist": 53508,
+        "reviewer": 60978,
+        "budget": 77733
+      }
+    }
+  },
+  "monte_carlo": {
+    "Baseline": {
+      "mean_accepted": 35849,
+      "reached_target": 0,
+      "trials": 1500,
+      "seed": 42
+    },
+    "Overtime": {
+      "mean_accepted": 44626,
+      "reached_target": 142,
+      "trials": 1500,
+      "seed": 42
+    },
+    "Twelve more reviewers": {
+      "mean_accepted": 48029,
+      "reached_target": 640,
+      "trials": 1500,
+      "seed": 42
+    },
+    "Ten-day extension": {
+      "mean_accepted": 44828,
+      "reached_target": 160,
+      "trials": 1500,
+      "seed": 42
+    }
+  }
+}

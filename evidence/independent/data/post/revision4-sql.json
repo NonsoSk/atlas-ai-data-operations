@@ -1,0 +1,763 @@
+{
+  "source": "data/independent-audit-v4-full/atlas.sqlite",
+  "config": {
+    "clearance_days": 0,
+    "defect_rate": 0.085,
+    "end_date": "2026-11-30",
+    "generator_version": 4,
+    "locale": "en",
+    "profile": "full",
+    "seed": 42,
+    "time_sigma": 0.42,
+    "volume": 500000
+  },
+  "stored_content_sha256": "fb7fd6db1696ac655a0bbaf3d43718663822b4bb43a8205a61fadd2a60872c3f",
+  "python": "3.14.8",
+  "sqlite": "3.50.4",
+  "host": "darwin",
+  "query_seconds": 20.269,
+  "results": {
+    "roles": [
+      {
+        "role": "admin",
+        "users": 1
+      },
+      {
+        "role": "client",
+        "users": 10
+      },
+      {
+        "role": "contributor",
+        "users": 2500
+      },
+      {
+        "role": "executive",
+        "users": 1
+      },
+      {
+        "role": "expert",
+        "users": 100
+      },
+      {
+        "role": "finance",
+        "users": 1
+      },
+      {
+        "role": "lead",
+        "users": 25
+      },
+      {
+        "role": "operations",
+        "users": 1
+      },
+      {
+        "role": "qa",
+        "users": 1
+      },
+      {
+        "role": "reviewer",
+        "users": 250
+      }
+    ],
+    "grain": [
+      {
+        "clients": 10,
+        "projects": 30,
+        "domains": 20,
+        "tasks": 493833,
+        "attempts": 500000,
+        "attempted_tasks": 493733,
+        "reviews": 350000,
+        "reviewed_attempts": 300000,
+        "payments": 100000,
+        "deliveries": 201746,
+        "calendar_days": 548,
+        "calendar_months": 18
+      }
+    ],
+    "step_distributions": [
+      {
+        "attempt_no": 1,
+        "attempts": 493733,
+        "first_source_id": 1,
+        "mean_minutes": 18.88652409298143
+      },
+      {
+        "attempt_no": 2,
+        "attempts": 6267,
+        "first_source_id": 72,
+        "mean_minutes": 19.581123344502952
+      }
+    ],
+    "review_assignment": [
+      {
+        "id_residue": 0,
+        "attempts": 50000,
+        "decisions": 35023,
+        "reviewed": 30078,
+        "corrections": 608
+      },
+      {
+        "id_residue": 1,
+        "attempts": 50000,
+        "decisions": 35119,
+        "reviewed": 30112,
+        "corrections": 632
+      },
+      {
+        "id_residue": 2,
+        "attempts": 50000,
+        "decisions": 35021,
+        "reviewed": 29974,
+        "corrections": 602
+      },
+      {
+        "id_residue": 3,
+        "attempts": 50000,
+        "decisions": 35001,
+        "reviewed": 30051,
+        "corrections": 637
+      },
+      {
+        "id_residue": 4,
+        "attempts": 50000,
+        "decisions": 34918,
+        "reviewed": 29862,
+        "corrections": 641
+      },
+      {
+        "id_residue": 5,
+        "attempts": 50000,
+        "decisions": 35042,
+        "reviewed": 29990,
+        "corrections": 614
+      },
+      {
+        "id_residue": 6,
+        "attempts": 50000,
+        "decisions": 34906,
+        "reviewed": 29898,
+        "corrections": 643
+      },
+      {
+        "id_residue": 7,
+        "attempts": 50000,
+        "decisions": 35017,
+        "reviewed": 30067,
+        "corrections": 634
+      },
+      {
+        "id_residue": 8,
+        "attempts": 50000,
+        "decisions": 34823,
+        "reviewed": 29888,
+        "corrections": 596
+      },
+      {
+        "id_residue": 9,
+        "attempts": 50000,
+        "decisions": 35130,
+        "reviewed": 30080,
+        "corrections": 660
+      }
+    ],
+    "review_conflict": [
+      {
+        "votes": 350000,
+        "self_votes": 0,
+        "role_mismatches": 0,
+        "before_submit": 0
+      }
+    ],
+    "inconsistent_links": [
+      {
+        "ledger_task_project_mismatch": 0,
+        "invalid_delivery": 0,
+        "premature_attempt": 0,
+        "premature_rework": 0,
+        "unreviewed_accept": 0,
+        "quota_mismatch": 0
+      }
+    ],
+    "economic_closure": [
+      {
+        "transactions": 100000,
+        "paid_cents": 585405289,
+        "allocated_cents": 585405289,
+        "invalid": 0
+      }
+    ],
+    "revenue": [
+      {
+        "delivered": 201746,
+        "accepted": 187619,
+        "posted_cents": 465135200,
+        "recomputed_cents": 465135200.0,
+        "invalid": 0
+      }
+    ],
+    "payroll_by_role": [
+      {
+        "role": "contributor",
+        "earners": 2500,
+        "paid_workers": 2500,
+        "earned_lines": 500000,
+        "earned_cents": 477859620,
+        "payment_count": 59600,
+        "paid_cents": 474083309,
+        "unsettled_older_than_90d_cents": 0
+      },
+      {
+        "role": "reviewer",
+        "earners": 250,
+        "paid_workers": 250,
+        "earned_lines": 350000,
+        "earned_cents": 112229625,
+        "payment_count": 40400,
+        "paid_cents": 111321980,
+        "unsettled_older_than_90d_cents": 0
+      }
+    ],
+    "client_returns": [
+      {
+        "prior_returns": 6971,
+        "internally_accepted": 6971,
+        "no_later_attempt": 6971,
+        "already_billed": 0
+      }
+    ],
+    "declared_skill": [
+      {
+        "role": "contributor",
+        "activities": 500000,
+        "declared_primary_domain_matches": 500000
+      },
+      {
+        "role": "reviewer",
+        "activities": 350000,
+        "declared_primary_domain_matches": 350000
+      }
+    ],
+    "time_coverage": [
+      {
+        "first_submission": "2025-06-02T01:06:42Z",
+        "last_submission": "2026-11-30T15:53:54Z",
+        "observed_months": 18,
+        "final_six_days_attempts": 5140
+      }
+    ],
+    "monthly_work": [
+      {
+        "month": "2025-06",
+        "attempts": 26530,
+        "average_effort": 23.14,
+        "average_wait": 242.66
+      },
+      {
+        "month": "2025-07",
+        "attempts": 28540,
+        "average_effort": 20.69,
+        "average_wait": 215.32
+      },
+      {
+        "month": "2025-08",
+        "attempts": 26250,
+        "average_effort": 18.68,
+        "average_wait": 229.77
+      },
+      {
+        "month": "2025-09",
+        "attempts": 27960,
+        "average_effort": 18.3,
+        "average_wait": 258.97
+      },
+      {
+        "month": "2025-10",
+        "attempts": 28530,
+        "average_effort": 18.09,
+        "average_wait": 214.62
+      },
+      {
+        "month": "2025-11",
+        "attempts": 25100,
+        "average_effort": 18.02,
+        "average_wait": 237.09
+      },
+      {
+        "month": "2025-12",
+        "attempts": 28100,
+        "average_effort": 18.12,
+        "average_wait": 266.77
+      },
+      {
+        "month": "2026-01",
+        "attempts": 26390,
+        "average_effort": 18.1,
+        "average_wait": 237.66
+      },
+      {
+        "month": "2026-02",
+        "attempts": 25110,
+        "average_effort": 18.1,
+        "average_wait": 240.69
+      },
+      {
+        "month": "2026-03",
+        "attempts": 27960,
+        "average_effort": 18.08,
+        "average_wait": 259.47
+      },
+      {
+        "month": "2026-04",
+        "attempts": 27390,
+        "average_effort": 18.09,
+        "average_wait": 219.85
+      },
+      {
+        "month": "2026-05",
+        "attempts": 25240,
+        "average_effort": 18.04,
+        "average_wait": 260.05
+      },
+      {
+        "month": "2026-06",
+        "attempts": 27970,
+        "average_effort": 18.07,
+        "average_wait": 263.71
+      },
+      {
+        "month": "2026-07",
+        "attempts": 28530,
+        "average_effort": 18.1,
+        "average_wait": 214.84
+      },
+      {
+        "month": "2026-08",
+        "attempts": 26810,
+        "average_effort": 18.05,
+        "average_wait": 270.14
+      },
+      {
+        "month": "2026-09",
+        "attempts": 34930,
+        "average_effort": 21.29,
+        "average_wait": 225.15
+      },
+      {
+        "month": "2026-10",
+        "attempts": 31840,
+        "average_effort": 20.09,
+        "average_wait": 222.71
+      },
+      {
+        "month": "2026-11",
+        "attempts": 26820,
+        "average_effort": 18.1,
+        "average_wait": 295.21
+      }
+    ],
+    "project_distribution": [
+      {
+        "project_id": 2,
+        "attempts": 71190,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 3,
+        "attempts": 44580,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 4,
+        "attempts": 32860,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 5,
+        "attempts": 27770,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 1,
+        "attempts": 26970,
+        "covered_domains": 15
+      },
+      {
+        "project_id": 6,
+        "attempts": 23520,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 7,
+        "attempts": 21520,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 8,
+        "attempts": 19070,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 9,
+        "attempts": 17340,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 10,
+        "attempts": 15540,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 11,
+        "attempts": 15090,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 12,
+        "attempts": 14410,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 13,
+        "attempts": 12890,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 15,
+        "attempts": 12200,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 14,
+        "attempts": 11990,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 16,
+        "attempts": 11140,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 17,
+        "attempts": 10890,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 18,
+        "attempts": 10310,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 19,
+        "attempts": 10020,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 20,
+        "attempts": 9510,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 21,
+        "attempts": 9150,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 23,
+        "attempts": 9150,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 22,
+        "attempts": 9040,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 24,
+        "attempts": 8660,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 27,
+        "attempts": 7930,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 26,
+        "attempts": 7680,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 25,
+        "attempts": 7590,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 28,
+        "attempts": 7510,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 29,
+        "attempts": 7320,
+        "covered_domains": 3
+      },
+      {
+        "project_id": 30,
+        "attempts": 7160,
+        "covered_domains": 3
+      }
+    ],
+    "incidents": [
+      {
+        "period": "comparison",
+        "cohort": "Cedar",
+        "guideline_version": 1,
+        "primary_attempts": 1867,
+        "primary_returns": 189,
+        "missing_evidence": 86
+      },
+      {
+        "period": "comparison",
+        "cohort": "Harbor",
+        "guideline_version": 1,
+        "primary_attempts": 2078,
+        "primary_returns": 252,
+        "missing_evidence": 101
+      },
+      {
+        "period": "comparison",
+        "cohort": "Juniper",
+        "guideline_version": 1,
+        "primary_attempts": 1829,
+        "primary_returns": 196,
+        "missing_evidence": 68
+      },
+      {
+        "period": "comparison",
+        "cohort": "Meridian",
+        "guideline_version": 1,
+        "primary_attempts": 1281,
+        "primary_returns": 153,
+        "missing_evidence": 56
+      },
+      {
+        "period": "guideline incident",
+        "cohort": "Cedar",
+        "guideline_version": 1,
+        "primary_attempts": 1783,
+        "primary_returns": 209,
+        "missing_evidence": 81
+      },
+      {
+        "period": "guideline incident",
+        "cohort": "Harbor",
+        "guideline_version": 1,
+        "primary_attempts": 1920,
+        "primary_returns": 222,
+        "missing_evidence": 75
+      },
+      {
+        "period": "guideline incident",
+        "cohort": "Juniper",
+        "guideline_version": 2,
+        "primary_attempts": 1756,
+        "primary_returns": 561,
+        "missing_evidence": 231
+      },
+      {
+        "period": "guideline incident",
+        "cohort": "Meridian",
+        "guideline_version": 1,
+        "primary_attempts": 1530,
+        "primary_returns": 191,
+        "missing_evidence": 57
+      },
+      {
+        "period": "recovery",
+        "cohort": "Cedar",
+        "guideline_version": 1,
+        "primary_attempts": 183,
+        "primary_returns": 23,
+        "missing_evidence": 8
+      },
+      {
+        "period": "recovery",
+        "cohort": "Harbor",
+        "guideline_version": 1,
+        "primary_attempts": 197,
+        "primary_returns": 20,
+        "missing_evidence": 8
+      },
+      {
+        "period": "recovery",
+        "cohort": "Juniper",
+        "guideline_version": 2,
+        "primary_attempts": 209,
+        "primary_returns": 23,
+        "missing_evidence": 7
+      },
+      {
+        "period": "recovery",
+        "cohort": "Meridian",
+        "guideline_version": 1,
+        "primary_attempts": 129,
+        "primary_returns": 12,
+        "missing_evidence": 3
+      }
+    ],
+    "active_effort_bins": [
+      {
+        "difficulty": 1,
+        "attempts": 262848,
+        "mean": 15.38,
+        "under_10": 55247,
+        "ten_to_thirty": 197623,
+        "thirty_to_sixty": 9882,
+        "sixty_plus": 96
+      },
+      {
+        "difficulty": 2,
+        "attempts": 167514,
+        "mean": 20.72,
+        "under_10": 11116,
+        "ten_to_thirty": 132734,
+        "thirty_to_sixty": 23051,
+        "sixty_plus": 613
+      },
+      {
+        "difficulty": 3,
+        "attempts": 69638,
+        "mean": 27.8,
+        "under_10": 952,
+        "ten_to_thirty": 44484,
+        "thirty_to_sixty": 22608,
+        "sixty_plus": 1594
+      }
+    ],
+    "backlog": [
+      {
+        "status": "accepted",
+        "tasks": 260383,
+        "oldest": "2025-06-01T00:00:00Z",
+        "mean_age_days": 270.11
+      },
+      {
+        "status": "disputed",
+        "tasks": 2972,
+        "oldest": "2025-06-01T00:10:00Z",
+        "mean_age_days": 259.62
+      },
+      {
+        "status": "open",
+        "tasks": 100,
+        "oldest": "2026-11-30T00:00:00Z",
+        "mean_age_days": 1.0
+      },
+      {
+        "status": "rework",
+        "tasks": 85299,
+        "oldest": "2025-06-01T00:13:00Z",
+        "mean_age_days": 267.18
+      },
+      {
+        "status": "submitted",
+        "tasks": 145079,
+        "oldest": "2025-06-01T00:04:00Z",
+        "mean_age_days": 269.49
+      }
+    ],
+    "source_groups": [
+      {
+        "tool": "audio",
+        "attempts": 62190,
+        "missing_source": 3012,
+        "case_references": 59178,
+        "line_references": 0
+      },
+      {
+        "tool": "chart",
+        "attempts": 62320,
+        "missing_source": 2931,
+        "case_references": 59389,
+        "line_references": 0
+      },
+      {
+        "tool": "document",
+        "attempts": 124893,
+        "missing_source": 6032,
+        "case_references": 118861,
+        "line_references": 0
+      },
+      {
+        "tool": "image",
+        "attempts": 62693,
+        "missing_source": 3013,
+        "case_references": 59680,
+        "line_references": 0
+      },
+      {
+        "tool": "screen",
+        "attempts": 62461,
+        "missing_source": 2953,
+        "case_references": 59508,
+        "line_references": 0
+      },
+      {
+        "tool": "spreadsheet",
+        "attempts": 62683,
+        "missing_source": 2979,
+        "case_references": 59704,
+        "line_references": 0
+      },
+      {
+        "tool": "sql",
+        "attempts": 62760,
+        "missing_source": 3089,
+        "case_references": 59671,
+        "line_references": 0
+      }
+    ],
+    "unique_people_props": [
+      {
+        "people": 2890,
+        "identities": 2890,
+        "distinct_names": 2890
+      }
+    ],
+    "actual_dates": [
+      {
+        "starts": "2025-06-01",
+        "closes": "2026-11-30",
+        "max_day_gap": 1
+      }
+    ],
+    "schedule_by_role": [
+      {
+        "event_kind": "attempt",
+        "booked": 500000,
+        "total_hours": 157460.25,
+        "overlaps": 0,
+        "time_or_duration_errors": 0,
+        "closed_shift": 0,
+        "local_date_mismatch": 0
+      },
+      {
+        "event_kind": "review",
+        "booked": 350000,
+        "total_hours": 32748.12,
+        "overlaps": 0,
+        "time_or_duration_errors": 0,
+        "closed_shift": 0,
+        "local_date_mismatch": 0
+      }
+    ],
+    "workweek": [
+      {
+        "weeks": 191166,
+        "over_weekly_hours": 0
+      }
+    ],
+    "foreign_key_violations": 0
+  }
+}

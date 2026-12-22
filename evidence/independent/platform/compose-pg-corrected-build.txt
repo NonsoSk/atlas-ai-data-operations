@@ -1,0 +1,86 @@
+Private registry credentials are ready in data/compose-registry.
+ Image atlascorrected-registry-init Building
+ Image atlascorrected-atlas Building
+#1 [internal] load local bake definitions
+#1 reading from stdin 961B done
+#1 DONE 0.0s
+
+#2 [atlas internal] load build definition from Dockerfile
+#2 transferring dockerfile: 586B done
+#2 DONE 0.0s
+
+#3 [registry-init internal] load metadata for docker.io/library/python:3.14-slim
+#3 DONE 0.8s
+
+#4 [registry-init internal] load .dockerignore
+#4 transferring context: 113B done
+#4 DONE 0.0s
+
+#5 [registry-init internal] load build context
+#5 transferring context: 13.52kB done
+#5 DONE 0.0s
+
+#6 [registry-init 1/5] FROM docker.io/library/python:3.14-slim@sha256:f184ac0582d6fbb935f7398493e0e2dc0a378afb0ee0ce9fe9cf42529e419f76
+#6 resolve docker.io/library/python:3.14-slim@sha256:f184ac0582d6fbb935f7398493e0e2dc0a378afb0ee0ce9fe9cf42529e419f76 0.0s done
+#6 DONE 0.0s
+
+#7 [atlas 2/5] WORKDIR /app
+#7 CACHED
+
+#8 [atlas 3/5] COPY requirements.lock .
+#8 CACHED
+
+#9 [atlas 4/5] RUN pip install --no-cache-dir -r requirements.lock && useradd --uid 10001 --create-home atlas && mkdir /data && chown atlas /data
+#9 CACHED
+
+#10 [atlas 5/5] COPY . .
+#10 CACHED
+
+#11 [atlas] exporting to image
+#11 exporting layers done
+#11 exporting manifest sha256:0a62219e4db1b869ac27bbb7ed875e5441d577e018eb3c9523962d800bd96022 done
+#11 exporting config sha256:3b1857362f03f0e5fa9389dcf679abd7ac0b591b7c44fc2893d08df27140e017 done
+#11 exporting attestation manifest sha256:aef27e8c48cf96b88878441f5d21b29acf992f6b1afa0b5bd17930dcf9496074 done
+#11 exporting manifest list sha256:006e0bc819fbbaccf4e200de9932b4d55d79055a5ef916f5590c22acbbaee6e2 done
+#11 naming to docker.io/library/atlascorrected-atlas:latest done
+#11 unpacking to docker.io/library/atlascorrected-atlas:latest done
+#11 DONE 0.0s
+
+#12 [registry-init] exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:0585ce27ea3d3f2f67dd4326cc181b2b179df2c91e79d3c1342f245f4a8ee5b0 done
+#12 exporting config sha256:18b07319302338fd6bc6d273cd317cbce6edd5bce45e81a312c40761dbe7815a done
+#12 exporting attestation manifest sha256:b2c844a78e8a1fac00efe0a219709b5cb71bff1c2892cb06bfcdb440fe8902bf 0.0s done
+#12 exporting manifest list sha256:505f6742c6a417322219bd65c2e52327ef44efeddb3f7224dfb7852313ff580a done
+#12 naming to docker.io/library/atlascorrected-registry-init:latest done
+#12 unpacking to docker.io/library/atlascorrected-registry-init:latest done
+#12 DONE 0.1s
+
+#13 [atlas] resolving provenance for metadata file
+#13 DONE 0.0s
+
+#14 [registry-init] resolving provenance for metadata file
+#14 DONE 0.0s
+ Image atlascorrected-registry-init Built
+ Image atlascorrected-atlas Built
+ Volume atlascorrected_pg-registry-data Creating
+ Volume atlascorrected_pg-registry-data Created
+ Container atlascorrected-registry-1 Creating
+ Container atlascorrected-registry-1 Created
+ Container atlascorrected-registry-init-1 Creating
+ Container atlascorrected-registry-init-1 Created
+ Container atlascorrected-atlas-1 Recreate
+ Container atlascorrected-atlas-1 Recreated
+ Container atlascorrected-registry-1 Starting
+ Container atlascorrected-registry-1 Started
+ Container atlascorrected-registry-1 Waiting
+ Container atlascorrected-registry-1 Healthy
+ Container atlascorrected-registry-init-1 Starting
+ Container atlascorrected-registry-init-1 Started
+ Container atlascorrected-registry-init-1 Waiting
+ Container atlascorrected-registry-init-1 Exited
+ Container atlascorrected-atlas-1 Starting
+ Container atlascorrected-atlas-1 Started
+ Container atlascorrected-atlas-1 Restarting
+ Container atlascorrected-atlas-1 Started
+Compose check passed: True

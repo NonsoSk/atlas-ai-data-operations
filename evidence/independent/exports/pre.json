@@ -1,0 +1,68 @@
+{
+  "packages": [
+    {
+      "id": 1,
+      "sha256": "619bc64d2331e0fa2d1597f138a7a8115945dc30fcb5ce8c2337f3fa14a21176",
+      "members": 11,
+      "distinct_tasks": 3,
+      "rows": 3,
+      "member_hashes_checked": 10,
+      "version": 1,
+      "failures": []
+    },
+    {
+      "id": 3,
+      "sha256": "1815ad1b0a8688bea91bf5fce4a0cc3a58f8120fce11d2ae0892a340804298ce",
+      "members": 11,
+      "distinct_tasks": 1,
+      "rows": 1,
+      "member_hashes_checked": 10,
+      "version": 1,
+      "failures": []
+    }
+  ],
+  "reports": [
+    {
+      "folder": "demo",
+      "source_digest": "5b1a07bd5ed35996",
+      "pdf_values": {
+        "Accepted tasks": "142",
+        "First-pass yield": "81.07%",
+        "Rework rate": "18.93%",
+        "Recognized revenue": "$3,000.00",
+        "Attributable cost": "$3,621.83",
+        "Recognized margin": "-20.73%",
+        "Audit accuracy": "100.00%",
+        "Client acceptance": "98.04%"
+      },
+      "milestones": 2,
+      "failures": []
+    },
+    {
+      "folder": "corrected-pilot",
+      "source_digest": "6d3c73a429c6200d",
+      "pdf_values": {
+        "Accepted tasks": "143",
+        "First-pass yield": "80.59%",
+        "Rework rate": "19.41%",
+        "Recognized revenue": "$3,030.00",
+        "Attributable cost": "$3,640.83",
+        "Recognized margin": "-20.16%",
+        "Audit accuracy": "100.00%",
+        "Client acceptance": "98.06%"
+      },
+      "milestones": 2,
+      "failures": []
+    }
+  ],
+  "historical_download_checked_against_recreated_pilot": {
+    "id": 3,
+    "sha256": "1815ad1b0a8688bea91bf5fce4a0cc3a58f8120fce11d2ae0892a340804298ce",
+    "members": 11,
+    "distinct_tasks": 1,
+    "rows": 1,
+    "member_hashes_checked": 10,
+    "version": 1,
+    "failures": []
+  }
+}

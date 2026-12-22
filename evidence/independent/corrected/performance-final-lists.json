@@ -1,0 +1,487 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "native_schema_revision": "0003_language_consent",
+  "source_generator_version": 5,
+  "source_content_sha256": "16456981245669de3c73dc601c6e4bcad513deafe3921581c2421d7a7204a7f4",
+  "suite": "lists",
+  "transport": "tcp",
+  "method": "Full FastAPI service over HTTP/1.1 TCP loopback through Uvicorn with background worker active. Ten separate authenticated lead sessions; response body parsed; SQLite warm cache; excludes browser rendering.",
+  "platform": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+  "python": "3.14.8",
+  "sqlite": "3.50.4",
+  "attempts": 500000,
+  "checks": {
+    "all": {
+      "throughput": {
+        "numerator": 13845,
+        "denominator": null,
+        "api_numerator": 13845,
+        "api_denominator": 50000,
+        "match": true
+      },
+      "gross_submissions": {
+        "numerator": 26970,
+        "denominator": null,
+        "api_numerator": 26970,
+        "api_denominator": null,
+        "match": true
+      },
+      "first_pass_yield": {
+        "numerator": 13479,
+        "denominator": 15780,
+        "api_numerator": 13479,
+        "api_denominator": 15780,
+        "match": true
+      },
+      "rework_rate": {
+        "numerator": 2152,
+        "denominator": 15780,
+        "api_numerator": 2152,
+        "api_denominator": 15780,
+        "match": true
+      },
+      "cost": {
+        "numerator": 34189162,
+        "denominator": 100,
+        "api_numerator": 34189162,
+        "api_denominator": 100,
+        "match": true
+      },
+      "recognized_revenue": {
+        "numerator": 29829000,
+        "denominator": 100,
+        "api_numerator": 29829000,
+        "api_denominator": 100,
+        "match": true
+      },
+      "margin": {
+        "numerator": -4360162,
+        "denominator": 29829000,
+        "api_numerator": -4360162,
+        "api_denominator": 29829000,
+        "match": true
+      },
+      "client_acceptance": {
+        "numerator": 9943,
+        "denominator": 10343,
+        "api_numerator": 9943,
+        "api_denominator": 10343,
+        "match": true
+      }
+    },
+    "domain": {
+      "throughput": {
+        "numerator": 818,
+        "denominator": null,
+        "api_numerator": 818,
+        "api_denominator": 50000,
+        "match": true
+      },
+      "gross_submissions": {
+        "numerator": 1660,
+        "denominator": null,
+        "api_numerator": 1660,
+        "api_denominator": null,
+        "match": true
+      },
+      "first_pass_yield": {
+        "numerator": 790,
+        "denominator": 963,
+        "api_numerator": 790,
+        "api_denominator": 963,
+        "match": true
+      },
+      "rework_rate": {
+        "numerator": 168,
+        "denominator": 963,
+        "api_numerator": 168,
+        "api_denominator": 963,
+        "match": true
+      },
+      "cost": {
+        "numerator": 1824646,
+        "denominator": 100,
+        "api_numerator": 1824646,
+        "api_denominator": 100,
+        "match": true
+      },
+      "recognized_revenue": {
+        "numerator": 1695000,
+        "denominator": 100,
+        "api_numerator": 1695000,
+        "api_denominator": 100,
+        "match": true
+      },
+      "margin": {
+        "numerator": -129646,
+        "denominator": 1695000,
+        "api_numerator": -129646,
+        "api_denominator": 1695000,
+        "match": true
+      },
+      "client_acceptance": {
+        "numerator": 565,
+        "denominator": 594,
+        "api_numerator": 565,
+        "api_denominator": 594,
+        "match": true
+      }
+    },
+    "cohort": {
+      "throughput": {
+        "numerator": 3346,
+        "denominator": null,
+        "api_numerator": 3346,
+        "api_denominator": 50000,
+        "match": true
+      },
+      "gross_submissions": {
+        "numerator": 7010,
+        "denominator": null,
+        "api_numerator": 7010,
+        "api_denominator": null,
+        "match": true
+      },
+      "first_pass_yield": {
+        "numerator": 3214,
+        "denominator": 4057,
+        "api_numerator": 3214,
+        "api_denominator": 4057,
+        "match": true
+      },
+      "rework_rate": {
+        "numerator": 801,
+        "denominator": 4057,
+        "api_numerator": 801,
+        "api_denominator": 4057,
+        "match": true
+      },
+      "cost": {
+        "numerator": 7772593,
+        "denominator": 100,
+        "api_numerator": 7772593,
+        "api_denominator": 100,
+        "match": true
+      },
+      "recognized_revenue": {
+        "numerator": 7074000,
+        "denominator": 100,
+        "api_numerator": 7074000,
+        "api_denominator": 100,
+        "match": true
+      },
+      "margin": {
+        "numerator": -698593,
+        "denominator": 7074000,
+        "api_numerator": -698593,
+        "api_denominator": 7074000,
+        "match": true
+      },
+      "client_acceptance": {
+        "numerator": 2358,
+        "denominator": 2454,
+        "api_numerator": 2358,
+        "api_denominator": 2454,
+        "match": true
+      }
+    },
+    "version_and_period": {
+      "throughput": {
+        "numerator": 1463,
+        "denominator": null,
+        "api_numerator": 1463,
+        "api_denominator": 50000,
+        "match": true
+      },
+      "gross_submissions": {
+        "numerator": 3460,
+        "denominator": null,
+        "api_numerator": 3460,
+        "api_denominator": null,
+        "match": true
+      },
+      "first_pass_yield": {
+        "numerator": 1369,
+        "denominator": 1965,
+        "api_numerator": 1369,
+        "api_denominator": 1965,
+        "match": true
+      },
+      "rework_rate": {
+        "numerator": 580,
+        "denominator": 1965,
+        "api_numerator": 580,
+        "api_denominator": 1965,
+        "match": true
+      },
+      "cost": {
+        "numerator": 3740422,
+        "denominator": 100,
+        "api_numerator": 3740422,
+        "api_denominator": 100,
+        "match": true
+      },
+      "recognized_revenue": {
+        "numerator": 3078000,
+        "denominator": 100,
+        "api_numerator": 3078000,
+        "api_denominator": 100,
+        "match": true
+      },
+      "margin": {
+        "numerator": -662422,
+        "denominator": 3078000,
+        "api_numerator": -662422,
+        "api_denominator": 3078000,
+        "match": true
+      },
+      "client_acceptance": {
+        "numerator": 1026,
+        "denominator": 1056,
+        "api_numerator": 1026,
+        "api_denominator": 1056,
+        "match": true
+      }
+    }
+  },
+  "measurements": {
+    "requirements": {
+      "path": "/api/modules/requirements?project_id=1&page=1",
+      "sessions": 10,
+      "distinct_authenticated_workers": 10,
+      "available_rows": 2,
+      "page_rows": 2,
+      "requests": 100,
+      "errors": 0,
+      "error_examples": [],
+      "p50_ms": 23.69,
+      "p95_ms": 41.83,
+      "max_ms": 45.47,
+      "target_p95_ms": 500,
+      "target_met": true,
+      "wall_seconds": 0.236
+    },
+    "projects": {
+      "path": "/api/modules/projects?project_id=1&page=1",
+      "sessions": 10,
+      "distinct_authenticated_workers": 10,
+      "available_rows": 2,
+      "page_rows": 2,
+      "requests": 100,
+      "errors": 0,
+      "error_examples": [],
+      "p50_ms": 24.1,
+      "p95_ms": 29.06,
+      "max_ms": 30.46,
+      "target_p95_ms": 500,
+      "target_met": true,
+      "wall_seconds": 0.228
+    },
+    "workforce": {
+      "path": "/api/modules/workforce?project_id=1&page=1",
+      "sessions": 10,
+      "distinct_authenticated_workers": 10,
+      "available_rows": 1,
+      "page_rows": 1,
+      "requests": 100,
+      "errors": 0,
+      "error_examples": [],
+      "p50_ms": 31.0,
+      "p95_ms": 42.87,
+      "max_ms": 44.25,
+      "target_p95_ms": 500,
+      "target_met": true,
+      "wall_seconds": 0.298
+    },
+    "tasks": {
+      "path": "/api/modules/tasks?project_id=1&page=1",
+      "sessions": 10,
+      "distinct_authenticated_workers": 10,
+      "available_rows": 26572,
+      "page_rows": 20,
+      "requests": 100,
+      "errors": 0,
+      "error_examples": [],
+      "p50_ms": 24.31,
+      "p95_ms": 37.27,
+      "max_ms": 40.08,
+      "target_p95_ms": 500,
+      "target_met": true,
+      "wall_seconds": 0.247
+    },
+    "review": {
+      "path": "/api/modules/review?project_id=1&page=1",
+      "sessions": 10,
+      "distinct_authenticated_workers": 10,
+      "available_rows": 26970,
+      "page_rows": 20,
+      "requests": 100,
+      "errors": 0,
+      "error_examples": [],
+      "p50_ms": 32.09,
+      "p95_ms": 41.48,
+      "max_ms": 46.36,
+      "target_p95_ms": 500,
+      "target_met": true,
+      "wall_seconds": 0.322
+    },
+    "quality": {
+      "path": "/api/modules/quality?project_id=1&page=1",
+      "sessions": 10,
+      "distinct_authenticated_workers": 10,
+      "available_rows": 40,
+      "page_rows": 20,
+      "requests": 100,
+      "errors": 0,
+      "error_examples": [],
+      "p50_ms": 26.0,
+      "p95_ms": 33.97,
+      "max_ms": 35.54,
+      "target_p95_ms": 500,
+      "target_met": true,
+      "wall_seconds": 0.249
+    },
+    "adjudication": {
+      "path": "/api/modules/adjudication?project_id=1&page=1",
+      "sessions": 10,
+      "distinct_authenticated_workers": 10,
+      "available_rows": 25,
+      "page_rows": 20,
+      "requests": 100,
+      "errors": 0,
+      "error_examples": [],
+      "p50_ms": 27.31,
+      "p95_ms": 36.13,
+      "max_ms": 39.75,
+      "target_p95_ms": 500,
+      "target_met": true,
+      "wall_seconds": 0.258
+    },
+    "benchmark": {
+      "path": "/api/modules/benchmark?project_id=1&page=1",
+      "sessions": 10,
+      "distinct_authenticated_workers": 10,
+      "available_rows": 0,
+      "page_rows": 0,
+      "requests": 100,
+      "errors": 0,
+      "error_examples": [],
+      "p50_ms": 23.07,
+      "p95_ms": 27.31,
+      "max_ms": 28.11,
+      "target_p95_ms": 500,
+      "target_met": true,
+      "wall_seconds": 0.224
+    },
+    "finance": {
+      "path": "/api/modules/finance?project_id=1&page=1",
+      "sessions": 10,
+      "distinct_authenticated_workers": 10,
+      "available_rows": 55792,
+      "page_rows": 20,
+      "requests": 100,
+      "errors": 0,
+      "error_examples": [],
+      "p50_ms": 33.51,
+      "p95_ms": 45.93,
+      "max_ms": 49.17,
+      "target_p95_ms": 500,
+      "target_met": true,
+      "wall_seconds": 0.343
+    },
+    "incidents": {
+      "path": "/api/modules/incidents?project_id=1&page=1",
+      "sessions": 10,
+      "distinct_authenticated_workers": 10,
+      "available_rows": 2,
+      "page_rows": 2,
+      "requests": 100,
+      "errors": 0,
+      "error_examples": [],
+      "p50_ms": 23.87,
+      "p95_ms": 29.98,
+      "max_ms": 32.13,
+      "target_p95_ms": 500,
+      "target_met": true,
+      "wall_seconds": 0.223
+    },
+    "datasets": {
+      "path": "/api/modules/datasets?project_id=1&page=1",
+      "sessions": 10,
+      "distinct_authenticated_workers": 10,
+      "available_rows": 1,
+      "page_rows": 1,
+      "requests": 100,
+      "errors": 0,
+      "error_examples": [],
+      "p50_ms": 23.84,
+      "p95_ms": 28.39,
+      "max_ms": 32.98,
+      "target_p95_ms": 500,
+      "target_met": true,
+      "wall_seconds": 0.222
+    },
+    "client": {
+      "path": "/api/modules/client?project_id=1&page=1",
+      "sessions": 10,
+      "distinct_authenticated_workers": 10,
+      "available_rows": 0,
+      "page_rows": 0,
+      "requests": 100,
+      "errors": 0,
+      "error_examples": [],
+      "p50_ms": 30.2,
+      "p95_ms": 36.09,
+      "max_ms": 39.56,
+      "target_p95_ms": 500,
+      "target_met": true,
+      "wall_seconds": 0.307
+    },
+    "assistant": {
+      "path": "/api/modules/assistant?project_id=1&page=1",
+      "sessions": 10,
+      "distinct_authenticated_workers": 10,
+      "available_rows": 0,
+      "page_rows": 0,
+      "requests": 100,
+      "errors": 0,
+      "error_examples": [],
+      "p50_ms": 23.45,
+      "p95_ms": 27.65,
+      "max_ms": 28.93,
+      "target_p95_ms": 500,
+      "target_met": true,
+      "wall_seconds": 0.215
+    },
+    "audit": {
+      "path": "/api/modules/audit?project_id=1&page=1",
+      "sessions": 10,
+      "distinct_authenticated_workers": 10,
+      "available_rows": 6,
+      "page_rows": 6,
+      "requests": 100,
+      "errors": 0,
+      "error_examples": [],
+      "p50_ms": 24.52,
+      "p95_ms": 29.11,
+      "max_ms": 31.14,
+      "target_p95_ms": 500,
+      "target_met": true,
+      "wall_seconds": 0.226
+    }
+  },
+  "explain_query_plan": {
+    "project list": [
+      "SEARCH work_items USING COVERING INDEX ix_work_project (project_id=?)"
+    ],
+    "scope totals": [
+      "SEARCH ledger USING INDEX ix_ledger_project (project_id=?)"
+    ],
+    "review lookup": [
+      "SEARCH reviews USING INDEX sqlite_autoindex_reviews_1 (attempt_id=?)",
+      "USE TEMP B-TREE FOR ORDER BY"
+    ]
+  },
+  "elapsed_seconds": 4.725,
+  "passed": true
+}

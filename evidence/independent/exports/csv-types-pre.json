@@ -1,0 +1,22 @@
+{
+  "rows": [
+    {
+      "margin": -125,
+      "signedText": "-125",
+      "source": {
+        "sheet": "Inputs"
+      }
+    },
+    {
+      "margin": 36,
+      "signedText": "safe",
+      "source": {
+        "sheet": "Notes"
+      },
+      "note": "later column"
+    }
+  ],
+  "actual": "\"margin\",\"signedText\",\"source\"\r\n\"'-125\",\"'-125\",\"[object Object]\"\r\n\"36\",\"safe\",\"[object Object]\"",
+  "expected": "\"margin\",\"signedText\",\"source\",\"note\"\r\n\"-125\",\"'-125\",\"{\"\"sheet\"\":\"\"Inputs\"\"}\",\"\"\r\n\"36\",\"safe\",\"{\"\"sheet\"\":\"\"Notes\"\"}\",\"later column\"",
+  "passed": false
+}

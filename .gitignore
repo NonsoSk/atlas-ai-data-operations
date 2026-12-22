@@ -1,0 +1,23 @@
+data/
+!evidence/independent/data/
+.atlas/
+.cache/
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.sqlite*
+*.db*
+*.joblib
+*.pkl
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+!evidence/clean-install.log
+*.inspect.ndjson
+
+# Owner's local GitHub publication brief
+/Atlas-GitHub-Documentation-Prompt.md

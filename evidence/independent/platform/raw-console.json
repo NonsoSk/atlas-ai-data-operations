@@ -1,0 +1,14 @@
+{
+  "raw_local_archive": "data/independent-audit-preservation/platform-console.tar.gz",
+  "sha256": "e08b7e8868e2dbfb621b16bd484858da00851a8e7c5c5a40444cdddd360dfdf1",
+  "formatting": "Tracked text removes trailing whitespace only. Raw local console archive retains original bytes.",
+  "files": {
+    "compose-corrected-build.txt": "9b25ba31d083688b4ae247fc16608f62b2a63afa8620b9a609fb78108bf651cd",
+    "compose-original-build.txt": "ee2d2bbdb9964f7daca79e56b71bbddee26f55b9f08ba586e14e16693adcbe32",
+    "compose-pg-build.txt": "1735f247c85734e9db3b60a8e061566417f52bcadd48d7ab98a7c8c8d14b3762",
+    "compose-pg-corrected-build.txt": "de9c097f74c5b379e61ea514236d62d7c357abbedf87580cdcd26f9faf4c5282",
+    "final-linux-and-compose.txt": "0daeeb64c5758b6f8bd1d4e3c03eb547a0500e1125f541bdad08457cad522af6",
+    "linux-host.txt": "c3385278a83fa912232571927c577bb10a1d9cc55ca8ec527b009e86089d26b6",
+    "linux-original-run.txt": "7552a933de107d84ec549fd17b5c3111633a6fe32207e47341aa7b19a4f21a48"
+  }
+}

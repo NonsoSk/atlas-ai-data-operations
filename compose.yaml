@@ -1,0 +1,12 @@
+services:
+  atlas:
+    build:
+      context: .
+      dockerfile: infra/Dockerfile
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - demo-data:/data
+    restart: unless-stopped
+volumes:
+  demo-data:

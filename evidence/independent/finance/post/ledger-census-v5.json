@@ -1,0 +1,220 @@
+{
+  "source_signature": "16456981245669de3c73dc601c6e4bcad513deafe3921581c2421d7a7204a7f4",
+  "ledger_id_and_event_sha256": "37b8e73e76e7b4631c736773571817ec66f847f2c9b289d573ef0b4519b0e393",
+  "cited_entries": {
+    "handling_hourly": {
+      "ledger_id": 8,
+      "task_id": 1,
+      "attempt_id": 1,
+      "project_id": 10,
+      "worker_id": 2015,
+      "source_key": "attempt:1:labor",
+      "event_at": "2025-06-02T01:21:00Z",
+      "amount_cents": 776,
+      "repriced_cents": 776
+    },
+    "review": {
+      "ledger_id": 17,
+      "task_id": 2,
+      "attempt_id": 2,
+      "project_id": 10,
+      "worker_id": 2655,
+      "source_key": "review:2:0",
+      "event_at": "2025-06-02T01:31:26Z",
+      "amount_cents": 377,
+      "repriced_cents": 377
+    },
+    "delivery": {
+      "ledger_id": 19,
+      "task_id": 2,
+      "attempt_id": 2,
+      "project_id": 10,
+      "worker_id": null,
+      "source_key": "delivery:2",
+      "event_at": "2025-06-02T02:07:26Z",
+      "amount_cents": 2450,
+      "repriced_cents": 2450
+    },
+    "handling_per_task": {
+      "ledger_id": 88,
+      "task_id": 11,
+      "attempt_id": 11,
+      "project_id": 2,
+      "worker_id": 328,
+      "source_key": "attempt:11:labor",
+      "event_at": "2025-06-02T08:06:42Z",
+      "amount_cents": 928,
+      "repriced_cents": 928
+    }
+  },
+  "project_posted_cents": {
+    "10": {
+      "attempt": 17261588,
+      "review": 3489351,
+      "delivery": 14295750
+    },
+    "2": {
+      "attempt": 80474362,
+      "review": 16076321,
+      "delivery": 65199400
+    },
+    "4": {
+      "attempt": 26172197,
+      "review": 7422858,
+      "delivery": 30308950
+    },
+    "24": {
+      "attempt": 6936279,
+      "review": 1957709,
+      "delivery": 7930650
+    },
+    "26": {
+      "attempt": 8542375,
+      "review": 1744879,
+      "delivery": 7185850
+    },
+    "17": {
+      "attempt": 10716335,
+      "review": 2446979,
+      "delivery": 10037650
+    },
+    "7": {
+      "attempt": 17627721,
+      "review": 4907923,
+      "delivery": 19818050
+    },
+    "29": {
+      "attempt": 7313731,
+      "review": 1642747,
+      "delivery": 6678700
+    },
+    "28": {
+      "attempt": 6107606,
+      "review": 1655171,
+      "delivery": 6948200
+    },
+    "5": {
+      "attempt": 27004428,
+      "review": 6245120,
+      "delivery": 25509400
+    },
+    "19": {
+      "attempt": 8069328,
+      "review": 2197713,
+      "delivery": 9346750
+    },
+    "20": {
+      "attempt": 7773372,
+      "review": 2089128,
+      "delivery": 8846950
+    },
+    "8": {
+      "attempt": 15689977,
+      "review": 4169781,
+      "delivery": 17527300
+    },
+    "11": {
+      "attempt": 12596911,
+      "review": 3407983,
+      "delivery": 13847400
+    },
+    "25": {
+      "attempt": 7541698,
+      "review": 1711530,
+      "delivery": 6948200
+    },
+    "6": {
+      "attempt": 26459812,
+      "review": 5358307,
+      "delivery": 21675150
+    },
+    "9": {
+      "attempt": 17455341,
+      "review": 3906621,
+      "delivery": 16052400
+    },
+    "13": {
+      "attempt": 12839679,
+      "review": 2814431,
+      "delivery": 11745300
+    },
+    "18": {
+      "attempt": 11804180,
+      "review": 2282730,
+      "delivery": 9449650
+    },
+    "21": {
+      "attempt": 8800186,
+      "review": 2069157,
+      "delivery": 8352050
+    },
+    "3": {
+      "attempt": 35692301,
+      "review": 10098048,
+      "delivery": 41191850
+    },
+    "30": {
+      "attempt": 7982230,
+      "review": 1605598,
+      "delivery": 6813450
+    },
+    "15": {
+      "attempt": 10113808,
+      "review": 2665248,
+      "delivery": 11017650
+    },
+    "16": {
+      "attempt": 9236928,
+      "review": 2400945,
+      "delivery": 10005800
+    },
+    "14": {
+      "attempt": 13498104,
+      "review": 2671015,
+      "delivery": 10976000
+    },
+    "27": {
+      "attempt": 6485195,
+      "review": 1806409,
+      "delivery": 7504350
+    },
+    "12": {
+      "attempt": 12164803,
+      "review": 3104838,
+      "delivery": 13354950
+    },
+    "23": {
+      "attempt": 7289266,
+      "review": 2065327,
+      "delivery": 8383900
+    },
+    "22": {
+      "attempt": 10194972,
+      "review": 2041523,
+      "delivery": 8354500
+    },
+    "1": {
+      "attempt": 28014927,
+      "review": 6174235,
+      "delivery": 29829000
+    }
+  },
+  "rounding": "Exactly represented decimal, nearest cent ties to even; signed production originally used binary floats.",
+  "rows": {
+    "attempt": 500000,
+    "review": 350000,
+    "delivery": 187619
+  },
+  "posted_cents": {
+    "attempt": 477859640,
+    "review": 112229625,
+    "delivery": 465135200
+  },
+  "expected_cents": {
+    "attempt": 477859640,
+    "review": 112229625,
+    "delivery": 465135200
+  },
+  "disagreeing_lines": {},
+  "examples": {}
+}

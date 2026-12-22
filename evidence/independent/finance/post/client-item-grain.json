@@ -1,0 +1,317 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "task_id": 114,
+  "stages": [
+    {
+      "stage": "First rejected published item",
+      "records": [
+        {
+          "source": "release",
+          "id": 2,
+          "release_id": 2,
+          "attempt_id": 101,
+          "at": "2026-12-01T00:00:00Z",
+          "decision": "rejected",
+          "withdrawn": false
+        }
+      ],
+      "expected": {
+        "client_acceptance": [
+          0,
+          1
+        ],
+        "outstanding_delivery": [
+          0,
+          null
+        ],
+        "client_resubmissions": [
+          0,
+          null
+        ],
+        "client_reversals": [
+          0,
+          null
+        ]
+      },
+      "actual": {
+        "client_acceptance": [
+          0,
+          1
+        ],
+        "outstanding_delivery": [
+          0,
+          null
+        ],
+        "client_resubmissions": [
+          0,
+          null
+        ],
+        "client_reversals": [
+          0,
+          null
+        ]
+      },
+      "match": true
+    },
+    {
+      "stage": "Correction published, feedback outstanding",
+      "records": [
+        {
+          "source": "release",
+          "id": 2,
+          "release_id": 2,
+          "attempt_id": 101,
+          "at": "2026-12-01T00:00:00Z",
+          "decision": "rejected",
+          "withdrawn": false
+        },
+        {
+          "source": "release",
+          "id": 3,
+          "release_id": 3,
+          "attempt_id": 102,
+          "at": "2026-12-01T00:00:00Z",
+          "decision": null,
+          "withdrawn": false
+        }
+      ],
+      "expected": {
+        "client_acceptance": [
+          0,
+          1
+        ],
+        "outstanding_delivery": [
+          1,
+          null
+        ],
+        "client_resubmissions": [
+          1,
+          null
+        ],
+        "client_reversals": [
+          0,
+          null
+        ]
+      },
+      "actual": {
+        "client_acceptance": [
+          0,
+          1
+        ],
+        "outstanding_delivery": [
+          1,
+          null
+        ],
+        "client_resubmissions": [
+          1,
+          null
+        ],
+        "client_reversals": [
+          0,
+          null
+        ]
+      },
+      "match": true
+    },
+    {
+      "stage": "Two outstanding delivered items for one task",
+      "records": [
+        {
+          "source": "historical",
+          "id": 114,
+          "attempt_id": 101,
+          "at": "2026-11-29T08:00:00Z",
+          "decision": null,
+          "withdrawn": false
+        },
+        {
+          "source": "release",
+          "id": 2,
+          "release_id": 2,
+          "attempt_id": 101,
+          "at": "2026-12-01T00:00:00Z",
+          "decision": "rejected",
+          "withdrawn": false
+        },
+        {
+          "source": "release",
+          "id": 3,
+          "release_id": 3,
+          "attempt_id": 102,
+          "at": "2026-12-01T00:00:00Z",
+          "decision": null,
+          "withdrawn": false
+        }
+      ],
+      "expected": {
+        "client_acceptance": [
+          0,
+          1
+        ],
+        "outstanding_delivery": [
+          2,
+          null
+        ],
+        "client_resubmissions": [
+          2,
+          null
+        ],
+        "client_reversals": [
+          0,
+          null
+        ]
+      },
+      "actual": {
+        "client_acceptance": [
+          0,
+          1
+        ],
+        "outstanding_delivery": [
+          2,
+          null
+        ],
+        "client_resubmissions": [
+          2,
+          null
+        ],
+        "client_reversals": [
+          0,
+          null
+        ]
+      },
+      "match": true
+    },
+    {
+      "stage": "Same task now has two decided items",
+      "records": [
+        {
+          "source": "release",
+          "id": 2,
+          "release_id": 2,
+          "attempt_id": 101,
+          "at": "2026-12-01T00:00:00Z",
+          "decision": "rejected",
+          "withdrawn": false
+        },
+        {
+          "source": "release",
+          "id": 3,
+          "release_id": 3,
+          "attempt_id": 102,
+          "at": "2026-12-01T00:00:00Z",
+          "decision": "accepted",
+          "withdrawn": false
+        }
+      ],
+      "expected": {
+        "client_acceptance": [
+          1,
+          2
+        ],
+        "outstanding_delivery": [
+          0,
+          null
+        ],
+        "client_resubmissions": [
+          1,
+          null
+        ],
+        "client_reversals": [
+          1,
+          null
+        ]
+      },
+      "actual": {
+        "client_acceptance": [
+          1,
+          2
+        ],
+        "outstanding_delivery": [
+          0,
+          null
+        ],
+        "client_resubmissions": [
+          1,
+          null
+        ],
+        "client_reversals": [
+          1,
+          null
+        ]
+      },
+      "match": true
+    },
+    {
+      "stage": "Legacy delivery plus two decided release items",
+      "records": [
+        {
+          "source": "historical",
+          "id": 114,
+          "attempt_id": 101,
+          "at": "2026-11-29T08:00:00Z",
+          "decision": "accepted",
+          "withdrawn": false
+        },
+        {
+          "source": "release",
+          "id": 2,
+          "release_id": 2,
+          "attempt_id": 101,
+          "at": "2026-12-01T00:00:00Z",
+          "decision": "rejected",
+          "withdrawn": false
+        },
+        {
+          "source": "release",
+          "id": 3,
+          "release_id": 3,
+          "attempt_id": 102,
+          "at": "2026-12-01T00:00:00Z",
+          "decision": "accepted",
+          "withdrawn": false
+        }
+      ],
+      "expected": {
+        "client_acceptance": [
+          2,
+          3
+        ],
+        "outstanding_delivery": [
+          0,
+          null
+        ],
+        "client_resubmissions": [
+          2,
+          null
+        ],
+        "client_reversals": [
+          2,
+          null
+        ]
+      },
+      "actual": {
+        "client_acceptance": [
+          2,
+          3
+        ],
+        "outstanding_delivery": [
+          0,
+          null
+        ],
+        "client_resubmissions": [
+          2,
+          null
+        ],
+        "client_reversals": [
+          2,
+          null
+        ]
+      },
+      "match": true
+    }
+  ],
+  "releases": [
+    2,
+    3
+  ]
+}

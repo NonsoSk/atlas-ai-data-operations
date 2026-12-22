@@ -1,0 +1,14 @@
+{
+  "label": "Synthetic data • Portfolio simulation",
+  "method": "Parsed both Compose YAML files and checked local binding, service ordering, private registry, secret references and migration presence. No container execution.",
+  "yaml_files": [
+    "compose.yaml",
+    "compose.postgres.yaml"
+  ],
+  "registry_services": [
+    "registry",
+    "registry-init",
+    "atlas"
+  ],
+  "passed": true
+}

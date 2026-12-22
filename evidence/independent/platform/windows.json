@@ -1,0 +1,28 @@
+{
+  "host_os": "Darwin",
+  "host_arch": "arm64",
+  "git_remote_count": 0,
+  "registered_runner_environment": {
+    "GITHUB_ACTIONS": false,
+    "RUNNER_OS": false,
+    "TF_BUILD": false,
+    "JENKINS_URL": false
+  },
+  "commands": {
+    "qemu-system-aarch64": false,
+    "qemu-system-x86_64": false,
+    "VBoxManage": false,
+    "prlctl": false,
+    "virsh": false
+  },
+  "desktop_vm_apps": {
+    "Parallels Desktop.app": false,
+    "VMware Fusion.app": false,
+    "UTM.app": false,
+    "VirtualBox.app": false
+  },
+  "windows_install_media_in_downloads": 0,
+  "windows_run": "unexecuted",
+  "ci_workflow": ".github/workflows/platforms.yml",
+  "execution_constraint": "No available Windows guest or configured local runner identified. External code publication and paid runners excluded from this audit."
+}

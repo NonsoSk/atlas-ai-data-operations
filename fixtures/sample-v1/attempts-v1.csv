@@ -1,0 +1,101 @@
+attempt_id,task_id,project,domain,submitted_at,attempt_no,status,active_minutes,source,answer
+1,1,Juniper Vale · Analytics 1,Analytics,2025-06-02T07:49:48Z,1,accepted,17.4,actions.json#case=1;line=3,Action verification. Source case 1. Confirmed
+2,2,Juniper Vale · Analytics 1,Analytics,2025-06-02T07:17:30Z,1,accepted,12.5,inventory.sqlite#case=2;line=4,Queue analysis. Source case 2. 4 eligible rows
+3,3,Juniper Vale · Analytics 1,Analytics,2025-06-02T07:30:42Z,1,accepted,15.5,invoice.csv#case=3;line=5,Balance reconciliation. Source case 3. 279.91 USD
+4,4,Juniper Vale · Analytics 1,Analytics,2025-06-02T00:49:18Z,1,accepted,30.1,actions.json#case=4;line=6,Action verification. Source case 4. Confirmed
+5,5,Juniper Vale · Analytics 1,Analytics,2025-06-02T07:42:48Z,1,accepted,15.6,policy.txt#case=5;line=7,Exception report. Source case 5. A receipt is missing.
+6,6,Juniper Vale · Analytics 1,Analytics,2025-06-02T01:05:30Z,1,accepted,41.0,inspection.png#case=6;line=8,"Region annotation. Source case 6. region [18,14,60,40]"
+7,7,Juniper Vale · Analytics 1,Analytics,2025-06-02T07:27:30Z,1,failed,17.6,signal.wav#case=7;line=9,Segment review. Source case 7. tone segment 150–430 ms
+8,8,Juniper Vale · Analytics 1,Analytics,2025-06-02T03:47:48Z,1,submitted,11.0,inventory.sqlite#case=8;line=10,Queue analysis. Source case 8. 3 eligible rows
+9,9,Juniper Vale · Analytics 1,Analytics,2025-06-02T01:24:54Z,1,submitted,40.6,inspection.png#case=9;line=2,"Region annotation. Source case 9. region [18,14,60,40]"
+10,10,Juniper Vale · Analytics 1,Analytics,2025-06-02T07:32:30Z,1,submitted,16.2,inspection.png#case=10;line=3,"Region annotation. Source case 10. region [18,14,60,40]"
+11,11,Cinderline Systems · Insurance 1,E-commerce,2025-06-03T09:05:06Z,1,accepted,29.7,invoice.csv#case=11;line=4,Balance reconciliation. Source case 11. 978.39 USD
+12,12,Cinderline Systems · Insurance 1,E-commerce,2025-06-03T08:35:48Z,1,accepted,16.1,invoice.csv#case=12;line=5,Balance reconciliation. Source case 12. 1065.70 USD
+13,13,Cinderline Systems · Insurance 1,E-commerce,2025-06-03T00:50:12Z,1,accepted,21.4,policy.txt#case=13;line=6,Evidence selection. Source case 13. Procedure §2. Verify receipt and approval before release.
+14,14,Cinderline Systems · Insurance 1,E-commerce,2025-06-03T03:46:12Z,1,accepted,27.2,inventory.sqlite#case=14;line=7,Queue analysis. Source case 14. 2 eligible rows
+15,15,Cinderline Systems · Insurance 1,E-commerce,2025-06-03T08:23:54Z,1,accepted,13.6,policy.txt#case=15;line=8,Exception report. Source case 15. A receipt is missing.
+16,16,Cinderline Systems · Insurance 1,E-commerce,2025-06-03T07:18:18Z,1,accepted,6.7,inventory.sqlite#case=16;line=9,Queue analysis. Source case 16. 4 eligible rows
+17,17,Cinderline Systems · Insurance 1,E-commerce,2025-06-03T07:58:12Z,1,failed,14.7,invoice.csv#case=17;line=10,Balance reconciliation. Source case 17. 1502.25 USD
+18,18,Cinderline Systems · Insurance 1,E-commerce,2025-06-03T08:15:54Z,1,submitted,25.0,invoice.csv#case=18;line=2,Balance reconciliation. Source case 18. 1589.56 USD
+19,19,Cinderline Systems · Insurance 1,E-commerce,2025-06-03T07:31:12Z,1,submitted,25.2,trend.svg#case=19;line=3,Trend interpretation. Source case 19. +8 observations
+20,20,Cinderline Systems · Insurance 1,E-commerce,2025-06-03T08:00:36Z,1,submitted,16.0,trend.svg#case=20;line=4,Trend interpretation. Source case 20. +8 observations
+21,21,Cinderline Systems · Insurance 1,Travel,2025-06-03T00:38:18Z,1,accepted,11.9,invoice.csv#case=21;line=5,Balance reconciliation. Source case 21. 1851.49 USD
+22,22,Cinderline Systems · Insurance 1,Travel,2025-06-03T13:47:36Z,1,accepted,22.4,signal.wav#case=22;line=6,Segment review. Source case 22. tone segment 150–430 ms
+23,23,Cinderline Systems · Insurance 1,Travel,2025-06-03T01:06:42Z,1,accepted,16.2,invoice.csv#case=23;line=7,Balance reconciliation. Source case 23. 2026.11 USD
+24,24,Cinderline Systems · Insurance 1,Travel,2025-06-03T00:40:48Z,1,accepted,14.8,signal.wav#case=24;line=8,Segment review. Source case 24. tone segment 150–430 ms
+25,25,Cinderline Systems · Insurance 1,Travel,2025-06-03T00:36:30Z,1,accepted,6.8,trend.svg#case=25;line=9,Trend interpretation. Source case 25. +8 observations
+26,26,Cinderline Systems · Insurance 1,Travel,2025-06-03T00:43:36Z,1,accepted,22.1,trend.svg#case=26;line=10,Trend interpretation. Source case 26. -5 observations
+27,27,Cinderline Systems · Insurance 1,Travel,2025-06-03T07:50:48Z,1,failed,16.7,invoice.csv#case=27;line=2,Balance reconciliation. Source case 27. 2375.35 USD
+28,28,Cinderline Systems · Insurance 1,Travel,2025-06-03T01:07:18Z,1,submitted,29.3,trend.svg#case=28;line=3,Trend interpretation. Source case 28. -5 observations
+29,29,Cinderline Systems · Insurance 1,Travel,2025-06-03T13:42:42Z,1,submitted,14.6,inspection.png#case=29;line=4,"Region annotation. Source case 29. region [18,14,60,40]"
+30,30,Cinderline Systems · Insurance 1,Travel,2025-06-03T07:55:36Z,1,submitted,48.5,inspection.png#case=30;line=5,"Region annotation. Source case 30. region [18,14,60,40]"
+31,31,Marble Kite Works · Statistics 2,Statistics,2025-06-04T03:22:06Z,1,accepted,12.3,inventory.sqlite#case=31;line=6,Queue analysis. Source case 31. 5 eligible rows
+32,32,Marble Kite Works · Statistics 2,Statistics,2025-06-04T08:46:36Z,1,accepted,12.1,trend.svg#case=32;line=7,Trend interpretation. Source case 32. +11 observations
+33,33,Marble Kite Works · Statistics 2,Statistics,2025-06-04T14:12:36Z,1,accepted,41.0,policy.txt#case=33;line=8,Evidence selection. Source case 33. Procedure §2. Verify receipt and approval before release.
+34,34,Marble Kite Works · Statistics 2,Statistics,2025-06-04T07:53:54Z,1,accepted,18.6,trend.svg#case=34;line=9,Trend interpretation. Source case 34. +11 observations
+35,35,Marble Kite Works · Statistics 2,Statistics,2025-06-04T03:42:36Z,1,accepted,18.3,actions.json#case=35;line=10,Action verification. Source case 35. Confirmed
+36,36,Marble Kite Works · Statistics 2,Statistics,2025-06-04T01:03:30Z,1,rework,10.5,inventory.sqlite#case=36;line=2,Queue analysis. Source case 36. 4 eligible rows
+37,37,Marble Kite Works · Statistics 2,Statistics,2025-06-04T03:50:12Z,1,failed,12.2,actions.json#case=37;line=3,Action verification. Source case 37. Confirmed
+38,38,Marble Kite Works · Statistics 2,Statistics,2025-06-04T01:17:36Z,1,submitted,31.2,trend.svg#case=38;line=4,Trend interpretation. Source case 38. +11 observations
+39,39,Marble Kite Works · Statistics 2,Statistics,2025-06-04T07:44:24Z,1,submitted,9.5,policy.txt#case=39;line=5,Evidence selection. Source case 39. Procedure §2. Verify receipt and approval before release.
+40,40,Marble Kite Works · Statistics 2,Statistics,2025-06-04T03:58:48Z,1,submitted,11.8,signal.wav#case=40;line=6,Segment review. Source case 40. tone segment 150–430 ms
+41,41,Cinderline Systems · Insurance 1,Travel,2025-06-05T00:18:18Z,1,accepted,16.3,policy.txt#case=41;line=7,Exception report. Source case 41. A receipt is missing.
+42,42,Cinderline Systems · Insurance 1,Travel,2025-06-05T13:50:54Z,1,accepted,11.2,policy.txt#case=42;line=8,Evidence selection. Source case 42. Procedure §2. Verify receipt and approval before release.
+43,43,Cinderline Systems · Insurance 1,Travel,2025-06-05T09:01:18Z,1,accepted,22.1,actions.json#case=43;line=9,Action verification. Source case 43. Confirmed
+44,44,Cinderline Systems · Insurance 1,Travel,2025-06-05T09:18:18Z,1,accepted,70.1,actions.json#case=44;line=10,Action verification. Source case 44. Confirmed
+45,45,Cinderline Systems · Insurance 1,Travel,2025-06-05T03:44:54Z,1,accepted,19.0,invoice.csv#case=45;line=2,Balance reconciliation. Source case 45. 1146.93 USD
+46,46,Cinderline Systems · Insurance 1,Travel,2025-06-05T14:24:00Z,1,accepted,15.8,trend.svg#case=46;line=3,Trend interpretation. Source case 46. -2 observations
+47,47,Cinderline Systems · Insurance 1,Travel,2025-06-05T04:17:24Z,1,failed,53.7,actions.json#case=47;line=4,Action verification. Source case 47. Confirmed
+48,48,Cinderline Systems · Insurance 1,Travel,2025-06-05T08:28:18Z,1,submitted,15.7,invoice.csv#case=48;line=5,Balance reconciliation. Source case 48. 1408.86 USD
+49,49,Cinderline Systems · Insurance 1,Travel,2025-06-05T08:40:48Z,1,submitted,11.9,trend.svg#case=49;line=6,Trend interpretation. Source case 49. +17 observations
+50,50,Cinderline Systems · Insurance 1,Travel,2025-06-05T08:50:24Z,1,submitted,29.8,actions.json#case=50;line=7,Action verification. Source case 50. Confirmed
+51,51,Juniper Vale · Agriculture 2,Procurement,2025-06-06T08:38:12Z,1,accepted,19.7,invoice.csv#case=51;line=8,Balance reconciliation. Source case 51. 1670.79 USD
+52,52,Juniper Vale · Agriculture 2,Procurement,2025-06-06T07:58:54Z,1,accepted,18.3,policy.txt#case=52;line=9,Evidence selection. Source case 52. Procedure §2. Verify receipt and approval before release.
+53,53,Juniper Vale · Agriculture 2,Procurement,2025-06-06T01:09:06Z,1,accepted,13.9,,Exception report. Source case 53. A receipt is missing.
+54,54,Juniper Vale · Agriculture 2,Procurement,2025-06-06T14:09:06Z,1,accepted,9.2,trend.svg#case=54;line=2,Trend interpretation. Source case 54. +1 observations
+55,55,Juniper Vale · Agriculture 2,Procurement,2025-06-06T13:42:24Z,1,accepted,20.9,policy.txt#case=55;line=3,Evidence selection. Source case 55. Procedure §2. Verify receipt and approval before release.
+56,56,Juniper Vale · Agriculture 2,Procurement,2025-06-06T01:17:00Z,1,accepted,52.5,actions.json#case=56;line=4,Action verification. Source case 56. Confirmed
+57,57,Juniper Vale · Agriculture 2,Procurement,2025-06-06T00:43:36Z,1,failed,31.0,inspection.png#case=57;line=5,"Region annotation. Source case 57. region [18,14,60,40]"
+58,58,Juniper Vale · Agriculture 2,Procurement,2025-06-06T04:13:30Z,1,submitted,30.5,trend.svg#case=58;line=6,Trend interpretation. Source case 58. +1 observations
+59,59,Juniper Vale · Agriculture 2,Procurement,2025-06-06T08:05:30Z,1,submitted,19.6,inspection.png#case=59;line=7,"Region annotation. Source case 59. region [18,14,60,40]"
+60,60,Juniper Vale · Agriculture 2,Procurement,2025-06-06T00:39:36Z,1,submitted,11.7,policy.txt#case=60;line=8,Exception report. Source case 60. The order lacks approval.
+61,61,Cinderline Systems · Accounting 2,E-commerce,2025-06-07T08:02:12Z,1,accepted,16.4,invoice.csv#case=61;line=9,Balance reconciliation. Source case 61. 2543.89 USD
+62,62,Cinderline Systems · Accounting 2,E-commerce,2025-06-07T07:34:12Z,1,accepted,18.3,inspection.png#case=62;line=10,"Region annotation. Source case 62. region [18,14,60,40]"
+63,63,Cinderline Systems · Accounting 2,E-commerce,2025-06-07T08:42:12Z,1,accepted,15.3,inspection.png#case=63;line=2,"Region annotation. Source case 63. region [18,14,60,40]"
+64,64,Cinderline Systems · Accounting 2,E-commerce,2025-06-07T08:03:54Z,1,accepted,10.1,invoice.csv#case=64;line=3,Balance reconciliation. Source case 64. 2805.82 USD
+65,65,Cinderline Systems · Accounting 2,E-commerce,2025-06-07T08:54:48Z,1,accepted,17.7,signal.wav#case=65;line=4,Segment review. Source case 65. tone segment 150–430 ms
+66,66,Cinderline Systems · Accounting 2,E-commerce,2025-06-07T07:11:24Z,1,accepted,11.3,inspection.png#case=66;line=5,"Region annotation. Source case 66. region [18,14,60,40]"
+67,67,Cinderline Systems · Accounting 2,E-commerce,2025-06-07T07:56:12Z,1,failed,17.6,policy.txt#case=67;line=6,Evidence selection. Source case 67. Procedure §2. Verify receipt and approval before release.
+68,68,Cinderline Systems · Accounting 2,E-commerce,2025-06-07T08:50:42Z,1,submitted,69.9,policy.txt#case=68;line=7,Exception report. Source case 68. All receipts and approvals present.
+69,69,Cinderline Systems · Accounting 2,E-commerce,2025-06-07T07:12:42Z,1,submitted,11.7,invoice.csv#case=69;line=8,Balance reconciliation. Source case 69. 442.37 USD
+70,70,Cinderline Systems · Accounting 2,E-commerce,2025-06-07T07:42:36Z,1,submitted,15.1,inspection.png#case=70;line=9,"Region annotation. Source case 70. region [18,14,60,40]"
+71,71,Marble Kite Works · Finance 1,Accounting,2025-06-09T08:56:36Z,1,rework,23.1,,Segment review. Source case 71. tone segment 150–430 ms
+72,71,Marble Kite Works · Finance 1,Accounting,2025-06-09T09:31:26Z,2,accepted,12.8,signal.wav#case=71;line=10,Segment review. Source case 71. tone segment 150–430 ms
+73,73,Marble Kite Works · Finance 1,Accounting,2025-06-09T03:55:18Z,1,rework,22.7,policy.txt#case=73;line=3,Evidence selection. Source case 73. Procedure §2. Verify receipt and approval before release.
+74,74,Marble Kite Works · Finance 1,Accounting,2025-06-09T04:01:12Z,1,accepted,20.3,inspection.png#case=74;line=4,"Region annotation. Source case 74. region [6,4,32,20]"
+75,75,Marble Kite Works · Finance 1,Accounting,2025-06-09T01:28:24Z,1,accepted,43.5,actions.json#case=75;line=5,Action verification. Source case 75. Confirmed
+76,76,Marble Kite Works · Finance 1,Accounting,2025-06-09T14:03:54Z,1,accepted,28.7,signal.wav#case=76;line=6,Segment review. Source case 76. tone segment 150–430 ms
+77,77,Marble Kite Works · Finance 1,Accounting,2025-06-09T13:32:06Z,1,failed,13.6,trend.svg#case=77;line=7,Trend interpretation. Source case 77. +4 observations
+78,78,Marble Kite Works · Finance 1,Accounting,2025-06-09T08:26:12Z,1,submitted,10.4,signal.wav#case=78;line=8,Segment review. Source case 78. tone segment 150–430 ms
+79,79,Marble Kite Works · Finance 1,Accounting,2025-06-09T08:06:54Z,1,submitted,19.7,trend.svg#case=79;line=9,Trend interpretation. Source case 79. -9 observations
+80,80,Marble Kite Works · Finance 1,Accounting,2025-06-09T09:17:42Z,1,submitted,14.5,actions.json#case=80;line=10,Action verification. Source case 80. Confirmed
+81,81,Cinderline Systems · Insurance 1,E-commerce,2025-06-11T14:07:36Z,1,rework,14.9,policy.txt#case=81;line=2,Exception report. Source case 81. All receipts and approvals present.
+82,81,Cinderline Systems · Insurance 1,E-commerce,2025-06-11T14:32:52Z,2,accepted,13.4,policy.txt#case=81;line=2,Exception report. Source case 81. A receipt is missing.
+83,83,Cinderline Systems · Insurance 1,E-commerce,2025-06-11T00:44:36Z,1,accepted,14.1,actions.json#case=83;line=4,Action verification. Source case 83. Confirmed
+84,84,Cinderline Systems · Insurance 1,E-commerce,2025-06-11T07:17:18Z,1,accepted,13.9,signal.wav#case=84;line=5,Segment review. Source case 84. tone segment 150–430 ms
+85,85,Cinderline Systems · Insurance 1,E-commerce,2025-06-11T07:42:00Z,1,disputed,16.7,invoice.csv#case=85;line=6,Balance reconciliation. Source case 85. 1840.08 USD
+86,86,Cinderline Systems · Insurance 1,E-commerce,2025-06-11T08:25:12Z,1,accepted,45.4,inventory.sqlite#case=86;line=7,Queue analysis. Source case 86. 4 eligible rows
+87,87,Cinderline Systems · Insurance 1,E-commerce,2025-06-11T15:00:06Z,1,failed,20.9,inventory.sqlite#case=87;line=8,Queue analysis. Source case 87. 5 eligible rows
+88,88,Cinderline Systems · Insurance 1,E-commerce,2025-06-11T07:46:12Z,1,submitted,29.6,trend.svg#case=88;line=9,Trend interpretation. Source case 88. +7 observations
+89,89,Cinderline Systems · Insurance 1,E-commerce,2025-06-11T07:42:42Z,1,submitted,11.9,signal.wav#case=89;line=10,Segment review. Source case 89. tone segment 150–430 ms
+90,90,Cinderline Systems · Insurance 1,E-commerce,2025-06-11T01:14:54Z,1,submitted,42.0,trend.svg#case=90;line=2,Trend interpretation. Source case 90. +7 observations
+91,91,Juniper Vale · Agriculture 2,Manufacturing,2025-06-11T07:49:06Z,1,accepted,21.4,trend.svg#case=91;line=3,Trend interpretation. Source case 91. -6 observations
+92,92,Juniper Vale · Agriculture 2,Manufacturing,2025-06-11T13:50:42Z,1,accepted,17.1,invoice.csv#case=92;line=4,Balance reconciliation. Source case 92. 2450.50 USD
+93,93,Juniper Vale · Agriculture 2,Manufacturing,2025-06-11T14:26:06Z,1,accepted,61.7,policy.txt#case=93;line=5,Exception report. Source case 93. A receipt is missing.
+94,94,Juniper Vale · Agriculture 2,Manufacturing,2025-06-11T00:51:00Z,1,accepted,16.6,inventory.sqlite#case=94;line=6,Queue analysis. Source case 94. 5 eligible rows
+95,95,Juniper Vale · Agriculture 2,Manufacturing,2025-06-11T09:32:30Z,1,accepted,37.4,inspection.png#case=95;line=7,"Region annotation. Source case 95. region [18,14,60,40]"
+96,96,Juniper Vale · Agriculture 2,Manufacturing,2025-06-11T09:12:42Z,1,accepted,15.6,signal.wav#case=96;line=8,Segment review. Source case 96. tone segment 150–430 ms
+97,97,Juniper Vale · Agriculture 2,Manufacturing,2025-06-11T08:32:00Z,1,failed,22.5,invoice.csv#case=97;line=9,Balance reconciliation. Source case 97. 87.05 USD
+98,98,Juniper Vale · Agriculture 2,Manufacturing,2025-06-11T09:08:12Z,1,submitted,34.1,policy.txt#case=98;line=10,Exception report. Source case 98. The order lacks approval.
+99,99,Juniper Vale · Agriculture 2,Manufacturing,2025-06-11T08:05:48Z,1,submitted,19.7,inspection.png#case=99;line=2,"Region annotation. Source case 99. region [18,14,60,40]"
+100,100,Juniper Vale · Agriculture 2,Manufacturing,2025-06-11T08:03:00Z,1,submitted,18.9,trend.svg#case=100;line=3,Trend interpretation. Source case 100. +10 observations

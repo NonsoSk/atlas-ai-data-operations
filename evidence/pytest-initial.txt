@@ -1,0 +1,25 @@
+..............F...........                                               [100%]
+=================================== FAILURES ===================================
+_____________ test_retried_job_has_one_identity_and_recovers_lease _____________
+
+    def test_retried_job_has_one_identity_and_recovers_lease():
+        c=queue_db(); a=jobs.enqueue(c,1,7,'validate','retry',{});b=jobs.enqueue(c,1,7,'validate','retry',{})
+        assert a['id']==b['id']
+        with pytest.raises(ValueError):jobs.enqueue(c,1,7,'report','retry',{})
+>       first=jobs.claim(c,-1);second=jobs.claim(c);assert second['tries']==2 and first['token']!=second['token']
+              ^^^^^^^^^^^^^^^^
+
+tests/test_runtime.py:16: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+c = <sqlite3.Connection object at 0x10a80f6a0>, lease_seconds = -1
+
+    def claim(c,lease_seconds=900):
+>       c.execute('BEGIN IMMEDIATE'); now=time.time()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       sqlite3.OperationalError: cannot start a transaction within a transaction
+
+atlas/jobs.py:25: OperationalError
+=========================== short test summary info ============================
+FAILED tests/test_runtime.py::test_retried_job_has_one_identity_and_recovers_lease
+1 failed, 25 passed in 4.65s

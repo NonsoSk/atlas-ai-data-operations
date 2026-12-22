@@ -1,0 +1,1457 @@
+{
+  "platform": "Linux-7.0.0-44-generic-aarch64-with-glibc2.43",
+  "python": "3.14.4",
+  "revision": "6645051c90a8fafef90969adbffd72cd8b193a6b",
+  "profile": "demo",
+  "commands": [
+    {
+      "command": "demo",
+      "returncode": 0,
+      "seconds": 25.9,
+      "stderr_tail": ""
+    },
+    {
+      "command": "backup",
+      "returncode": 0,
+      "seconds": 0.091,
+      "stderr_tail": ""
+    },
+    {
+      "command": "restore-test",
+      "returncode": 0,
+      "seconds": 0.073,
+      "stderr_tail": ""
+    },
+    {
+      "command": "stop",
+      "returncode": 0,
+      "seconds": 0.253,
+      "stderr_tail": ""
+    },
+    {
+      "command": "demo",
+      "returncode": 0,
+      "seconds": 0.69,
+      "stderr_tail": ""
+    },
+    {
+      "command": "stop",
+      "returncode": 0,
+      "seconds": 0.255,
+      "stderr_tail": ""
+    },
+    {
+      "command": "restore-artifacts",
+      "returncode": 0,
+      "seconds": 0.049,
+      "stderr_tail": ""
+    },
+    {
+      "command": "demo",
+      "returncode": 0,
+      "seconds": 0.691,
+      "stderr_tail": ""
+    },
+    {
+      "command": "stop",
+      "returncode": 0,
+      "seconds": 0.259,
+      "stderr_tail": ""
+    }
+  ],
+  "checks": [
+    {
+      "check": "admin sign-in",
+      "actual": [
+        200,
+        "admin"
+      ],
+      "expected": [
+        200,
+        "admin"
+      ],
+      "pass": true
+    },
+    {
+      "check": "admin navigation",
+      "actual": [
+        "adjudication",
+        "assistant",
+        "audit",
+        "benchmark",
+        "client",
+        "dashboard",
+        "datasets",
+        "finance",
+        "incidents",
+        "projects",
+        "quality",
+        "requirements",
+        "review",
+        "tasks",
+        "workforce"
+      ],
+      "expected": [
+        "adjudication",
+        "assistant",
+        "audit",
+        "benchmark",
+        "client",
+        "dashboard",
+        "datasets",
+        "finance",
+        "incidents",
+        "projects",
+        "quality",
+        "requirements",
+        "review",
+        "tasks",
+        "workforce"
+      ],
+      "pass": true
+    },
+    {
+      "check": "admin GET dashboard",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "admin GET requirements",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "admin GET projects",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "admin GET workforce",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "admin GET tasks",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "admin GET review",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "admin GET quality",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "admin GET adjudication",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "admin GET benchmark",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "admin GET finance",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "admin GET incidents",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "admin GET datasets",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "admin GET client",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "admin GET assistant",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "admin GET audit",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "lead sign-in",
+      "actual": [
+        200,
+        "lead"
+      ],
+      "expected": [
+        200,
+        "lead"
+      ],
+      "pass": true
+    },
+    {
+      "check": "lead navigation",
+      "actual": [
+        "adjudication",
+        "assistant",
+        "audit",
+        "benchmark",
+        "client",
+        "dashboard",
+        "datasets",
+        "finance",
+        "incidents",
+        "projects",
+        "quality",
+        "requirements",
+        "review",
+        "tasks",
+        "workforce"
+      ],
+      "expected": [
+        "adjudication",
+        "assistant",
+        "audit",
+        "benchmark",
+        "client",
+        "dashboard",
+        "datasets",
+        "finance",
+        "incidents",
+        "projects",
+        "quality",
+        "requirements",
+        "review",
+        "tasks",
+        "workforce"
+      ],
+      "pass": true
+    },
+    {
+      "check": "lead GET dashboard",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "lead GET requirements",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "lead GET projects",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "lead GET workforce",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "lead GET tasks",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "lead GET review",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "lead GET quality",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "lead GET adjudication",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "lead GET benchmark",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "lead GET finance",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "lead GET incidents",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "lead GET datasets",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "lead GET client",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "lead GET assistant",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "lead GET audit",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "executive sign-in",
+      "actual": [
+        200,
+        "executive"
+      ],
+      "expected": [
+        200,
+        "executive"
+      ],
+      "pass": true
+    },
+    {
+      "check": "executive navigation",
+      "actual": [
+        "assistant",
+        "client",
+        "dashboard",
+        "finance",
+        "incidents",
+        "projects"
+      ],
+      "expected": [
+        "assistant",
+        "client",
+        "dashboard",
+        "finance",
+        "incidents",
+        "projects"
+      ],
+      "pass": true
+    },
+    {
+      "check": "executive GET dashboard",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "executive GET requirements",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "executive GET projects",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "executive GET workforce",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "executive GET tasks",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "executive GET review",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "executive GET quality",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "executive GET adjudication",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "executive GET benchmark",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "executive GET finance",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "executive GET incidents",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "executive GET datasets",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "executive GET client",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "executive GET assistant",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "executive GET audit",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "operations sign-in",
+      "actual": [
+        200,
+        "operations"
+      ],
+      "expected": [
+        200,
+        "operations"
+      ],
+      "pass": true
+    },
+    {
+      "check": "operations navigation",
+      "actual": [
+        "assistant",
+        "audit",
+        "client",
+        "dashboard",
+        "datasets",
+        "incidents",
+        "projects",
+        "quality",
+        "requirements",
+        "review",
+        "tasks",
+        "workforce"
+      ],
+      "expected": [
+        "assistant",
+        "audit",
+        "client",
+        "dashboard",
+        "datasets",
+        "incidents",
+        "projects",
+        "quality",
+        "requirements",
+        "review",
+        "tasks",
+        "workforce"
+      ],
+      "pass": true
+    },
+    {
+      "check": "operations GET dashboard",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "operations GET requirements",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "operations GET projects",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "operations GET workforce",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "operations GET tasks",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "operations GET review",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "operations GET quality",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "operations GET adjudication",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "operations GET benchmark",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "operations GET finance",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "operations GET incidents",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "operations GET datasets",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "operations GET client",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "operations GET assistant",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "operations GET audit",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "contributor sign-in",
+      "actual": [
+        200,
+        "contributor"
+      ],
+      "expected": [
+        200,
+        "contributor"
+      ],
+      "pass": true
+    },
+    {
+      "check": "contributor navigation",
+      "actual": [
+        "adjudication",
+        "datasets",
+        "tasks",
+        "workforce"
+      ],
+      "expected": [
+        "adjudication",
+        "datasets",
+        "tasks",
+        "workforce"
+      ],
+      "pass": true
+    },
+    {
+      "check": "contributor GET dashboard",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "contributor GET requirements",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "contributor GET projects",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "contributor GET workforce",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "contributor GET tasks",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "contributor GET review",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "contributor GET quality",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "contributor GET adjudication",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "contributor GET benchmark",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "contributor GET finance",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "contributor GET incidents",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "contributor GET datasets",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "contributor GET client",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "contributor GET assistant",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "contributor GET audit",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "reviewer sign-in",
+      "actual": [
+        200,
+        "reviewer"
+      ],
+      "expected": [
+        200,
+        "reviewer"
+      ],
+      "pass": true
+    },
+    {
+      "check": "reviewer navigation",
+      "actual": [
+        "adjudication",
+        "review",
+        "workforce"
+      ],
+      "expected": [
+        "adjudication",
+        "review",
+        "workforce"
+      ],
+      "pass": true
+    },
+    {
+      "check": "reviewer GET dashboard",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "reviewer GET requirements",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "reviewer GET projects",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "reviewer GET workforce",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "reviewer GET tasks",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "reviewer GET review",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "reviewer GET quality",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "reviewer GET adjudication",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "reviewer GET benchmark",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "reviewer GET finance",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "reviewer GET incidents",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "reviewer GET datasets",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "reviewer GET client",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "reviewer GET assistant",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "reviewer GET audit",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "expert sign-in",
+      "actual": [
+        200,
+        "expert"
+      ],
+      "expected": [
+        200,
+        "expert"
+      ],
+      "pass": true
+    },
+    {
+      "check": "expert navigation",
+      "actual": [
+        "adjudication",
+        "assistant",
+        "benchmark",
+        "datasets",
+        "quality",
+        "review"
+      ],
+      "expected": [
+        "adjudication",
+        "assistant",
+        "benchmark",
+        "datasets",
+        "quality",
+        "review"
+      ],
+      "pass": true
+    },
+    {
+      "check": "expert GET dashboard",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "expert GET requirements",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "expert GET projects",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "expert GET workforce",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "expert GET tasks",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "expert GET review",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "expert GET quality",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "expert GET adjudication",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "expert GET benchmark",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "expert GET finance",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "expert GET incidents",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "expert GET datasets",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "expert GET client",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "expert GET assistant",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "expert GET audit",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "qa sign-in",
+      "actual": [
+        200,
+        "qa"
+      ],
+      "expected": [
+        200,
+        "qa"
+      ],
+      "pass": true
+    },
+    {
+      "check": "qa navigation",
+      "actual": [
+        "adjudication",
+        "assistant",
+        "audit",
+        "benchmark",
+        "dashboard",
+        "datasets",
+        "incidents",
+        "quality",
+        "review"
+      ],
+      "expected": [
+        "adjudication",
+        "assistant",
+        "audit",
+        "benchmark",
+        "dashboard",
+        "datasets",
+        "incidents",
+        "quality",
+        "review"
+      ],
+      "pass": true
+    },
+    {
+      "check": "qa GET dashboard",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "qa GET requirements",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "qa GET projects",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "qa GET workforce",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "qa GET tasks",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "qa GET review",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "qa GET quality",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "qa GET adjudication",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "qa GET benchmark",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "qa GET finance",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "qa GET incidents",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "qa GET datasets",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "qa GET client",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "qa GET assistant",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "qa GET audit",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "finance sign-in",
+      "actual": [
+        200,
+        "finance"
+      ],
+      "expected": [
+        200,
+        "finance"
+      ],
+      "pass": true
+    },
+    {
+      "check": "finance navigation",
+      "actual": [
+        "assistant",
+        "audit",
+        "dashboard",
+        "finance",
+        "projects"
+      ],
+      "expected": [
+        "assistant",
+        "audit",
+        "dashboard",
+        "finance",
+        "projects"
+      ],
+      "pass": true
+    },
+    {
+      "check": "finance GET dashboard",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "finance GET requirements",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "finance GET projects",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "finance GET workforce",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "finance GET tasks",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "finance GET review",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "finance GET quality",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "finance GET adjudication",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "finance GET benchmark",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "finance GET finance",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "finance GET incidents",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "finance GET datasets",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "finance GET client",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "finance GET assistant",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "finance GET audit",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "client sign-in",
+      "actual": [
+        200,
+        "client"
+      ],
+      "expected": [
+        200,
+        "client"
+      ],
+      "pass": true
+    },
+    {
+      "check": "client navigation",
+      "actual": [
+        "client",
+        "projects",
+        "requirements"
+      ],
+      "expected": [
+        "client",
+        "projects",
+        "requirements"
+      ],
+      "pass": true
+    },
+    {
+      "check": "client GET dashboard",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "client GET requirements",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "client GET projects",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "client GET workforce",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "client GET tasks",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "client GET review",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "client GET quality",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "client GET adjudication",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "client GET benchmark",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "client GET finance",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "client GET incidents",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "client GET datasets",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "client GET client",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "client GET assistant",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "client GET audit",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "client project directory",
+      "actual": [
+        1,
+        5
+      ],
+      "expected": [
+        1,
+        5
+      ],
+      "pass": true
+    },
+    {
+      "check": "unassigned tenant /modules/projects returned 404",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "unassigned tenant /modules/requirements returned 404",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "unassigned tenant /modules/client returned 404",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "unassigned tenant /package/1 returned 404",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "unassigned tenant /insights returned 403",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "client milestone read-only",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "check": "anonymous task access",
+      "actual": 401,
+      "expected": 401,
+      "pass": true
+    },
+    {
+      "check": "persist scoped filter",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "enqueue scoped report",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "original report is downloadable",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "same session after process restart",
+      "actual": [
+        {
+          "cohort": "Harbor"
+        }
+      ],
+      "expected": [
+        {
+          "cohort": "Harbor"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "check": "restored foreign keys",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "check": "restored pages",
+      "actual": "ok",
+      "expected": "ok",
+      "pass": true
+    },
+    {
+      "check": "lead sign-in",
+      "actual": [
+        200,
+        "lead"
+      ],
+      "expected": [
+        200,
+        "lead"
+      ],
+      "pass": true
+    },
+    {
+      "check": "filter after restored DB boot",
+      "actual": [
+        {
+          "cohort": "Harbor"
+        }
+      ],
+      "expected": [
+        {
+          "cohort": "Harbor"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "check": "restored report HTTP",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "check": "restored report agrees with original",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,148 @@
+{
+  "label": "Synthetic data • Portfolio simulation",
+  "mode": "local deterministic simulation",
+  "suite_version": "office-suite-2.0",
+  "cases": 1000,
+  "templates": 50,
+  "results": {
+    "careful": {
+      "successes": 1000,
+      "cases": 1000,
+      "success_rate": 1.0,
+      "measured_latency_ms_p50": 0.06922900000000001,
+      "measured_latency_ms_p95": 6.895412199999997,
+      "modeled_cost_cents_per_success": 3.1,
+      "failure_taxonomy": {},
+      "tool_success_fraction": 0.967741935483871,
+      "unsupported_claims": 0,
+      "recovered": 100,
+      "domain": {
+        "Financial analysis": 100,
+        "Data science": 100,
+        "Excel automation": 100,
+        "SQL": 100,
+        "Document creation": 100,
+        "Business research": 100,
+        "Web navigation": 100,
+        "Software development": 100,
+        "Statistics": 100,
+        "Project management": 100
+      }
+    },
+    "shortcut": {
+      "successes": 300,
+      "cases": 1000,
+      "success_rate": 0.3,
+      "measured_latency_ms_p50": 0.045396,
+      "measured_latency_ms_p95": 6.615502099999998,
+      "modeled_cost_cents_per_success": 9.333333333333334,
+      "failure_taxonomy": {
+        "unsupported completion": 100,
+        "wrong result or source evidence": 600
+      },
+      "tool_success_fraction": 0.9642857142857143,
+      "unsupported_claims": 100,
+      "recovered": 0,
+      "domain": {
+        "Financial analysis": 30,
+        "Data science": 30,
+        "Excel automation": 30,
+        "SQL": 30,
+        "Document creation": 30,
+        "Business research": 30,
+        "Web navigation": 30,
+        "Software development": 30,
+        "Statistics": 30,
+        "Project management": 30
+      }
+    }
+  },
+  "paired_success_delta": 0.7,
+  "paired_family_bootstrap_ci95": [
+    0.7000000000000002,
+    0.7000000000000002
+  ],
+  "human_disagreement": null,
+  "human_eligibility": "No independent human ratings collected.",
+  "split_families": {
+    "development": [
+      "Business research/min",
+      "Business research/sum",
+      "Data science/min",
+      "Data science/sum",
+      "Document creation/min",
+      "Document creation/sum",
+      "Excel automation/min",
+      "Excel automation/sum",
+      "Financial analysis/min",
+      "Financial analysis/sum",
+      "Project management/min",
+      "Project management/sum",
+      "SQL/min",
+      "SQL/sum",
+      "Software development/min",
+      "Software development/sum",
+      "Statistics/min",
+      "Statistics/sum",
+      "Web navigation/min",
+      "Web navigation/sum"
+    ],
+    "validation": [
+      "Business research/max",
+      "Data science/max",
+      "Document creation/max",
+      "Excel automation/max",
+      "Financial analysis/max",
+      "Project management/max",
+      "SQL/max",
+      "Software development/max",
+      "Statistics/max",
+      "Web navigation/max"
+    ],
+    "test": [
+      "Business research/count",
+      "Business research/mean",
+      "Data science/count",
+      "Data science/mean",
+      "Document creation/count",
+      "Document creation/mean",
+      "Excel automation/count",
+      "Excel automation/mean",
+      "Financial analysis/count",
+      "Financial analysis/mean",
+      "Project management/count",
+      "Project management/mean",
+      "SQL/count",
+      "SQL/mean",
+      "Software development/count",
+      "Software development/mean",
+      "Statistics/count",
+      "Statistics/mean",
+      "Web navigation/count",
+      "Web navigation/mean"
+    ]
+  },
+  "workflow_kinds": [
+    "critical_path",
+    "find_route",
+    "operative_clause",
+    "orders_without_delivery",
+    "paired_change",
+    "policy_transitions",
+    "recalculate_invoice",
+    "reconcile_payment",
+    "resolve_revisions",
+    "source_supplier"
+  ],
+  "scope": "Each case combines an active-record aggregate and a bounded domain operation. Six artifact formats plus the SQL result JSON. Local deterministic fixtures.",
+  "case_fingerprint": "d63ec27351d9afe7c8db66f227534c89f7f24b8d05501ef1d19c098438152a02",
+  "scoring_version": "office-grader-1.2",
+  "regression_comparison": {
+    "comparable": false,
+    "reason": "No earlier run with the same suite, cases and grader version.",
+    "alerts": [],
+    "previous_run_id": null
+  },
+  "regressions": [],
+  "run_id": 1
+}

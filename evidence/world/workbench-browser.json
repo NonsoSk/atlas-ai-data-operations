@@ -1,0 +1,24 @@
+{
+  "label": "Synthetic data • Portfolio simulation",
+  "transport": "Playwright Chromium over isolated loopback HTTP",
+  "checks": [
+    "Mapped noncanonical CSV, normalized a duplicate and repaired cross-split source reuse.",
+    "Version, source-group count and quarantine survived a browser reload.",
+    "Handed the pinned candidate digest to a frozen release awaiting the independent audit.",
+    "Captured accepted attempts into v2 and restored the original membership as immutable v3.",
+    "Contributor and expert collection sessions did not render or query the restricted candidate workbench."
+  ],
+  "accessibility": [
+    {
+      "selector": "dialog[open]",
+      "passes": 15,
+      "violations": []
+    },
+    {
+      "selector": "[aria-label=\"Candidate dataset workbench\"]",
+      "passes": 16,
+      "violations": []
+    }
+  ],
+  "uncaught_browser_errors": []
+}

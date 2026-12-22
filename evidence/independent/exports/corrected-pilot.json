@@ -1,0 +1,43 @@
+{
+  "packages": [
+    {
+      "id": 1,
+      "sha256": "619bc64d2331e0fa2d1597f138a7a8115945dc30fcb5ce8c2337f3fa14a21176",
+      "members": 11,
+      "distinct_tasks": 3,
+      "rows": 3,
+      "member_hashes_checked": 10,
+      "version": 1,
+      "failures": []
+    },
+    {
+      "id": 3,
+      "sha256": "f858b951652a2e235ab8bdadf7a8528cd571049155592f94bb1797dc05f41102",
+      "members": 12,
+      "distinct_tasks": 1,
+      "rows": 1,
+      "member_hashes_checked": 11,
+      "version": 1,
+      "failures": []
+    }
+  ],
+  "reports": [
+    {
+      "folder": "current-pilot",
+      "source_digest": "121174a24b7ae0de",
+      "pdf_values": {
+        "Accepted tasks": "143",
+        "First-pass yield": "80.59%",
+        "Rework rate": "17.65%",
+        "Recognized revenue": "$3,030.00",
+        "Attributable cost": "$3,643.84",
+        "Recognized margin": "-20.26%",
+        "Audit accuracy": "100.00%",
+        "Client acceptance": "98.06%"
+      },
+      "milestones": 2,
+      "failures": []
+    }
+  ],
+  "historical_download_checked_against_recreated_pilot": null
+}

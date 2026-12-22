@@ -1,0 +1,49 @@
+{
+  "label": "Synthetic data • Portfolio simulation",
+  "verified": [
+    {
+      "mode": "image regions",
+      "reference": "0.2,0.25,0.7,0.8",
+      "source": "inspection.png"
+    },
+    {
+      "mode": "audio segments",
+      "reference": "150-430",
+      "source": "signal.wav"
+    },
+    {
+      "mode": "screen actions",
+      "reference": "500-900",
+      "source": "actions.json"
+    },
+    {
+      "mode": "evidence spans",
+      "reference": "0-63",
+      "source": "purchase-review.txt"
+    },
+    {
+      "mode": "pairwise preference",
+      "reference": "purchase-review.txt#request-receipt",
+      "source": "purchase-review.txt"
+    },
+    {
+      "mode": "scoring rubric",
+      "reference": "rubric-v1",
+      "source": "purchase-review.txt"
+    },
+    {
+      "mode": "chart QA",
+      "reference": "current minus prior",
+      "source": "weekly-counts.json"
+    },
+    {
+      "mode": "text classification",
+      "reference": "receiving log",
+      "source": "purchase-review.txt"
+    }
+  ],
+  "blinded_pairwise_order_stable": true,
+  "local_draft_recovered": true,
+  "expert_dispute_persisted": true,
+  "abstention_persisted": true
+}

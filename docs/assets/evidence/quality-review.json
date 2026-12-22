@@ -1,0 +1,279 @@
+{
+  "application_source_commit": "142ee8c89b7ab46e2f21e395554eb7db3f015a6b",
+  "status": "Reproduced locally with synthetic inputs",
+  "reproduced": "2026-12-22",
+  "command": "See quality-prioritization.md to regenerate each full profile, refit and independently check five seeds.",
+  "estimator_seed": 42,
+  "rank_tie_seed": 657,
+  "review_fraction": 0.15,
+  "experiments": {
+    "v3": {
+      "source": {
+        "profile": "full",
+        "generator_version": 3,
+        "seed": 42,
+        "signed_content_sha256": "85281fcca4610aca017ab15d64b21e610a9850c306d6fd29e854b3564e8ce445"
+      },
+      "model": "quality-1.2",
+      "sklearn": "1.9.1",
+      "distinct_tasks": 493756,
+      "population_attempts": 500000,
+      "sampled_attempts": 38625,
+      "stride": 13,
+      "split_attempts": {
+        "train": 18228,
+        "validation": 6137,
+        "test": 6166
+      },
+      "task_overlap": 0,
+      "test_defects": 651,
+      "split_dates": [
+        [
+          "2025-06-02",
+          "2026-11-23"
+        ],
+        [
+          "2025-06-02",
+          "2026-11-20"
+        ],
+        [
+          "2025-06-02",
+          "2026-11-20"
+        ]
+      ],
+      "capacity": {
+        "rules": {
+          "review_slots": 925,
+          "detected": 270,
+          "false_positives": 655
+        },
+        "isolation_forest": {
+          "review_slots": 925,
+          "detected": 302,
+          "false_positives": 623
+        },
+        "logistic": {
+          "review_slots": 925,
+          "detected": 292,
+          "false_positives": 633
+        },
+        "random": {
+          "review_slots": 925,
+          "detected": 109,
+          "false_positives": 816
+        }
+      },
+      "grouped_seeds": {
+        "11": {
+          "random": 98,
+          "isolation_forest": 308
+        },
+        "23": {
+          "random": 90,
+          "isolation_forest": 300
+        },
+        "42": {
+          "random": 109,
+          "isolation_forest": 302
+        },
+        "71": {
+          "random": 101,
+          "isolation_forest": 302
+        },
+        "101": {
+          "random": 94,
+          "isolation_forest": 306
+        }
+      },
+      "forward_test": {
+        "n": 101481,
+        "date_range": [
+          "2026-08-17",
+          "2026-11-23"
+        ],
+        "task_overlap": 0,
+        "prevalence": 0.11771661690365684,
+        "forest_average_precision": 0.39671368549518615,
+        "without_evidence_fields_average_precision": 0.15298314735012847,
+        "permuted_label_average_precision": 0.1172223093941155,
+        "task_bootstrap_95": [
+          0.38627440492274095,
+          0.4059499599531207
+        ]
+      },
+      "synthetic_label_fractions_by_missing_evidence": {
+        "0": {
+          "size": 476120,
+          "sum": 34779,
+          "mean": 0.07304671091321516
+        },
+        "1": {
+          "size": 23880,
+          "sum": 18054,
+          "mean": 0.7560301507537689
+        }
+      },
+      "independent_quality_sample": {
+        "n": 1932,
+        "frame": 38625,
+        "design": "simple random sample without replacement; separate contract release audit required",
+        "seed": 431
+      },
+      "generation": {
+        "python": "3.14.8",
+        "sqlite": "3.50.4",
+        "machine": "arm64",
+        "operating_system": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+        "elapsed_seconds": 251.19,
+        "database_bytes": 613695488,
+        "label_database_bytes": 9220096,
+        "population_content_id": "85281fcca4610aca017ab15d64b21e610a9850c306d6fd29e854b3564e8ce445"
+      },
+      "population_grain": {
+        "work_items": 493856,
+        "tasks_with_submissions": 493756,
+        "submission_attempts": 500000,
+        "later_attempts": 6244,
+        "review_decisions": 350000,
+        "attempts_reviewed": 300000,
+        "simulated_payments": 100000,
+        "historical_deliveries": 201879,
+        "client_accepted": 187703
+      }
+    },
+    "v5": {
+      "source": {
+        "profile": "full",
+        "generator_version": 5,
+        "seed": 42,
+        "signed_content_sha256": "16456981245669de3c73dc601c6e4bcad513deafe3921581c2421d7a7204a7f4"
+      },
+      "model": "quality-1.2",
+      "sklearn": "1.9.1",
+      "distinct_tasks": 493733,
+      "population_attempts": 500000,
+      "sampled_attempts": 38710,
+      "stride": 13,
+      "split_attempts": {
+        "train": 18331,
+        "validation": 6184,
+        "test": 6240
+      },
+      "task_overlap": 0,
+      "test_defects": 714,
+      "split_dates": [
+        [
+          "2025-06-02",
+          "2026-11-30"
+        ],
+        [
+          "2025-06-02",
+          "2026-11-30"
+        ],
+        [
+          "2025-06-02",
+          "2026-11-30"
+        ]
+      ],
+      "capacity": {
+        "rules": {
+          "review_slots": 936,
+          "detected": 311,
+          "false_positives": 625
+        },
+        "isolation_forest": {
+          "review_slots": 936,
+          "detected": 354,
+          "false_positives": 582
+        },
+        "logistic": {
+          "review_slots": 936,
+          "detected": 335,
+          "false_positives": 601
+        },
+        "random": {
+          "review_slots": 936,
+          "detected": 100,
+          "false_positives": 836
+        }
+      },
+      "grouped_seeds": {
+        "11": {
+          "random": 96,
+          "isolation_forest": 351
+        },
+        "23": {
+          "random": 89,
+          "isolation_forest": 360
+        },
+        "42": {
+          "random": 100,
+          "isolation_forest": 354
+        },
+        "71": {
+          "random": 105,
+          "isolation_forest": 350
+        },
+        "101": {
+          "random": 109,
+          "isolation_forest": 364
+        }
+      },
+      "forward_test": {
+        "n": 101570,
+        "date_range": [
+          "2026-08-24",
+          "2026-11-30"
+        ],
+        "task_overlap": 0,
+        "prevalence": 0.12166978438515309,
+        "forest_average_precision": 0.4056987052129837,
+        "without_evidence_fields_average_precision": 0.15357328649622096,
+        "permuted_label_average_precision": 0.12103530992362299,
+        "task_bootstrap_95": [
+          0.3958728731232977,
+          0.41671013653009464
+        ]
+      },
+      "synthetic_label_fractions_by_missing_evidence": {
+        "0": {
+          "size": 475991,
+          "sum": 34973,
+          "mean": 0.07347407829139627
+        },
+        "1": {
+          "size": 24009,
+          "sum": 18145,
+          "mean": 0.7557582573201717
+        }
+      },
+      "independent_quality_sample": {
+        "n": 1936,
+        "frame": 38710,
+        "design": "simple random sample without replacement; separate contract release audit required",
+        "seed": 431
+      },
+      "generation": {
+        "python": "3.14.8",
+        "sqlite": "3.50.4",
+        "machine": "arm64",
+        "operating_system": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+        "elapsed_seconds": 254.4,
+        "database_bytes": 674877440,
+        "label_database_bytes": 9945088,
+        "population_content_id": "16456981245669de3c73dc601c6e4bcad513deafe3921581c2421d7a7204a7f4"
+      },
+      "population_grain": {
+        "work_items": 493833,
+        "tasks_with_submissions": 493733,
+        "submission_attempts": 500000,
+        "later_attempts": 6267,
+        "review_decisions": 350000,
+        "attempts_reviewed": 300000,
+        "simulated_payments": 100000,
+        "historical_deliveries": 201746,
+        "client_accepted": 187619
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+key,practice,source,request,result,proposed
+OF-17,Finance,invoice-17.csv#B2,Verify the signed adjustment,1250,train
+OF-18,Finance,invoice-17.csv#B3,Check the freight line,280,test
+" of-17 ",Finance,invoice-17.csv#B2,Verify the signed adjustment,1250,train
+OF-19,Unknown domain,invoice-19.csv#B2,Check the billed total,800,validation

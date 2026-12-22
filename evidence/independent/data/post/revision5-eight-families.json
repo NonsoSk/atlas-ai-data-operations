@@ -1,0 +1,73 @@
+{
+  "source": "data/independent-full-v5/atlas.sqlite",
+  "archive": "evidence/independent/data/post/revision5-eight-families.zip",
+  "decoded_cases": [
+    {
+      "task_id": 462512,
+      "family": "Trend interpretation",
+      "source": "sources/task-462512.json",
+      "locator": "trend.svg#case=462512;series=prior,current",
+      "decoded_answer": "+16 observations",
+      "agrees": true
+    },
+    {
+      "task_id": 462513,
+      "family": "Segment review",
+      "source": "sources/task-462513.json",
+      "locator": "signal.wav#case=462513;ms=0-600",
+      "decoded_answer": "tone segment 150–430 ms",
+      "agrees": true
+    },
+    {
+      "task_id": 462519,
+      "family": "Queue analysis",
+      "source": "sources/task-462519.json",
+      "locator": "inventory.sqlite#case=462519;rows=1-10",
+      "decoded_answer": "3 eligible rows",
+      "agrees": true
+    },
+    {
+      "task_id": 462716,
+      "family": "Balance reconciliation",
+      "source": "sources/task-462716.json",
+      "locator": "invoice.csv#case=462716;cells=B2:B3",
+      "decoded_answer": "1351.94 USD",
+      "agrees": true
+    },
+    {
+      "task_id": 462717,
+      "family": "Evidence selection",
+      "source": "sources/task-462717.json",
+      "locator": "policy.txt#case=462717;section=2",
+      "decoded_answer": "Procedure §2. Verify receipt and approval before release.",
+      "agrees": true
+    },
+    {
+      "task_id": 462719,
+      "family": "Region annotation",
+      "source": "sources/task-462719.json",
+      "locator": "inspection.png#case=462719;image=full",
+      "decoded_answer": "region [18,14,60,40]",
+      "agrees": true
+    },
+    {
+      "task_id": 463158,
+      "family": "Exception report",
+      "source": "sources/task-463158.json",
+      "locator": "policy.txt#case=463158;fields=receipt,approval",
+      "decoded_answer": "The order lacks approval.",
+      "agrees": true
+    },
+    {
+      "task_id": 463159,
+      "family": "Action verification",
+      "source": "sources/task-463159.json",
+      "locator": "actions.json#case=463159;frames=0-2",
+      "decoded_answer": "Confirmed",
+      "agrees": true
+    }
+  ],
+  "hashed_members": 20,
+  "all_members_match": true,
+  "selection": "First eligible case with independently reproducible answer per family for verification of serialization. No quality rate estimated."
+}

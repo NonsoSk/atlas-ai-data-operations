@@ -1,0 +1,5620 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "source": "85281fcca4610aca017ab15d64b21e610a9850c306d6fd29e854b3564e8ce445",
+  "profile": {
+    "clearance_days": 10,
+    "defect_rate": 0.085,
+    "end_date": "2026-11-30",
+    "generator_version": 3,
+    "locale": "en",
+    "profile": "full",
+    "seed": 42,
+    "time_sigma": 0.42,
+    "volume": 500000
+  },
+  "clock": "2026-12-01T00:00:00Z",
+  "slices": [
+    {
+      "filters": {},
+      "rows": 21205,
+      "metrics": {
+        "throughput": {
+          "expected": 11037,
+          "actual": 11037,
+          "expected_components": [
+            11037,
+            50000
+          ],
+          "actual_components": [
+            11037,
+            50000
+          ],
+          "match": true
+        },
+        "first_pass_yield": {
+          "expected": 85.32,
+          "actual": 85.32,
+          "expected_components": [
+            10744,
+            12593
+          ],
+          "actual_components": [
+            10744,
+            12593
+          ],
+          "match": true
+        },
+        "rework_rate": {
+          "expected": 13.69,
+          "actual": 14.68,
+          "expected_components": [
+            1724,
+            12593
+          ],
+          "actual_components": [
+            1849,
+            12593
+          ],
+          "match": false
+        },
+        "recognized_revenue": {
+          "expected": 238560.0,
+          "actual": 238560.0,
+          "expected_components": [
+            23856000,
+            100
+          ],
+          "actual_components": [
+            23856000,
+            100
+          ],
+          "match": true
+        },
+        "cost": {
+          "expected": 277162.85,
+          "actual": 277162.85,
+          "expected_components": [
+            27716285,
+            100
+          ],
+          "actual_components": [
+            27716285,
+            100
+          ],
+          "match": true
+        },
+        "margin": {
+          "expected": -16.18,
+          "actual": -16.18,
+          "expected_components": [
+            -3860285,
+            23856000
+          ],
+          "actual_components": [
+            -3860285,
+            23856000
+          ],
+          "match": true
+        },
+        "audit_accuracy": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "client_acceptance": {
+          "expected": 96.39,
+          "actual": 96.39,
+          "expected_components": [
+            7952,
+            8250
+          ],
+          "actual_components": [
+            7952,
+            8250
+          ],
+          "match": true
+        },
+        "gross_submissions": {
+          "expected": 21520,
+          "actual": 21520,
+          "expected_components": [
+            21520,
+            null
+          ],
+          "actual_components": [
+            21520,
+            null
+          ],
+          "match": true
+        },
+        "handling_time": {
+          "expected": 18.09,
+          "actual": 18.09,
+          "expected_components": [
+            389252.2,
+            21520
+          ],
+          "actual_components": [
+            389252.2,
+            21520
+          ],
+          "match": true
+        },
+        "cost_per_accepted": {
+          "expected": 25.11,
+          "actual": 25.11,
+          "expected_components": [
+            277162.85,
+            11037
+          ],
+          "actual_components": [
+            277162.85,
+            11037
+          ],
+          "match": true
+        },
+        "pending": {
+          "expected": 6212,
+          "actual": 8608,
+          "expected_components": [
+            6212,
+            null
+          ],
+          "actual_components": [
+            8608,
+            null
+          ],
+          "match": false
+        },
+        "backlog_age": {
+          "expected": 42,
+          "actual": 42,
+          "expected_components": [
+            42,
+            null
+          ],
+          "actual_components": [
+            42,
+            null
+          ],
+          "match": true
+        },
+        "contract_value": {
+          "expected": 1500000.0,
+          "actual": 1500000.0,
+          "expected_components": [
+            150000000,
+            100
+          ],
+          "actual_components": [
+            150000000,
+            100
+          ],
+          "match": true
+        },
+        "audit_defect_rate": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "escaped_defects": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "overturn_rate": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "sla_compliance": {
+          "expected": 50.68,
+          "actual": 50.68,
+          "expected_components": [
+            10745,
+            21201
+          ],
+          "actual_components": [
+            10745,
+            21201
+          ],
+          "match": true
+        },
+        "duplicate_rate": {
+          "expected": 0.38,
+          "actual": 0.38,
+          "expected_components": [
+            77,
+            20390
+          ],
+          "actual_components": [
+            77,
+            20390
+          ],
+          "match": true
+        },
+        "coverage": {
+          "expected": 22.07,
+          "actual": 22.07,
+          "expected_components": [
+            11037,
+            50000
+          ],
+          "actual_components": [
+            11037,
+            50000
+          ],
+          "match": true
+        },
+        "utilization": {
+          "expected": 1.09,
+          "actual": 1.09,
+          "expected_components": [
+            218368.9999999996,
+            20049408.0
+          ],
+          "actual_components": [
+            218369.0,
+            20049408
+          ],
+          "match": true
+        },
+        "gold_accuracy": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "time_to_proficiency": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "repeat_corrections": {
+          "expected": 26,
+          "actual": 26,
+          "expected_components": [
+            26,
+            null
+          ],
+          "actual_components": [
+            26,
+            null
+          ],
+          "match": true
+        },
+        "outstanding_delivery": {
+          "expected": 303,
+          "actual": 303,
+          "expected_components": [
+            303,
+            null
+          ],
+          "actual_components": [
+            303,
+            null
+          ],
+          "match": true
+        },
+        "client_resubmissions": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        },
+        "client_reversals": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        }
+      },
+      "handling_by_difficulty": {
+        "1": {
+          "median": 13.7,
+          "p90": 23.2,
+          "n": 11930,
+          "match": true
+        },
+        "3": {
+          "median": 25.0,
+          "p90": 44.3,
+          "n": 2408,
+          "match": true
+        },
+        "2": {
+          "median": 18.3,
+          "p90": 31.7,
+          "n": 7182,
+          "match": true
+        }
+      },
+      "trend": [
+        {
+          "cutoff": "2026-11-30",
+          "window": 3,
+          "expected": [
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 8046,
+              "accepted": 4096,
+              "project_plan": 10976
+            },
+            {
+              "month": "2026-11",
+              "attempts": 13474,
+              "accepted": 6941,
+              "project_plan": 25609
+            }
+          ],
+          "actual": [
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 8046,
+              "accepted": 4096,
+              "project_plan": 10976
+            },
+            {
+              "month": "2026-11",
+              "attempts": 13474,
+              "accepted": 6941,
+              "project_plan": 25609
+            }
+          ],
+          "expected_statuses": {
+            "open": 4,
+            "submitted": 6212,
+            "rework": 3827,
+            "accepted": 11037,
+            "disputed": 125
+          },
+          "actual_statuses": {
+            "accepted": 11037,
+            "submitted": 6212,
+            "rework": 3827,
+            "disputed": 125,
+            "open": 4
+          },
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        },
+        {
+          "cutoff": "2026-10-07",
+          "window": 6,
+          "expected": [
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            }
+          ],
+          "actual": [
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            }
+          ],
+          "expected_statuses": {},
+          "actual_statuses": {},
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        },
+        {
+          "cutoff": "2026-10-31",
+          "window": 12,
+          "expected": [
+            {
+              "month": "2025-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2025-12",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-01",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-02",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-03",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-04",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 8046,
+              "accepted": 4096,
+              "project_plan": 10976
+            }
+          ],
+          "actual": [
+            {
+              "month": "2025-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2025-12",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-01",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-02",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-03",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-04",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 8046,
+              "accepted": 4096,
+              "project_plan": 10976
+            }
+          ],
+          "expected_statuses": {
+            "submitted": 2406,
+            "rework": 1346,
+            "accepted": 4371,
+            "disputed": 46
+          },
+          "actual_statuses": {
+            "accepted": 4371,
+            "submitted": 2406,
+            "rework": 1346,
+            "disputed": 46
+          },
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        }
+      ]
+    },
+    {
+      "filters": {
+        "domain": 1
+      },
+      "rows": 1340,
+      "metrics": {
+        "throughput": {
+          "expected": 700,
+          "actual": 700,
+          "expected_components": [
+            700,
+            50000
+          ],
+          "actual_components": [
+            700,
+            50000
+          ],
+          "match": true
+        },
+        "first_pass_yield": {
+          "expected": 85.93,
+          "actual": 85.93,
+          "expected_components": [
+            684,
+            796
+          ],
+          "actual_components": [
+            684,
+            796
+          ],
+          "match": true
+        },
+        "rework_rate": {
+          "expected": 13.32,
+          "actual": 14.07,
+          "expected_components": [
+            106,
+            796
+          ],
+          "actual_components": [
+            112,
+            796
+          ],
+          "match": false
+        },
+        "recognized_revenue": {
+          "expected": 14790.0,
+          "actual": 14790.0,
+          "expected_components": [
+            1479000,
+            100
+          ],
+          "actual_components": [
+            1479000,
+            100
+          ],
+          "match": true
+        },
+        "cost": {
+          "expected": 16060.73,
+          "actual": 16060.73,
+          "expected_components": [
+            1606073,
+            100
+          ],
+          "actual_components": [
+            1606073,
+            100
+          ],
+          "match": true
+        },
+        "margin": {
+          "expected": -8.59,
+          "actual": -8.59,
+          "expected_components": [
+            -127073,
+            1479000
+          ],
+          "actual_components": [
+            -127073,
+            1479000
+          ],
+          "match": true
+        },
+        "audit_accuracy": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "client_acceptance": {
+          "expected": 95.36,
+          "actual": 95.36,
+          "expected_components": [
+            493,
+            517
+          ],
+          "actual_components": [
+            493,
+            517
+          ],
+          "match": true
+        },
+        "gross_submissions": {
+          "expected": 1360,
+          "actual": 1360,
+          "expected_components": [
+            1360,
+            null
+          ],
+          "actual_components": [
+            1360,
+            null
+          ],
+          "match": true
+        },
+        "handling_time": {
+          "expected": 17.11,
+          "actual": 17.11,
+          "expected_components": [
+            23267.6,
+            1360
+          ],
+          "actual_components": [
+            23267.6,
+            1360
+          ],
+          "match": true
+        },
+        "cost_per_accepted": {
+          "expected": 22.94,
+          "actual": 22.94,
+          "expected_components": [
+            16060.73,
+            700
+          ],
+          "actual_components": [
+            16060.73,
+            700
+          ],
+          "match": true
+        },
+        "pending": {
+          "expected": 390,
+          "actual": 544,
+          "expected_components": [
+            390,
+            null
+          ],
+          "actual_components": [
+            544,
+            null
+          ],
+          "match": false
+        },
+        "backlog_age": {
+          "expected": 42,
+          "actual": 42,
+          "expected_components": [
+            42,
+            null
+          ],
+          "actual_components": [
+            42,
+            null
+          ],
+          "match": true
+        },
+        "contract_value": {
+          "expected": 1500000.0,
+          "actual": 1500000.0,
+          "expected_components": [
+            150000000,
+            100
+          ],
+          "actual_components": [
+            150000000,
+            100
+          ],
+          "match": true
+        },
+        "audit_defect_rate": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "escaped_defects": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "overturn_rate": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "sla_compliance": {
+          "expected": 51.64,
+          "actual": 51.64,
+          "expected_components": [
+            692,
+            1340
+          ],
+          "actual_components": [
+            692,
+            1340
+          ],
+          "match": true
+        },
+        "duplicate_rate": {
+          "expected": 0.39,
+          "actual": 0.39,
+          "expected_components": [
+            5,
+            1287
+          ],
+          "actual_components": [
+            5,
+            1287
+          ],
+          "match": true
+        },
+        "coverage": {
+          "expected": 21.0,
+          "actual": 21.0,
+          "expected_components": [
+            700,
+            3334
+          ],
+          "actual_components": [
+            700,
+            3334
+          ],
+          "match": true
+        },
+        "utilization": {
+          "expected": 0.29,
+          "actual": 0.29,
+          "expected_components": [
+            12424.700000000003,
+            4349856.0
+          ],
+          "actual_components": [
+            12424.7,
+            4349856
+          ],
+          "match": true
+        },
+        "gold_accuracy": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "time_to_proficiency": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "repeat_corrections": {
+          "expected": 4,
+          "actual": 4,
+          "expected_components": [
+            4,
+            null
+          ],
+          "actual_components": [
+            4,
+            null
+          ],
+          "match": true
+        },
+        "outstanding_delivery": {
+          "expected": 23,
+          "actual": 23,
+          "expected_components": [
+            23,
+            null
+          ],
+          "actual_components": [
+            23,
+            null
+          ],
+          "match": true
+        },
+        "client_resubmissions": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        },
+        "client_reversals": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        }
+      },
+      "handling_by_difficulty": {
+        "1": {
+          "median": 13.25,
+          "p90": 21.79,
+          "n": 762,
+          "match": true
+        },
+        "2": {
+          "median": 17.0,
+          "p90": 29.56,
+          "n": 459,
+          "match": true
+        },
+        "3": {
+          "median": 24.6,
+          "p90": 42.12,
+          "n": 139,
+          "match": true
+        }
+      },
+      "trend": [
+        {
+          "cutoff": "2026-11-30",
+          "window": 3,
+          "expected": [
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 540,
+              "accepted": 273,
+              "project_plan": 10976
+            },
+            {
+              "month": "2026-11",
+              "attempts": 820,
+              "accepted": 427,
+              "project_plan": 25609
+            }
+          ],
+          "actual": [
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 540,
+              "accepted": 273,
+              "project_plan": 10976
+            },
+            {
+              "month": "2026-11",
+              "attempts": 820,
+              "accepted": 427,
+              "project_plan": 25609
+            }
+          ],
+          "expected_statuses": {
+            "submitted": 390,
+            "rework": 244,
+            "accepted": 700,
+            "disputed": 6
+          },
+          "actual_statuses": {
+            "accepted": 700,
+            "submitted": 390,
+            "rework": 244,
+            "disputed": 6
+          },
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        },
+        {
+          "cutoff": "2026-10-07",
+          "window": 6,
+          "expected": [
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            }
+          ],
+          "actual": [
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            }
+          ],
+          "expected_statuses": {},
+          "actual_statuses": {},
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        },
+        {
+          "cutoff": "2026-10-31",
+          "window": 12,
+          "expected": [
+            {
+              "month": "2025-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2025-12",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-01",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-02",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-03",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-04",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 540,
+              "accepted": 273,
+              "project_plan": 10976
+            }
+          ],
+          "actual": [
+            {
+              "month": "2025-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2025-12",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-01",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-02",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-03",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-04",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 540,
+              "accepted": 273,
+              "project_plan": 10976
+            }
+          ],
+          "expected_statuses": {
+            "submitted": 163,
+            "rework": 103,
+            "accepted": 295,
+            "disputed": 3
+          },
+          "actual_statuses": {
+            "accepted": 295,
+            "submitted": 163,
+            "rework": 103,
+            "disputed": 3
+          },
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        }
+      ]
+    },
+    {
+      "filters": {
+        "cohort": "Juniper",
+        "language": "en"
+      },
+      "rows": 5416,
+      "metrics": {
+        "throughput": {
+          "expected": 2645,
+          "actual": 2645,
+          "expected_components": [
+            2645,
+            50000
+          ],
+          "actual_components": [
+            2645,
+            50000
+          ],
+          "match": true
+        },
+        "first_pass_yield": {
+          "expected": 78.94,
+          "actual": 78.94,
+          "expected_components": [
+            2545,
+            3224
+          ],
+          "actual_components": [
+            2545,
+            3224
+          ],
+          "match": true
+        },
+        "rework_rate": {
+          "expected": 20.04,
+          "actual": 21.06,
+          "expected_components": [
+            646,
+            3224
+          ],
+          "actual_components": [
+            679,
+            3224
+          ],
+          "match": false
+        },
+        "recognized_revenue": {
+          "expected": 56250.0,
+          "actual": 56250.0,
+          "expected_components": [
+            5625000,
+            100
+          ],
+          "actual_components": [
+            5625000,
+            100
+          ],
+          "match": true
+        },
+        "cost": {
+          "expected": 62442.91,
+          "actual": 62442.91,
+          "expected_components": [
+            6244291,
+            100
+          ],
+          "actual_components": [
+            6244291,
+            100
+          ],
+          "match": true
+        },
+        "margin": {
+          "expected": -11.01,
+          "actual": -11.01,
+          "expected_components": [
+            -619291,
+            5625000
+          ],
+          "actual_components": [
+            -619291,
+            5625000
+          ],
+          "match": true
+        },
+        "audit_accuracy": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "client_acceptance": {
+          "expected": 96.25,
+          "actual": 96.25,
+          "expected_components": [
+            1875,
+            1948
+          ],
+          "actual_components": [
+            1875,
+            1948
+          ],
+          "match": true
+        },
+        "gross_submissions": {
+          "expected": 5529,
+          "actual": 5529,
+          "expected_components": [
+            5529,
+            null
+          ],
+          "actual_components": [
+            5529,
+            null
+          ],
+          "match": true
+        },
+        "handling_time": {
+          "expected": 17.96,
+          "actual": 17.96,
+          "expected_components": [
+            99318.1,
+            5529
+          ],
+          "actual_components": [
+            99318.1,
+            5529
+          ],
+          "match": true
+        },
+        "cost_per_accepted": {
+          "expected": 23.61,
+          "actual": 23.61,
+          "expected_components": [
+            62442.91,
+            2645
+          ],
+          "actual_components": [
+            62442.91,
+            2645
+          ],
+          "match": true
+        },
+        "pending": {
+          "expected": 1552,
+          "actual": 2192,
+          "expected_components": [
+            1552,
+            null
+          ],
+          "actual_components": [
+            2192,
+            null
+          ],
+          "match": false
+        },
+        "backlog_age": {
+          "expected": 42,
+          "actual": 42,
+          "expected_components": [
+            42,
+            null
+          ],
+          "actual_components": [
+            42,
+            null
+          ],
+          "match": true
+        },
+        "contract_value": {
+          "expected": 1500000.0,
+          "actual": 1500000.0,
+          "expected_components": [
+            150000000,
+            100
+          ],
+          "actual_components": [
+            150000000,
+            100
+          ],
+          "match": true
+        },
+        "audit_defect_rate": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "escaped_defects": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "overturn_rate": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "sla_compliance": {
+          "expected": 47.49,
+          "actual": 47.49,
+          "expected_components": [
+            2572,
+            5416
+          ],
+          "actual_components": [
+            2572,
+            5416
+          ],
+          "match": true
+        },
+        "duplicate_rate": {
+          "expected": 0.35,
+          "actual": 0.35,
+          "expected_components": [
+            18,
+            5119
+          ],
+          "actual_components": [
+            18,
+            5119
+          ],
+          "match": true
+        },
+        "coverage": {
+          "expected": 5.29,
+          "actual": 5.29,
+          "expected_components": [
+            2645,
+            50000
+          ],
+          "actual_components": [
+            2645,
+            50000
+          ],
+          "match": true
+        },
+        "utilization": {
+          "expected": 1.11,
+          "actual": 1.11,
+          "expected_components": [
+            56668.60000000005,
+            5092224.0
+          ],
+          "actual_components": [
+            56668.6,
+            5092224
+          ],
+          "match": true
+        },
+        "gold_accuracy": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "time_to_proficiency": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "repeat_corrections": {
+          "expected": 13,
+          "actual": 13,
+          "expected_components": [
+            13,
+            null
+          ],
+          "actual_components": [
+            13,
+            null
+          ],
+          "match": true
+        },
+        "outstanding_delivery": {
+          "expected": 70,
+          "actual": 70,
+          "expected_components": [
+            70,
+            null
+          ],
+          "actual_components": [
+            70,
+            null
+          ],
+          "match": true
+        },
+        "client_resubmissions": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        },
+        "client_reversals": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        }
+      },
+      "handling_by_difficulty": {
+        "3": {
+          "median": 25.55,
+          "p90": 44.8,
+          "n": 616,
+          "match": true
+        },
+        "1": {
+          "median": 13.6,
+          "p90": 23.0,
+          "n": 3074,
+          "match": true
+        },
+        "2": {
+          "median": 17.9,
+          "p90": 31.5,
+          "n": 1839,
+          "match": true
+        }
+      },
+      "trend": [
+        {
+          "cutoff": "2026-11-30",
+          "window": 3,
+          "expected": [
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 2041,
+              "accepted": 1031,
+              "project_plan": 10976
+            },
+            {
+              "month": "2026-11",
+              "attempts": 3488,
+              "accepted": 1614,
+              "project_plan": 25609
+            }
+          ],
+          "actual": [
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 2041,
+              "accepted": 1031,
+              "project_plan": 10976
+            },
+            {
+              "month": "2026-11",
+              "attempts": 3488,
+              "accepted": 1614,
+              "project_plan": 25609
+            }
+          ],
+          "expected_statuses": {
+            "submitted": 1552,
+            "rework": 1186,
+            "accepted": 2645,
+            "disputed": 33
+          },
+          "actual_statuses": {
+            "accepted": 2645,
+            "submitted": 1552,
+            "rework": 1186,
+            "disputed": 33
+          },
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        },
+        {
+          "cutoff": "2026-10-07",
+          "window": 6,
+          "expected": [
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            }
+          ],
+          "actual": [
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            }
+          ],
+          "expected_statuses": {},
+          "actual_statuses": {},
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        },
+        {
+          "cutoff": "2026-10-31",
+          "window": 12,
+          "expected": [
+            {
+              "month": "2025-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2025-12",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-01",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-02",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-03",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-04",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 2041,
+              "accepted": 1031,
+              "project_plan": 10976
+            }
+          ],
+          "actual": [
+            {
+              "month": "2025-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2025-12",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-01",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-02",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-03",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-04",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 2041,
+              "accepted": 1031,
+              "project_plan": 10976
+            }
+          ],
+          "expected_statuses": {
+            "submitted": 602,
+            "accepted": 1087,
+            "rework": 366,
+            "disputed": 6
+          },
+          "actual_statuses": {
+            "accepted": 1087,
+            "submitted": 602,
+            "rework": 366,
+            "disputed": 6
+          },
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        }
+      ]
+    },
+    {
+      "filters": {
+        "version": 2,
+        "start": "2026-11-05",
+        "end": "2026-11-18"
+      },
+      "rows": 1538,
+      "metrics": {
+        "throughput": {
+          "expected": 642,
+          "actual": 642,
+          "expected_components": [
+            642,
+            50000
+          ],
+          "actual_components": [
+            642,
+            50000
+          ],
+          "match": true
+        },
+        "first_pass_yield": {
+          "expected": 65.45,
+          "actual": 65.45,
+          "expected_components": [
+            593,
+            906
+          ],
+          "actual_components": [
+            593,
+            906
+          ],
+          "match": true
+        },
+        "rework_rate": {
+          "expected": 32.89,
+          "actual": 34.55,
+          "expected_components": [
+            298,
+            906
+          ],
+          "actual_components": [
+            313,
+            906
+          ],
+          "match": false
+        },
+        "recognized_revenue": {
+          "expected": 13650.0,
+          "actual": 13650.0,
+          "expected_components": [
+            1365000,
+            100
+          ],
+          "actual_components": [
+            1365000,
+            100
+          ],
+          "match": true
+        },
+        "cost": {
+          "expected": 18159.68,
+          "actual": 18159.68,
+          "expected_components": [
+            1815968,
+            100
+          ],
+          "actual_components": [
+            1815968,
+            100
+          ],
+          "match": true
+        },
+        "margin": {
+          "expected": -33.04,
+          "actual": -33.04,
+          "expected_components": [
+            -450968,
+            1365000
+          ],
+          "actual_components": [
+            -450968,
+            1365000
+          ],
+          "match": true
+        },
+        "audit_accuracy": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "client_acceptance": {
+          "expected": 95.99,
+          "actual": 95.99,
+          "expected_components": [
+            455,
+            474
+          ],
+          "actual_components": [
+            455,
+            474
+          ],
+          "match": true
+        },
+        "gross_submissions": {
+          "expected": 1593,
+          "actual": 1593,
+          "expected_components": [
+            1593,
+            null
+          ],
+          "actual_components": [
+            1593,
+            null
+          ],
+          "match": true
+        },
+        "handling_time": {
+          "expected": 17.84,
+          "actual": 17.84,
+          "expected_components": [
+            28415.0,
+            1593
+          ],
+          "actual_components": [
+            28415.0,
+            1593
+          ],
+          "match": true
+        },
+        "cost_per_accepted": {
+          "expected": 28.29,
+          "actual": 28.29,
+          "expected_components": [
+            18159.68,
+            642
+          ],
+          "actual_components": [
+            18159.68,
+            642
+          ],
+          "match": true
+        },
+        "pending": {
+          "expected": 442,
+          "actual": 632,
+          "expected_components": [
+            442,
+            null
+          ],
+          "actual_components": [
+            632,
+            null
+          ],
+          "match": false
+        },
+        "backlog_age": {
+          "expected": 21,
+          "actual": 21,
+          "expected_components": [
+            21,
+            null
+          ],
+          "actual_components": [
+            21,
+            null
+          ],
+          "match": true
+        },
+        "contract_value": {
+          "expected": 1500000.0,
+          "actual": 1500000.0,
+          "expected_components": [
+            150000000,
+            100
+          ],
+          "actual_components": [
+            150000000,
+            100
+          ],
+          "match": true
+        },
+        "audit_defect_rate": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "escaped_defects": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "overturn_rate": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "sla_compliance": {
+          "expected": 40.77,
+          "actual": 40.77,
+          "expected_components": [
+            627,
+            1538
+          ],
+          "actual_components": [
+            627,
+            1538
+          ],
+          "match": true
+        },
+        "duplicate_rate": {
+          "expected": 0.43,
+          "actual": 0.43,
+          "expected_components": [
+            6,
+            1395
+          ],
+          "actual_components": [
+            6,
+            1395
+          ],
+          "match": true
+        },
+        "coverage": {
+          "expected": 1.28,
+          "actual": 1.28,
+          "expected_components": [
+            642,
+            50000
+          ],
+          "actual_components": [
+            642,
+            50000
+          ],
+          "match": true
+        },
+        "utilization": {
+          "expected": 1.22,
+          "actual": 1.22,
+          "expected_components": [
+            28347.80000000001,
+            2316144.0
+          ],
+          "actual_components": [
+            28347.8,
+            2316144
+          ],
+          "match": true
+        },
+        "gold_accuracy": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "time_to_proficiency": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "repeat_corrections": {
+          "expected": 6,
+          "actual": 6,
+          "expected_components": [
+            6,
+            null
+          ],
+          "actual_components": [
+            6,
+            null
+          ],
+          "match": true
+        },
+        "outstanding_delivery": {
+          "expected": 17,
+          "actual": 17,
+          "expected_components": [
+            17,
+            null
+          ],
+          "actual_components": [
+            17,
+            null
+          ],
+          "match": true
+        },
+        "client_resubmissions": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        },
+        "client_reversals": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        }
+      },
+      "handling_by_difficulty": {
+        "1": {
+          "median": 13.6,
+          "p90": 23.04,
+          "n": 884,
+          "match": true
+        },
+        "3": {
+          "median": 25.15,
+          "p90": 45.15,
+          "n": 174,
+          "match": true
+        },
+        "2": {
+          "median": 17.7,
+          "p90": 31.6,
+          "n": 535,
+          "match": true
+        }
+      },
+      "trend": [
+        {
+          "cutoff": "2026-11-30",
+          "window": 3,
+          "expected": [
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 10976
+            },
+            {
+              "month": "2026-11",
+              "attempts": 1593,
+              "accepted": 642,
+              "project_plan": 25609
+            }
+          ],
+          "actual": [
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 10976
+            },
+            {
+              "month": "2026-11",
+              "attempts": 1593,
+              "accepted": 642,
+              "project_plan": 25609
+            }
+          ],
+          "expected_statuses": {
+            "accepted": 642,
+            "submitted": 442,
+            "rework": 439,
+            "disputed": 15
+          },
+          "actual_statuses": {
+            "accepted": 642,
+            "submitted": 442,
+            "rework": 439,
+            "disputed": 15
+          },
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        },
+        {
+          "cutoff": "2026-10-07",
+          "window": 6,
+          "expected": [
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            }
+          ],
+          "actual": [
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            }
+          ],
+          "expected_statuses": {},
+          "actual_statuses": {},
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        },
+        {
+          "cutoff": "2026-10-31",
+          "window": 12,
+          "expected": [
+            {
+              "month": "2025-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2025-12",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-01",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-02",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-03",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-04",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 10976
+            }
+          ],
+          "actual": [
+            {
+              "month": "2025-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2025-12",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-01",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-02",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-03",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-04",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 10976
+            }
+          ],
+          "expected_statuses": {},
+          "actual_statuses": {},
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        }
+      ]
+    },
+    {
+      "filters": {
+        "client": 1
+      },
+      "rows": 21205,
+      "metrics": {
+        "throughput": {
+          "expected": 11037,
+          "actual": 11037,
+          "expected_components": [
+            11037,
+            50000
+          ],
+          "actual_components": [
+            11037,
+            50000
+          ],
+          "match": true
+        },
+        "first_pass_yield": {
+          "expected": 85.32,
+          "actual": 85.32,
+          "expected_components": [
+            10744,
+            12593
+          ],
+          "actual_components": [
+            10744,
+            12593
+          ],
+          "match": true
+        },
+        "rework_rate": {
+          "expected": 13.69,
+          "actual": 14.68,
+          "expected_components": [
+            1724,
+            12593
+          ],
+          "actual_components": [
+            1849,
+            12593
+          ],
+          "match": false
+        },
+        "recognized_revenue": {
+          "expected": 238560.0,
+          "actual": 238560.0,
+          "expected_components": [
+            23856000,
+            100
+          ],
+          "actual_components": [
+            23856000,
+            100
+          ],
+          "match": true
+        },
+        "cost": {
+          "expected": 277162.85,
+          "actual": 277162.85,
+          "expected_components": [
+            27716285,
+            100
+          ],
+          "actual_components": [
+            27716285,
+            100
+          ],
+          "match": true
+        },
+        "margin": {
+          "expected": -16.18,
+          "actual": -16.18,
+          "expected_components": [
+            -3860285,
+            23856000
+          ],
+          "actual_components": [
+            -3860285,
+            23856000
+          ],
+          "match": true
+        },
+        "audit_accuracy": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "client_acceptance": {
+          "expected": 96.39,
+          "actual": 96.39,
+          "expected_components": [
+            7952,
+            8250
+          ],
+          "actual_components": [
+            7952,
+            8250
+          ],
+          "match": true
+        },
+        "gross_submissions": {
+          "expected": 21520,
+          "actual": 21520,
+          "expected_components": [
+            21520,
+            null
+          ],
+          "actual_components": [
+            21520,
+            null
+          ],
+          "match": true
+        },
+        "handling_time": {
+          "expected": 18.09,
+          "actual": 18.09,
+          "expected_components": [
+            389252.2,
+            21520
+          ],
+          "actual_components": [
+            389252.2,
+            21520
+          ],
+          "match": true
+        },
+        "cost_per_accepted": {
+          "expected": 25.11,
+          "actual": 25.11,
+          "expected_components": [
+            277162.85,
+            11037
+          ],
+          "actual_components": [
+            277162.85,
+            11037
+          ],
+          "match": true
+        },
+        "pending": {
+          "expected": 6212,
+          "actual": 8608,
+          "expected_components": [
+            6212,
+            null
+          ],
+          "actual_components": [
+            8608,
+            null
+          ],
+          "match": false
+        },
+        "backlog_age": {
+          "expected": 42,
+          "actual": 42,
+          "expected_components": [
+            42,
+            null
+          ],
+          "actual_components": [
+            42,
+            null
+          ],
+          "match": true
+        },
+        "contract_value": {
+          "expected": 1500000.0,
+          "actual": 1500000.0,
+          "expected_components": [
+            150000000,
+            100
+          ],
+          "actual_components": [
+            150000000,
+            100
+          ],
+          "match": true
+        },
+        "audit_defect_rate": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "escaped_defects": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "overturn_rate": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "sla_compliance": {
+          "expected": 50.68,
+          "actual": 50.68,
+          "expected_components": [
+            10745,
+            21201
+          ],
+          "actual_components": [
+            10745,
+            21201
+          ],
+          "match": true
+        },
+        "duplicate_rate": {
+          "expected": 0.38,
+          "actual": 0.38,
+          "expected_components": [
+            77,
+            20390
+          ],
+          "actual_components": [
+            77,
+            20390
+          ],
+          "match": true
+        },
+        "coverage": {
+          "expected": 22.07,
+          "actual": 22.07,
+          "expected_components": [
+            11037,
+            50000
+          ],
+          "actual_components": [
+            11037,
+            50000
+          ],
+          "match": true
+        },
+        "utilization": {
+          "expected": 1.09,
+          "actual": 1.09,
+          "expected_components": [
+            218368.9999999996,
+            20049408.0
+          ],
+          "actual_components": [
+            218369.0,
+            20049408
+          ],
+          "match": true
+        },
+        "gold_accuracy": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "time_to_proficiency": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "repeat_corrections": {
+          "expected": 26,
+          "actual": 26,
+          "expected_components": [
+            26,
+            null
+          ],
+          "actual_components": [
+            26,
+            null
+          ],
+          "match": true
+        },
+        "outstanding_delivery": {
+          "expected": 303,
+          "actual": 303,
+          "expected_components": [
+            303,
+            null
+          ],
+          "actual_components": [
+            303,
+            null
+          ],
+          "match": true
+        },
+        "client_resubmissions": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        },
+        "client_reversals": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        }
+      },
+      "handling_by_difficulty": {
+        "1": {
+          "median": 13.7,
+          "p90": 23.2,
+          "n": 11930,
+          "match": true
+        },
+        "3": {
+          "median": 25.0,
+          "p90": 44.3,
+          "n": 2408,
+          "match": true
+        },
+        "2": {
+          "median": 18.3,
+          "p90": 31.7,
+          "n": 7182,
+          "match": true
+        }
+      },
+      "trend": [
+        {
+          "cutoff": "2026-11-30",
+          "window": 3,
+          "expected": [
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 8046,
+              "accepted": 4096,
+              "project_plan": 10976
+            },
+            {
+              "month": "2026-11",
+              "attempts": 13474,
+              "accepted": 6941,
+              "project_plan": 25609
+            }
+          ],
+          "actual": [
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 8046,
+              "accepted": 4096,
+              "project_plan": 10976
+            },
+            {
+              "month": "2026-11",
+              "attempts": 13474,
+              "accepted": 6941,
+              "project_plan": 25609
+            }
+          ],
+          "expected_statuses": {
+            "open": 4,
+            "submitted": 6212,
+            "rework": 3827,
+            "accepted": 11037,
+            "disputed": 125
+          },
+          "actual_statuses": {
+            "accepted": 11037,
+            "submitted": 6212,
+            "rework": 3827,
+            "disputed": 125,
+            "open": 4
+          },
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        },
+        {
+          "cutoff": "2026-10-07",
+          "window": 6,
+          "expected": [
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            }
+          ],
+          "actual": [
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            }
+          ],
+          "expected_statuses": {},
+          "actual_statuses": {},
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        },
+        {
+          "cutoff": "2026-10-31",
+          "window": 12,
+          "expected": [
+            {
+              "month": "2025-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2025-12",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-01",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-02",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-03",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-04",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 8046,
+              "accepted": 4096,
+              "project_plan": 10976
+            }
+          ],
+          "actual": [
+            {
+              "month": "2025-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2025-12",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-01",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-02",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-03",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-04",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 8046,
+              "accepted": 4096,
+              "project_plan": 10976
+            }
+          ],
+          "expected_statuses": {
+            "submitted": 2406,
+            "rework": 1346,
+            "accepted": 4371,
+            "disputed": 46
+          },
+          "actual_statuses": {
+            "accepted": 4371,
+            "submitted": 2406,
+            "rework": 1346,
+            "disputed": 46
+          },
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        }
+      ]
+    },
+    {
+      "filters": {
+        "risk": "critical"
+      },
+      "rows": 40,
+      "metrics": {
+        "throughput": {
+          "expected": 13,
+          "actual": 13,
+          "expected_components": [
+            13,
+            50000
+          ],
+          "actual_components": [
+            13,
+            50000
+          ],
+          "match": true
+        },
+        "first_pass_yield": {
+          "expected": 45.0,
+          "actual": 45.0,
+          "expected_components": [
+            9,
+            20
+          ],
+          "actual_components": [
+            9,
+            20
+          ],
+          "match": true
+        },
+        "rework_rate": {
+          "expected": 55.0,
+          "actual": 55.0,
+          "expected_components": [
+            11,
+            20
+          ],
+          "actual_components": [
+            11,
+            20
+          ],
+          "match": true
+        },
+        "recognized_revenue": {
+          "expected": 60.0,
+          "actual": 60.0,
+          "expected_components": [
+            6000,
+            100
+          ],
+          "actual_components": [
+            6000,
+            100
+          ],
+          "match": true
+        },
+        "cost": {
+          "expected": 458.64,
+          "actual": 458.64,
+          "expected_components": [
+            45864,
+            100
+          ],
+          "actual_components": [
+            45864,
+            100
+          ],
+          "match": true
+        },
+        "margin": {
+          "expected": -664.4,
+          "actual": -664.4,
+          "expected_components": [
+            -39864,
+            6000
+          ],
+          "actual_components": [
+            -39864,
+            6000
+          ],
+          "match": true
+        },
+        "audit_accuracy": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "client_acceptance": {
+          "expected": 100.0,
+          "actual": 100.0,
+          "expected_components": [
+            2,
+            2
+          ],
+          "actual_components": [
+            2,
+            2
+          ],
+          "match": true
+        },
+        "gross_submissions": {
+          "expected": 44,
+          "actual": 44,
+          "expected_components": [
+            44,
+            null
+          ],
+          "actual_components": [
+            44,
+            null
+          ],
+          "match": true
+        },
+        "handling_time": {
+          "expected": 17.2,
+          "actual": 17.2,
+          "expected_components": [
+            756.7,
+            44
+          ],
+          "actual_components": [
+            756.7,
+            44
+          ],
+          "match": true
+        },
+        "cost_per_accepted": {
+          "expected": 35.28,
+          "actual": 35.28,
+          "expected_components": [
+            458.64,
+            13
+          ],
+          "actual_components": [
+            458.64,
+            13
+          ],
+          "match": true
+        },
+        "pending": {
+          "expected": 6,
+          "actual": 20,
+          "expected_components": [
+            6,
+            null
+          ],
+          "actual_components": [
+            20,
+            null
+          ],
+          "match": false
+        },
+        "backlog_age": {
+          "expected": 42,
+          "actual": 42,
+          "expected_components": [
+            42,
+            null
+          ],
+          "actual_components": [
+            42,
+            null
+          ],
+          "match": true
+        },
+        "contract_value": {
+          "expected": 1500000.0,
+          "actual": 1500000.0,
+          "expected_components": [
+            150000000,
+            100
+          ],
+          "actual_components": [
+            150000000,
+            100
+          ],
+          "match": true
+        },
+        "audit_defect_rate": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "escaped_defects": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "overturn_rate": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "sla_compliance": {
+          "expected": 32.5,
+          "actual": 32.5,
+          "expected_components": [
+            13,
+            40
+          ],
+          "actual_components": [
+            13,
+            40
+          ],
+          "match": true
+        },
+        "duplicate_rate": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "expected_components": [
+            0,
+            4
+          ],
+          "actual_components": [
+            0,
+            4
+          ],
+          "match": true
+        },
+        "coverage": {
+          "expected": 0.03,
+          "actual": 0.03,
+          "expected_components": [
+            13,
+            50000
+          ],
+          "actual_components": [
+            13,
+            50000
+          ],
+          "match": true
+        },
+        "utilization": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "gold_accuracy": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "time_to_proficiency": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "repeat_corrections": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        },
+        "outstanding_delivery": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        },
+        "client_resubmissions": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        },
+        "client_reversals": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        }
+      },
+      "handling_by_difficulty": {
+        "1": {
+          "median": 12.5,
+          "p90": 20.04,
+          "n": 25,
+          "match": true
+        },
+        "2": {
+          "median": 22.0,
+          "p90": 28.66,
+          "n": 15,
+          "match": true
+        },
+        "3": {
+          "median": 24.75,
+          "p90": 34.3,
+          "n": 4,
+          "match": true
+        }
+      },
+      "trend": [
+        {
+          "cutoff": "2026-11-30",
+          "window": 3,
+          "expected": [
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 44,
+              "accepted": 13,
+              "project_plan": 10976
+            },
+            {
+              "month": "2026-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 25609
+            }
+          ],
+          "actual": [
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 44,
+              "accepted": 13,
+              "project_plan": 10976
+            },
+            {
+              "month": "2026-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 25609
+            }
+          ],
+          "expected_statuses": {
+            "rework": 21,
+            "accepted": 13,
+            "submitted": 6
+          },
+          "actual_statuses": {
+            "rework": 21,
+            "accepted": 13,
+            "submitted": 6
+          },
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        },
+        {
+          "cutoff": "2026-10-07",
+          "window": 6,
+          "expected": [
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            }
+          ],
+          "actual": [
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            }
+          ],
+          "expected_statuses": {},
+          "actual_statuses": {},
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        },
+        {
+          "cutoff": "2026-10-31",
+          "window": 12,
+          "expected": [
+            {
+              "month": "2025-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2025-12",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-01",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-02",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-03",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-04",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 44,
+              "accepted": 13,
+              "project_plan": 10976
+            }
+          ],
+          "actual": [
+            {
+              "month": "2025-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2025-12",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-01",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-02",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-03",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-04",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 44,
+              "accepted": 13,
+              "project_plan": 10976
+            }
+          ],
+          "expected_statuses": {
+            "rework": 21,
+            "accepted": 13,
+            "submitted": 6
+          },
+          "actual_statuses": {
+            "rework": 21,
+            "accepted": 13,
+            "submitted": 6
+          },
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        }
+      ]
+    },
+    {
+      "filters": {
+        "cohort": "absent fixture"
+      },
+      "rows": 0,
+      "metrics": {
+        "throughput": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            50000
+          ],
+          "actual_components": [
+            0,
+            50000
+          ],
+          "match": true
+        },
+        "first_pass_yield": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "rework_rate": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "recognized_revenue": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "expected_components": [
+            0,
+            100
+          ],
+          "actual_components": [
+            0,
+            100
+          ],
+          "match": true
+        },
+        "cost": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "expected_components": [
+            0,
+            100
+          ],
+          "actual_components": [
+            0,
+            100
+          ],
+          "match": true
+        },
+        "margin": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "audit_accuracy": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "client_acceptance": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "gross_submissions": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        },
+        "handling_time": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "cost_per_accepted": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0.0,
+            0
+          ],
+          "actual_components": [
+            0.0,
+            0
+          ],
+          "match": true
+        },
+        "pending": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        },
+        "backlog_age": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            null,
+            null
+          ],
+          "actual_components": [
+            null,
+            null
+          ],
+          "match": true
+        },
+        "contract_value": {
+          "expected": 1500000.0,
+          "actual": 1500000.0,
+          "expected_components": [
+            150000000,
+            100
+          ],
+          "actual_components": [
+            150000000,
+            100
+          ],
+          "match": true
+        },
+        "audit_defect_rate": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "escaped_defects": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "overturn_rate": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "sla_compliance": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "duplicate_rate": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "coverage": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "expected_components": [
+            0,
+            50000
+          ],
+          "actual_components": [
+            0,
+            50000
+          ],
+          "match": true
+        },
+        "utilization": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "gold_accuracy": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "time_to_proficiency": {
+          "expected": null,
+          "actual": null,
+          "expected_components": [
+            0,
+            0
+          ],
+          "actual_components": [
+            0,
+            0
+          ],
+          "match": true
+        },
+        "repeat_corrections": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        },
+        "outstanding_delivery": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        },
+        "client_resubmissions": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        },
+        "client_reversals": {
+          "expected": 0,
+          "actual": 0,
+          "expected_components": [
+            0,
+            null
+          ],
+          "actual_components": [
+            0,
+            null
+          ],
+          "match": true
+        }
+      },
+      "handling_by_difficulty": {},
+      "trend": [
+        {
+          "cutoff": "2026-11-30",
+          "window": 3,
+          "expected": [
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 10976
+            },
+            {
+              "month": "2026-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 25609
+            }
+          ],
+          "actual": [
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 10976
+            },
+            {
+              "month": "2026-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 25609
+            }
+          ],
+          "expected_statuses": {},
+          "actual_statuses": {},
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        },
+        {
+          "cutoff": "2026-10-07",
+          "window": 6,
+          "expected": [
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            }
+          ],
+          "actual": [
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            }
+          ],
+          "expected_statuses": {},
+          "actual_statuses": {},
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        },
+        {
+          "cutoff": "2026-10-31",
+          "window": 12,
+          "expected": [
+            {
+              "month": "2025-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2025-12",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-01",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-02",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-03",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-04",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 10976
+            }
+          ],
+          "actual": [
+            {
+              "month": "2025-11",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2025-12",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-01",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-02",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-03",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-04",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-05",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-06",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-07",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-08",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-09",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 0
+            },
+            {
+              "month": "2026-10",
+              "attempts": 0,
+              "accepted": 0,
+              "project_plan": 10976
+            }
+          ],
+          "expected_statuses": {},
+          "actual_statuses": {},
+          "expected_prior": 0,
+          "actual_prior": 0,
+          "match": true
+        }
+      ]
+    }
+  ],
+  "projects": {
+    "1": {
+      "expected": {
+        "accepted": 11037,
+        "target": 50000,
+        "yield_correct": 10744,
+        "yield_decided": 12593,
+        "revenue_cents": 23856000,
+        "cost_cents": 27716285,
+        "contract_cents": 150000000,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1724
+      },
+      "actual": {
+        "accepted": 11037,
+        "target": 50000,
+        "yield_correct": 10744,
+        "yield_decided": 12593,
+        "revenue_cents": 23856000,
+        "cost_cents": 27716285,
+        "contract_cents": 150000000,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1849
+      }
+    },
+    "2": {
+      "expected": {
+        "accepted": 37540,
+        "target": 17914,
+        "yield_correct": 36708,
+        "yield_decided": 42366,
+        "revenue_cents": 66299450,
+        "cost_cents": 87650760,
+        "contract_cents": 43889300,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 5213
+      },
+      "actual": {
+        "accepted": 37540,
+        "target": 17914,
+        "yield_correct": 36708,
+        "yield_decided": 42366,
+        "revenue_cents": 66299450,
+        "cost_cents": 87650760,
+        "contract_cents": 43889300,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 5658
+      }
+    },
+    "3": {
+      "expected": {
+        "accepted": 23462,
+        "target": 4671,
+        "yield_correct": 22932,
+        "yield_decided": 26433,
+        "revenue_cents": 41133050,
+        "cost_cents": 49666899,
+        "contract_cents": 11443950,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 3234
+      },
+      "actual": {
+        "accepted": 23462,
+        "target": 4671,
+        "yield_correct": 22932,
+        "yield_decided": 26433,
+        "revenue_cents": 41133050,
+        "cost_cents": 49666899,
+        "contract_cents": 11443950,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 3501
+      }
+    },
+    "4": {
+      "expected": {
+        "accepted": 17257,
+        "target": 12328,
+        "yield_correct": 16894,
+        "yield_decided": 19498,
+        "revenue_cents": 30772000,
+        "cost_cents": 36423867,
+        "contract_cents": 30203600,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 2416
+      },
+      "actual": {
+        "accepted": 17257,
+        "target": 12328,
+        "yield_correct": 16894,
+        "yield_decided": 19498,
+        "revenue_cents": 30772000,
+        "cost_cents": 36423867,
+        "contract_cents": 30203600,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 2604
+      }
+    },
+    "5": {
+      "expected": {
+        "accepted": 14671,
+        "target": 19985,
+        "yield_correct": 14345,
+        "yield_decided": 16568,
+        "revenue_cents": 25722550,
+        "cost_cents": 32893572,
+        "contract_cents": 48963250,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 2046
+      },
+      "actual": {
+        "accepted": 14671,
+        "target": 19985,
+        "yield_correct": 14345,
+        "yield_decided": 16568,
+        "revenue_cents": 25722550,
+        "cost_cents": 32893572,
+        "contract_cents": 48963250,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 2223
+      }
+    },
+    "6": {
+      "expected": {
+        "accepted": 12440,
+        "target": 6742,
+        "yield_correct": 12184,
+        "yield_decided": 14034,
+        "revenue_cents": 22263150,
+        "cost_cents": 29202476,
+        "contract_cents": 16517900,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1713
+      },
+      "actual": {
+        "accepted": 12440,
+        "target": 6742,
+        "yield_correct": 12184,
+        "yield_decided": 14034,
+        "revenue_cents": 22263150,
+        "cost_cents": 29202476,
+        "contract_cents": 16517900,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1850
+      }
+    },
+    "7": {
+      "expected": {
+        "accepted": 11332,
+        "target": 14399,
+        "yield_correct": 11093,
+        "yield_decided": 12721,
+        "revenue_cents": 19859700,
+        "cost_cents": 24139905,
+        "contract_cents": 35277550,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1507
+      },
+      "actual": {
+        "accepted": 11332,
+        "target": 14399,
+        "yield_correct": 11093,
+        "yield_decided": 12721,
+        "revenue_cents": 19859700,
+        "cost_cents": 24139905,
+        "contract_cents": 35277550,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1628
+      }
+    },
+    "8": {
+      "expected": {
+        "accepted": 10051,
+        "target": 22056,
+        "yield_correct": 9819,
+        "yield_decided": 11326,
+        "revenue_cents": 17519950,
+        "cost_cents": 21672776,
+        "contract_cents": 54037200,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1396
+      },
+      "actual": {
+        "accepted": 10051,
+        "target": 22056,
+        "yield_correct": 9819,
+        "yield_decided": 11326,
+        "revenue_cents": 17519950,
+        "cost_cents": 21672776,
+        "contract_cents": 54037200,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1507
+      }
+    },
+    "9": {
+      "expected": {
+        "accepted": 9197,
+        "target": 8813,
+        "yield_correct": 8982,
+        "yield_decided": 10321,
+        "revenue_cents": 16199400,
+        "cost_cents": 21014409,
+        "contract_cents": 21591850,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1223
+      },
+      "actual": {
+        "accepted": 9197,
+        "target": 8813,
+        "yield_correct": 8982,
+        "yield_decided": 10321,
+        "revenue_cents": 16199400,
+        "cost_cents": 21014409,
+        "contract_cents": 21591850,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1339
+      }
+    },
+    "10": {
+      "expected": {
+        "accepted": 8211,
+        "target": 16470,
+        "yield_correct": 8012,
+        "yield_decided": 9268,
+        "revenue_cents": 14489300,
+        "cost_cents": 19475030,
+        "contract_cents": 40351500,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1175
+      },
+      "actual": {
+        "accepted": 8211,
+        "target": 16470,
+        "yield_correct": 8012,
+        "yield_decided": 9268,
+        "revenue_cents": 14489300,
+        "cost_cents": 19475030,
+        "contract_cents": 40351500,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1256
+      }
+    },
+    "11": {
+      "expected": {
+        "accepted": 7894,
+        "target": 3227,
+        "yield_correct": 7706,
+        "yield_decided": 8921,
+        "revenue_cents": 14072800,
+        "cost_cents": 17167108,
+        "contract_cents": 7906150,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1147
+      },
+      "actual": {
+        "accepted": 7894,
+        "target": 3227,
+        "yield_correct": 7706,
+        "yield_decided": 8921,
+        "revenue_cents": 14072800,
+        "cost_cents": 17167108,
+        "contract_cents": 7906150,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1215
+      }
+    },
+    "12": {
+      "expected": {
+        "accepted": 7600,
+        "target": 10884,
+        "yield_correct": 7417,
+        "yield_decided": 8563,
+        "revenue_cents": 13455400,
+        "cost_cents": 16595722,
+        "contract_cents": 26665800,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1067
+      },
+      "actual": {
+        "accepted": 7600,
+        "target": 10884,
+        "yield_correct": 7417,
+        "yield_decided": 8563,
+        "revenue_cents": 13455400,
+        "cost_cents": 16595722,
+        "contract_cents": 26665800,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1146
+      }
+    },
+    "13": {
+      "expected": {
+        "accepted": 6744,
+        "target": 18541,
+        "yield_correct": 6589,
+        "yield_decided": 7633,
+        "revenue_cents": 11706100,
+        "cost_cents": 15598360,
+        "contract_cents": 45425450,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 964
+      },
+      "actual": {
+        "accepted": 6744,
+        "target": 18541,
+        "yield_correct": 6589,
+        "yield_decided": 7633,
+        "revenue_cents": 11706100,
+        "cost_cents": 15598360,
+        "contract_cents": 45425450,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 1044
+      }
+    },
+    "14": {
+      "expected": {
+        "accepted": 6302,
+        "target": 5298,
+        "yield_correct": 6158,
+        "yield_decided": 7115,
+        "revenue_cents": 11110750,
+        "cost_cents": 14937043,
+        "contract_cents": 12980100,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 874
+      },
+      "actual": {
+        "accepted": 6302,
+        "target": 5298,
+        "yield_correct": 6158,
+        "yield_decided": 7115,
+        "revenue_cents": 11110750,
+        "cost_cents": 14937043,
+        "contract_cents": 12980100,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 957
+      }
+    },
+    "15": {
+      "expected": {
+        "accepted": 6460,
+        "target": 12955,
+        "yield_correct": 6330,
+        "yield_decided": 7265,
+        "revenue_cents": 11338600,
+        "cost_cents": 13861041,
+        "contract_cents": 31739750,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 860
+      },
+      "actual": {
+        "accepted": 6460,
+        "target": 12955,
+        "yield_correct": 6330,
+        "yield_decided": 7265,
+        "revenue_cents": 11338600,
+        "cost_cents": 13861041,
+        "contract_cents": 31739750,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 935
+      }
+    },
+    "16": {
+      "expected": {
+        "accepted": 5848,
+        "target": 20612,
+        "yield_correct": 5743,
+        "yield_decided": 6613,
+        "revenue_cents": 10140550,
+        "cost_cents": 12725764,
+        "contract_cents": 50499400,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 803
+      },
+      "actual": {
+        "accepted": 5848,
+        "target": 20612,
+        "yield_correct": 5743,
+        "yield_decided": 6613,
+        "revenue_cents": 10140550,
+        "cost_cents": 12725764,
+        "contract_cents": 50499400,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 870
+      }
+    },
+    "17": {
+      "expected": {
+        "accepted": 5697,
+        "target": 7369,
+        "yield_correct": 5578,
+        "yield_decided": 6485,
+        "revenue_cents": 10233650,
+        "cost_cents": 13061674,
+        "contract_cents": 18054050,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 830
+      },
+      "actual": {
+        "accepted": 5697,
+        "target": 7369,
+        "yield_correct": 5578,
+        "yield_decided": 6485,
+        "revenue_cents": 10233650,
+        "cost_cents": 13061674,
+        "contract_cents": 18054050,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 907
+      }
+    },
+    "18": {
+      "expected": {
+        "accepted": 5382,
+        "target": 15026,
+        "yield_correct": 5248,
+        "yield_decided": 6090,
+        "revenue_cents": 9501100,
+        "cost_cents": 12879083,
+        "contract_cents": 36813700,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 767
+      },
+      "actual": {
+        "accepted": 5382,
+        "target": 15026,
+        "yield_correct": 5248,
+        "yield_decided": 6090,
+        "revenue_cents": 9501100,
+        "cost_cents": 12879083,
+        "contract_cents": 36813700,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 842
+      }
+    },
+    "19": {
+      "expected": {
+        "accepted": 5309,
+        "target": 22683,
+        "yield_correct": 5183,
+        "yield_decided": 5947,
+        "revenue_cents": 9427600,
+        "cost_cents": 11258839,
+        "contract_cents": 55573350,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 708
+      },
+      "actual": {
+        "accepted": 5309,
+        "target": 22683,
+        "yield_correct": 5183,
+        "yield_decided": 5947,
+        "revenue_cents": 9427600,
+        "cost_cents": 11258839,
+        "contract_cents": 55573350,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 764
+      }
+    },
+    "20": {
+      "expected": {
+        "accepted": 5006,
+        "target": 9440,
+        "yield_correct": 4899,
+        "yield_decided": 5641,
+        "revenue_cents": 8815100,
+        "cost_cents": 10639359,
+        "contract_cents": 23128000,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 669
+      },
+      "actual": {
+        "accepted": 5006,
+        "target": 9440,
+        "yield_correct": 4899,
+        "yield_decided": 5641,
+        "revenue_cents": 8815100,
+        "cost_cents": 10639359,
+        "contract_cents": 23128000,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 742
+      }
+    },
+    "21": {
+      "expected": {
+        "accepted": 4810,
+        "target": 17097,
+        "yield_correct": 4710,
+        "yield_decided": 5423,
+        "revenue_cents": 8535800,
+        "cost_cents": 10721471,
+        "contract_cents": 41887650,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 667
+      },
+      "actual": {
+        "accepted": 4810,
+        "target": 17097,
+        "yield_correct": 4710,
+        "yield_decided": 5423,
+        "revenue_cents": 8535800,
+        "cost_cents": 10721471,
+        "contract_cents": 41887650,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 713
+      }
+    },
+    "22": {
+      "expected": {
+        "accepted": 4729,
+        "target": 3854,
+        "yield_correct": 4619,
+        "yield_decided": 5358,
+        "revenue_cents": 8227100,
+        "cost_cents": 11073996,
+        "contract_cents": 9442300,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 680
+      },
+      "actual": {
+        "accepted": 4729,
+        "target": 3854,
+        "yield_correct": 4619,
+        "yield_decided": 5358,
+        "revenue_cents": 8227100,
+        "cost_cents": 11073996,
+        "contract_cents": 9442300,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 739
+      }
+    },
+    "23": {
+      "expected": {
+        "accepted": 4854,
+        "target": 11511,
+        "yield_correct": 4752,
+        "yield_decided": 5452,
+        "revenue_cents": 8668100,
+        "cost_cents": 10205203,
+        "contract_cents": 28201950,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 649
+      },
+      "actual": {
+        "accepted": 4854,
+        "target": 11511,
+        "yield_correct": 4752,
+        "yield_decided": 5452,
+        "revenue_cents": 8668100,
+        "cost_cents": 10205203,
+        "contract_cents": 28201950,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 700
+      }
+    },
+    "24": {
+      "expected": {
+        "accepted": 4569,
+        "target": 19168,
+        "yield_correct": 4477,
+        "yield_decided": 5159,
+        "revenue_cents": 7928200,
+        "cost_cents": 9682944,
+        "contract_cents": 46961600,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 631
+      },
+      "actual": {
+        "accepted": 4569,
+        "target": 19168,
+        "yield_correct": 4477,
+        "yield_decided": 5159,
+        "revenue_cents": 7928200,
+        "cost_cents": 9682944,
+        "contract_cents": 46961600,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 682
+      }
+    },
+    "25": {
+      "expected": {
+        "accepted": 4016,
+        "target": 5925,
+        "yield_correct": 3925,
+        "yield_decided": 4515,
+        "revenue_cents": 7151550,
+        "cost_cents": 9083439,
+        "contract_cents": 14516250,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 534
+      },
+      "actual": {
+        "accepted": 4016,
+        "target": 5925,
+        "yield_correct": 3925,
+        "yield_decided": 4515,
+        "revenue_cents": 7151550,
+        "cost_cents": 9083439,
+        "contract_cents": 14516250,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 590
+      }
+    },
+    "26": {
+      "expected": {
+        "accepted": 4085,
+        "target": 13582,
+        "yield_correct": 3997,
+        "yield_decided": 4582,
+        "revenue_cents": 7352450,
+        "cost_cents": 9503592,
+        "contract_cents": 33275900,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 542
+      },
+      "actual": {
+        "accepted": 4085,
+        "target": 13582,
+        "yield_correct": 3997,
+        "yield_decided": 4582,
+        "revenue_cents": 7352450,
+        "cost_cents": 9503592,
+        "contract_cents": 33275900,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 585
+      }
+    },
+    "27": {
+      "expected": {
+        "accepted": 4246,
+        "target": 21239,
+        "yield_correct": 4165,
+        "yield_decided": 4733,
+        "revenue_cents": 7614600,
+        "cost_cents": 9039334,
+        "contract_cents": 52035550,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 529
+      },
+      "actual": {
+        "accepted": 4246,
+        "target": 21239,
+        "yield_correct": 4165,
+        "yield_decided": 4733,
+        "revenue_cents": 7614600,
+        "cost_cents": 9039334,
+        "contract_cents": 52035550,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 568
+      }
+    },
+    "28": {
+      "expected": {
+        "accepted": 3998,
+        "target": 7996,
+        "yield_correct": 3931,
+        "yield_decided": 4514,
+        "revenue_cents": 7156450,
+        "cost_cents": 8563887,
+        "contract_cents": 19590200,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 538
+      },
+      "actual": {
+        "accepted": 3998,
+        "target": 7996,
+        "yield_correct": 3931,
+        "yield_decided": 4514,
+        "revenue_cents": 7156450,
+        "cost_cents": 8563887,
+        "contract_cents": 19590200,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 583
+      }
+    },
+    "29": {
+      "expected": {
+        "accepted": 3874,
+        "target": 15653,
+        "yield_correct": 3790,
+        "yield_decided": 4351,
+        "revenue_cents": 6850200,
+        "cost_cents": 8755079,
+        "contract_cents": 38349850,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 510
+      },
+      "actual": {
+        "accepted": 3874,
+        "target": 15653,
+        "yield_correct": 3790,
+        "yield_decided": 4351,
+        "revenue_cents": 6850200,
+        "cost_cents": 8755079,
+        "contract_cents": 38349850,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 561
+      }
+    },
+    "30": {
+      "expected": {
+        "accepted": 3806,
+        "target": 23310,
+        "yield_correct": 3729,
+        "yield_decided": 4268,
+        "revenue_cents": 6845300,
+        "cost_cents": 8978411,
+        "contract_cents": 57109500,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 514
+      },
+      "actual": {
+        "accepted": 3806,
+        "target": 23310,
+        "yield_correct": 3729,
+        "yield_decided": 4268,
+        "revenue_cents": 6845300,
+        "cost_cents": 8978411,
+        "contract_cents": 57109500,
+        "audit_correct": 0,
+        "audited": 0,
+        "rework_tasks": 539
+      }
+    }
+  },
+  "portfolio_expected": {
+    "accepted": 260427,
+    "target": 438748,
+    "yield_correct": 254659,
+    "yield_decided": 293756,
+    "revenue_cents": 464245950,
+    "cost_cents": 584187328,
+    "contract_cents": 1102432600,
+    "audit_correct": 0,
+    "audited": 0,
+    "rework_tasks": 36130
+  },
+  "portfolio_actual": {
+    "accepted": 260427,
+    "target": 438748,
+    "yield_correct": 254659,
+    "yield_decided": 293756,
+    "revenue_cents": 464245950,
+    "cost_cents": 584187328,
+    "contract_cents": 1102432600,
+    "audit_correct": 0,
+    "audited": 0,
+    "rework_tasks": 39097
+  }
+}

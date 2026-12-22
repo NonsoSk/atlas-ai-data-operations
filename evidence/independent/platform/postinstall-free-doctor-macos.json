@@ -1,0 +1,15 @@
+{
+  "system": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+  "architecture": "arm64",
+  "python": "3.14.8",
+  "sqlite": "3.50.4",
+  "node": "/usr/local/bin/node",
+  "npm": "/usr/local/bin/npm",
+  "docker": null,
+  "disk_free_bytes": 685363036160,
+  "memory_bytes": 17179869184,
+  "memory_available_bytes": 4884873216,
+  "loopback_port": 18917,
+  "port_in_use": true,
+  "guidance": "Native launch uses Python 3.14. The included built client works without Node; rebuilding requires Node and npm. Change --port to resolve a collision."
+}

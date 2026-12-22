@@ -1,0 +1,2215 @@
+[
+  {
+    "slug": "dashboard",
+    "width": 1440,
+    "height": 900,
+    "heading": "Operations overview",
+    "viewport": 1440,
+    "document": 1440,
+    "errors": [],
+    "visibleButtons": 17,
+    "tables": 0,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/views",
+        200
+      ],
+      [
+        "/api/insights",
+        200
+      ],
+      [
+        "/api/dashboard",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "requirements",
+    "width": 1440,
+    "height": 900,
+    "heading": "Client briefs",
+    "viewport": 1440,
+    "document": 1440,
+    "errors": [],
+    "visibleButtons": 12,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/briefs/overview",
+        200
+      ],
+      [
+        "/api/modules/requirements",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "projects",
+    "width": 1440,
+    "height": 900,
+    "heading": "Milestones & planning",
+    "viewport": 1440,
+    "document": 1440,
+    "errors": [],
+    "visibleButtons": 36,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/projects",
+        200
+      ],
+      [
+        "/api/planning/board",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "workforce",
+    "width": 1440,
+    "height": 900,
+    "heading": "Workforce operations",
+    "viewport": 1440,
+    "document": 1440,
+    "errors": [],
+    "visibleButtons": 17,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/workforce",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "tasks",
+    "width": 1440,
+    "height": 900,
+    "heading": "Task queue",
+    "viewport": 1440,
+    "document": 1440,
+    "errors": [],
+    "visibleButtons": 36,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/tasks",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "review",
+    "width": 1440,
+    "height": 900,
+    "heading": "Independent review",
+    "viewport": 1440,
+    "document": 1440,
+    "errors": [],
+    "visibleButtons": 32,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/review",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "quality",
+    "width": 1440,
+    "height": 900,
+    "heading": "Quality findings",
+    "viewport": 1440,
+    "document": 1440,
+    "errors": [],
+    "visibleButtons": 33,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/quality",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "adjudication",
+    "width": 1440,
+    "height": 900,
+    "heading": "Expert adjudication",
+    "viewport": 1440,
+    "document": 1440,
+    "errors": [],
+    "visibleButtons": 15,
+    "tables": 1,
+    "api": [
+      [
+        "/api/modules/adjudication",
+        200
+      ],
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/modules/adjudication",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "benchmark",
+    "width": 1440,
+    "height": 900,
+    "heading": "Agent benchmarks",
+    "viewport": 1440,
+    "document": 1440,
+    "errors": [],
+    "visibleButtons": 12,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ],
+      [
+        "/api/modules/benchmark",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "finance",
+    "width": 1440,
+    "height": 900,
+    "heading": "Finance & planning",
+    "viewport": 1440,
+    "document": 1440,
+    "errors": [],
+    "visibleButtons": 34,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/modules/finance",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ],
+      [
+        "/api/finance-tools/overview",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "incidents",
+    "width": 1440,
+    "height": 900,
+    "heading": "Risk & incidents",
+    "viewport": 1440,
+    "document": 1440,
+    "errors": [],
+    "visibleButtons": 16,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/planning/risks",
+        200
+      ],
+      [
+        "/api/modules/incidents",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "datasets",
+    "width": 1440,
+    "height": 900,
+    "heading": "Dataset releases",
+    "viewport": 1440,
+    "document": 1440,
+    "errors": [],
+    "visibleButtons": 27,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/language",
+        200
+      ],
+      [
+        "/api/modules/datasets",
+        200
+      ],
+      [
+        "/api/dataset-workbench",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "client",
+    "width": 1440,
+    "height": 900,
+    "heading": "Client portal",
+    "viewport": 1440,
+    "document": 1440,
+    "errors": [],
+    "visibleButtons": 11,
+    "tables": 1,
+    "api": [
+      [
+        "/api/modules/client",
+        200
+      ],
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/client",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "assistant",
+    "width": 1440,
+    "height": 900,
+    "heading": "Operations assistant",
+    "viewport": 1440,
+    "document": 1440,
+    "errors": [],
+    "visibleButtons": 10,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ],
+      [
+        "/api/modules/assistant",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "audit",
+    "width": 1440,
+    "height": 900,
+    "heading": "Audit trail",
+    "viewport": 1440,
+    "document": 1440,
+    "errors": [],
+    "visibleButtons": 23,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/modules/audit",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "dashboard",
+    "width": 1280,
+    "height": 800,
+    "heading": "Operations overview",
+    "viewport": 1280,
+    "document": 1280,
+    "errors": [],
+    "visibleButtons": 17,
+    "tables": 0,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/views",
+        200
+      ],
+      [
+        "/api/insights",
+        200
+      ],
+      [
+        "/api/dashboard",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "requirements",
+    "width": 1280,
+    "height": 800,
+    "heading": "Client briefs",
+    "viewport": 1280,
+    "document": 1280,
+    "errors": [],
+    "visibleButtons": 12,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/requirements",
+        200
+      ],
+      [
+        "/api/briefs/overview",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "projects",
+    "width": 1280,
+    "height": 800,
+    "heading": "Milestones & planning",
+    "viewport": 1280,
+    "document": 1280,
+    "errors": [],
+    "visibleButtons": 36,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/projects",
+        200
+      ],
+      [
+        "/api/planning/board",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "workforce",
+    "width": 1280,
+    "height": 800,
+    "heading": "Workforce operations",
+    "viewport": 1280,
+    "document": 1280,
+    "errors": [],
+    "visibleButtons": 17,
+    "tables": 1,
+    "api": [
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/workforce",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "tasks",
+    "width": 1280,
+    "height": 800,
+    "heading": "Task queue",
+    "viewport": 1280,
+    "document": 1280,
+    "errors": [],
+    "visibleButtons": 36,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/tasks",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "review",
+    "width": 1280,
+    "height": 800,
+    "heading": "Independent review",
+    "viewport": 1280,
+    "document": 1280,
+    "errors": [],
+    "visibleButtons": 32,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/review",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "quality",
+    "width": 1280,
+    "height": 800,
+    "heading": "Quality findings",
+    "viewport": 1280,
+    "document": 1280,
+    "errors": [],
+    "visibleButtons": 33,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/modules/quality",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "adjudication",
+    "width": 1280,
+    "height": 800,
+    "heading": "Expert adjudication",
+    "viewport": 1280,
+    "document": 1280,
+    "errors": [],
+    "visibleButtons": 15,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/modules/adjudication",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "benchmark",
+    "width": 1280,
+    "height": 800,
+    "heading": "Agent benchmarks",
+    "viewport": 1280,
+    "document": 1280,
+    "errors": [],
+    "visibleButtons": 12,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/benchmark",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "finance",
+    "width": 1280,
+    "height": 800,
+    "heading": "Finance & planning",
+    "viewport": 1280,
+    "document": 1280,
+    "errors": [],
+    "visibleButtons": 34,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/finance",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ],
+      [
+        "/api/finance-tools/overview",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "incidents",
+    "width": 1280,
+    "height": 800,
+    "heading": "Risk & incidents",
+    "viewport": 1280,
+    "document": 1280,
+    "errors": [],
+    "visibleButtons": 16,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/planning/risks",
+        200
+      ],
+      [
+        "/api/modules/incidents",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "datasets",
+    "width": 1280,
+    "height": 800,
+    "heading": "Dataset releases",
+    "viewport": 1280,
+    "document": 1280,
+    "errors": [],
+    "visibleButtons": 27,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/datasets",
+        200
+      ],
+      [
+        "/api/dataset-workbench",
+        200
+      ],
+      [
+        "/api/language",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "client",
+    "width": 1280,
+    "height": 800,
+    "heading": "Client portal",
+    "viewport": 1280,
+    "document": 1280,
+    "errors": [],
+    "visibleButtons": 11,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/client",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "assistant",
+    "width": 1280,
+    "height": 800,
+    "heading": "Operations assistant",
+    "viewport": 1280,
+    "document": 1280,
+    "errors": [],
+    "visibleButtons": 10,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ],
+      [
+        "/api/modules/assistant",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "audit",
+    "width": 1280,
+    "height": 800,
+    "heading": "Audit trail",
+    "viewport": 1280,
+    "document": 1280,
+    "errors": [],
+    "visibleButtons": 23,
+    "tables": 2,
+    "api": [
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/audit",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "dashboard",
+    "width": 768,
+    "height": 1024,
+    "heading": "Operations overview",
+    "viewport": 768,
+    "document": 768,
+    "errors": [],
+    "visibleButtons": 18,
+    "tables": 0,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/views",
+        200
+      ],
+      [
+        "/api/insights",
+        200
+      ],
+      [
+        "/api/dashboard",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "requirements",
+    "width": 768,
+    "height": 1024,
+    "heading": "Client briefs",
+    "viewport": 768,
+    "document": 768,
+    "errors": [],
+    "visibleButtons": 13,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/requirements",
+        200
+      ],
+      [
+        "/api/briefs/overview",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "projects",
+    "width": 768,
+    "height": 1024,
+    "heading": "Milestones & planning",
+    "viewport": 768,
+    "document": 768,
+    "errors": [],
+    "visibleButtons": 37,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/projects",
+        200
+      ],
+      [
+        "/api/planning/board",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "workforce",
+    "width": 768,
+    "height": 1024,
+    "heading": "Workforce operations",
+    "viewport": 768,
+    "document": 768,
+    "errors": [],
+    "visibleButtons": 18,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/workforce",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "tasks",
+    "width": 768,
+    "height": 1024,
+    "heading": "Task queue",
+    "viewport": 768,
+    "document": 768,
+    "errors": [],
+    "visibleButtons": 37,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/tasks",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "review",
+    "width": 768,
+    "height": 1024,
+    "heading": "Independent review",
+    "viewport": 768,
+    "document": 768,
+    "errors": [],
+    "visibleButtons": 33,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/review",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "quality",
+    "width": 768,
+    "height": 1024,
+    "heading": "Quality findings",
+    "viewport": 768,
+    "document": 768,
+    "errors": [],
+    "visibleButtons": 34,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/modules/quality",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "adjudication",
+    "width": 768,
+    "height": 1024,
+    "heading": "Expert adjudication",
+    "viewport": 768,
+    "document": 768,
+    "errors": [],
+    "visibleButtons": 16,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ],
+      [
+        "/api/modules/adjudication",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "benchmark",
+    "width": 768,
+    "height": 1024,
+    "heading": "Agent benchmarks",
+    "viewport": 768,
+    "document": 768,
+    "errors": [],
+    "visibleButtons": 13,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/benchmark",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "finance",
+    "width": 768,
+    "height": 1024,
+    "heading": "Finance & planning",
+    "viewport": 768,
+    "document": 768,
+    "errors": [],
+    "visibleButtons": 35,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/modules/finance",
+        200
+      ],
+      [
+        "/api/finance-tools/overview",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "incidents",
+    "width": 768,
+    "height": 1024,
+    "heading": "Risk & incidents",
+    "viewport": 768,
+    "document": 768,
+    "errors": [],
+    "visibleButtons": 17,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/planning/risks",
+        200
+      ],
+      [
+        "/api/modules/incidents",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "datasets",
+    "width": 768,
+    "height": 1024,
+    "heading": "Dataset releases",
+    "viewport": 768,
+    "document": 768,
+    "errors": [],
+    "visibleButtons": 28,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/datasets",
+        200
+      ],
+      [
+        "/api/language",
+        200
+      ],
+      [
+        "/api/dataset-workbench",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "client",
+    "width": 768,
+    "height": 1024,
+    "heading": "Client portal",
+    "viewport": 768,
+    "document": 768,
+    "errors": [],
+    "visibleButtons": 12,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/client",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "assistant",
+    "width": 768,
+    "height": 1024,
+    "heading": "Operations assistant",
+    "viewport": 768,
+    "document": 768,
+    "errors": [],
+    "visibleButtons": 11,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/assistant",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "audit",
+    "width": 768,
+    "height": 1024,
+    "heading": "Audit trail",
+    "viewport": 768,
+    "document": 768,
+    "errors": [],
+    "visibleButtons": 24,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/modules/audit",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "dashboard",
+    "width": 390,
+    "height": 844,
+    "heading": "Operations overview",
+    "viewport": 390,
+    "document": 390,
+    "errors": [],
+    "visibleButtons": 18,
+    "tables": 0,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/views",
+        200
+      ],
+      [
+        "/api/insights",
+        200
+      ],
+      [
+        "/api/dashboard",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "requirements",
+    "width": 390,
+    "height": 844,
+    "heading": "Client briefs",
+    "viewport": 390,
+    "document": 390,
+    "errors": [],
+    "visibleButtons": 13,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/briefs/overview",
+        200
+      ],
+      [
+        "/api/modules/requirements",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "projects",
+    "width": 390,
+    "height": 844,
+    "heading": "Milestones & planning",
+    "viewport": 390,
+    "document": 390,
+    "errors": [],
+    "visibleButtons": 37,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/planning/board",
+        200
+      ],
+      [
+        "/api/modules/projects",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "workforce",
+    "width": 390,
+    "height": 844,
+    "heading": "Workforce operations",
+    "viewport": 390,
+    "document": 390,
+    "errors": [],
+    "visibleButtons": 18,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/workforce",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "tasks",
+    "width": 390,
+    "height": 844,
+    "heading": "Task queue",
+    "viewport": 390,
+    "document": 390,
+    "errors": [],
+    "visibleButtons": 37,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/tasks",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {
+      "drawerOpens": true,
+      "escapeClosesNavigation": true
+    }
+  },
+  {
+    "slug": "review",
+    "width": 390,
+    "height": 844,
+    "heading": "Independent review",
+    "viewport": 390,
+    "document": 390,
+    "errors": [],
+    "visibleButtons": 33,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/review",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "quality",
+    "width": 390,
+    "height": 844,
+    "heading": "Quality findings",
+    "viewport": 390,
+    "document": 390,
+    "errors": [],
+    "visibleButtons": 34,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/quality",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "adjudication",
+    "width": 390,
+    "height": 844,
+    "heading": "Expert adjudication",
+    "viewport": 390,
+    "document": 390,
+    "errors": [],
+    "visibleButtons": 16,
+    "tables": 1,
+    "api": [
+      [
+        "/api/modules/adjudication",
+        200
+      ],
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ],
+      [
+        "/api/modules/adjudication",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "benchmark",
+    "width": 390,
+    "height": 844,
+    "heading": "Agent benchmarks",
+    "viewport": 390,
+    "document": 390,
+    "errors": [],
+    "visibleButtons": 13,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/modules/benchmark",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "finance",
+    "width": 390,
+    "height": 844,
+    "heading": "Finance & planning",
+    "viewport": 390,
+    "document": 390,
+    "errors": [],
+    "visibleButtons": 35,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/finance",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/finance-tools/overview",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "incidents",
+    "width": 390,
+    "height": 844,
+    "heading": "Risk & incidents",
+    "viewport": 390,
+    "document": 390,
+    "errors": [],
+    "visibleButtons": 17,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/planning/risks",
+        200
+      ],
+      [
+        "/api/modules/incidents",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "datasets",
+    "width": 390,
+    "height": 844,
+    "heading": "Dataset releases",
+    "viewport": 390,
+    "document": 390,
+    "errors": [],
+    "visibleButtons": 28,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/datasets",
+        200
+      ],
+      [
+        "/api/dataset-workbench",
+        200
+      ],
+      [
+        "/api/language",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "client",
+    "width": 390,
+    "height": 844,
+    "heading": "Client portal",
+    "viewport": 390,
+    "document": 390,
+    "errors": [],
+    "visibleButtons": 12,
+    "tables": 1,
+    "api": [
+      [
+        "/api/modules/client",
+        200
+      ],
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/client",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "assistant",
+    "width": 390,
+    "height": 844,
+    "heading": "Operations assistant",
+    "viewport": 390,
+    "document": 390,
+    "errors": [],
+    "visibleButtons": 11,
+    "tables": 1,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/modules/assistant",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/research/overview",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  },
+  {
+    "slug": "audit",
+    "width": 390,
+    "height": 844,
+    "heading": "Audit trail",
+    "viewport": 390,
+    "document": 390,
+    "errors": [],
+    "visibleButtons": 24,
+    "tables": 2,
+    "api": [
+      [
+        "/api/health",
+        200
+      ],
+      [
+        "/api/me",
+        200
+      ],
+      [
+        "/api/projects",
+        200
+      ],
+      [
+        "/api/jobs",
+        200
+      ],
+      [
+        "/api/modules/audit",
+        200
+      ]
+    ],
+    "pageErrors": [],
+    "violations": [],
+    "keyChecks": {}
+  }
+]

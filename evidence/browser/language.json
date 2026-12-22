@@ -1,0 +1,10 @@
+{
+  "label": "Synthetic data • Portfolio simulation",
+  "checks": [
+    "Empty Ehugbo collection displayed with zero consenting speakers",
+    "Browser oscillator microphone fixture captured actual PCM WAV, persisted clip played and sought to 100 ms, annotated interval reloaded",
+    "Consent withdrawal blocked playback on the same authenticated session"
+  ],
+  "clip_seconds": 0.48,
+  "errors": []
+}

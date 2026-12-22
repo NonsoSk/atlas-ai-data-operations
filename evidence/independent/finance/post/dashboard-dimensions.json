@@ -1,0 +1,97 @@
+{
+  "source": "current",
+  "slices": [
+    {
+      "filters": {},
+      "groups": 75,
+      "months": 2,
+      "groups_match": true,
+      "months_match": true,
+      "open_incident_count": 2,
+      "open_incident_ids_match": true,
+      "filter_echo_matches": true,
+      "clock_matches": true
+    },
+    {
+      "filters": {
+        "domain": 1
+      },
+      "groups": 5,
+      "months": 2,
+      "groups_match": true,
+      "months_match": true,
+      "open_incident_count": 2,
+      "open_incident_ids_match": true,
+      "filter_echo_matches": true,
+      "clock_matches": true
+    },
+    {
+      "filters": {
+        "cohort": "Juniper",
+        "language": "en"
+      },
+      "groups": 30,
+      "months": 2,
+      "groups_match": true,
+      "months_match": true,
+      "open_incident_count": 2,
+      "open_incident_ids_match": true,
+      "filter_echo_matches": true,
+      "clock_matches": true
+    },
+    {
+      "filters": {
+        "version": 2,
+        "start": "2026-11-05",
+        "end": "2026-11-18"
+      },
+      "groups": 15,
+      "months": 1,
+      "groups_match": true,
+      "months_match": true,
+      "open_incident_count": 2,
+      "open_incident_ids_match": true,
+      "filter_echo_matches": true,
+      "clock_matches": true
+    },
+    {
+      "filters": {
+        "client": 1
+      },
+      "groups": 75,
+      "months": 2,
+      "groups_match": true,
+      "months_match": true,
+      "open_incident_count": 2,
+      "open_incident_ids_match": true,
+      "filter_echo_matches": true,
+      "clock_matches": true
+    },
+    {
+      "filters": {
+        "risk": "critical"
+      },
+      "groups": 25,
+      "months": 1,
+      "groups_match": true,
+      "months_match": true,
+      "open_incident_count": 2,
+      "open_incident_ids_match": true,
+      "filter_echo_matches": true,
+      "clock_matches": true
+    },
+    {
+      "filters": {
+        "cohort": "absent fixture"
+      },
+      "groups": 0,
+      "months": 0,
+      "groups_match": true,
+      "months_match": true,
+      "open_incident_count": 2,
+      "open_incident_ids_match": true,
+      "filter_echo_matches": true,
+      "clock_matches": true
+    }
+  ]
+}

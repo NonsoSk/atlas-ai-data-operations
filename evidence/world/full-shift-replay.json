@@ -1,0 +1,20 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "profile": "full",
+  "source_sha256": "5aa0757e923a23a46fd5e26e78805acc3832a2203604f18420d2de687e67167d",
+  "source_attempts": 500000,
+  "scheduled": 499992,
+  "unfilled": 8,
+  "past_original_task_due_date": 494,
+  "observed_interval_overlaps": 58529,
+  "replay_overlaps": 0,
+  "over_capacity_shifts": 0,
+  "occupied_worker_days": 377535,
+  "p50_queue_hours": 0.605,
+  "p90_queue_hours": 1.312,
+  "p99_queue_hours": 48.737,
+  "assumptions": "All workers keep their observed assignments, effort, UTC shift offsets and employment dates. Weekday shifts start at 09:00 local; weekly hours are divided by five. The public holiday calendar and personal absence days block shifts. Submit time minus active effort estimates readiness. Unfinished work stays unfilled at the historical cutoff.",
+  "limits": "This controlled schedule changes only productive placement. It does not replay the dependent reviews, rework decisions, payments or release gates. Records and signed baseline balances are unchanged.",
+  "elapsed_seconds": 6.362,
+  "database_bytes": 100962304
+}

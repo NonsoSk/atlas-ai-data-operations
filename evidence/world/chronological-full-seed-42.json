@@ -1,0 +1,60 @@
+{
+  "host_memory_bytes": 17179869184,
+  "free_disk_bytes_at_completion": 689436925952,
+  "manifest": {
+    "label": "Synthetic data \u2022 Portfolio simulation",
+    "config": {
+      "profile": "full",
+      "seed": 42,
+      "end_date": "2026-11-30",
+      "volume": 500000,
+      "locale": "en",
+      "defect_rate": 0.085,
+      "time_sigma": 0.42,
+      "generator_version": 3,
+      "clearance_days": 10
+    },
+    "counts": {
+      "clients": 10,
+      "projects": 30,
+      "domains": 20,
+      "work_items": 493856,
+      "attempts": 500000,
+      "reviews": 350000,
+      "payments": 100000,
+      "ledger": 1037703,
+      "world_deliveries": 201879,
+      "workers_by_role": {
+        "admin": 1,
+        "client": 10,
+        "contributor": 2500,
+        "executive": 1,
+        "expert": 100,
+        "finance": 1,
+        "lead": 25,
+        "operations": 1,
+        "qa": 1,
+        "reviewer": 250
+      },
+      "reviewed_attempts": 300000,
+      "unreviewed_attempts": 200000,
+      "additional_reviews": 50000,
+      "months": 18
+    },
+    "window_start": "2025-06-01T00:00:00Z",
+    "exclusive_cutoff": "2026-12-01T00:00:00Z",
+    "signoff": "Simulated project lead accepted generator census before interactive actions.",
+    "content_sha256": "85281fcca4610aca017ab15d64b21e610a9850c306d6fd29e854b3564e8ce445"
+  },
+  "db_path": "data/world-v3-full/atlas.sqlite",
+  "elapsed_seconds": 207.337,
+  "preexisting_namespace": false,
+  "database_bytes": 613695488,
+  "evaluation_bytes": 9220096,
+  "machine": "arm64",
+  "platform": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+  "python": "3.14.8",
+  "sqlite": "3.50.4",
+  "cpu_count": 10,
+  "peak_rss_bytes": 46350336
+}

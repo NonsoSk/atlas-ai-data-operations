@@ -1,0 +1,339 @@
+{
+  "label": "Synthetic data • Portfolio simulation",
+  "runs": [
+    {
+      "name": "Baseline",
+      "run_id": 10,
+      "parameters": {
+        "target": 50000,
+        "days": 40,
+        "contributors": 148,
+        "reviewers": 27,
+        "expert_fraction": 0.29,
+        "complex_fraction": 0.22,
+        "hours": 6,
+        "overtime": 0,
+        "minutes": 24,
+        "review_minutes": 8,
+        "productivity": 1,
+        "yield_rate": 0.85,
+        "attrition": 0.04,
+        "audit_fraction": 0.1,
+        "training_days": 1,
+        "hourly_cents": 2600,
+        "reviewer_cents": 3400,
+        "contract_cents": 150000000,
+        "budget_cents": 145000000,
+        "fixed_cents": 3400000,
+        "piece_rate_cents": 35,
+        "penalty_cents_per_day": 100000
+      },
+      "label": "Synthetic data • Portfolio simulation",
+      "mode": "modeled",
+      "target": 50000,
+      "trials": 1500,
+      "seed": 42,
+      "expected_accepted": 35849,
+      "projected_attempts": 42164,
+      "capacity_attempts": 42215,
+      "expected_backlog": 14151,
+      "deadline_probability": 0.0,
+      "completion_dates": {
+        "p10": "2027-02-08",
+        "p50": "2027-02-16",
+        "p90": "2027-02-25"
+      },
+      "unfunded_completion_fraction": 0.0,
+      "forecast_cost_cents": 81961303,
+      "forecast_revenue_cents": 107548008,
+      "cash_need_cents": 81961303,
+      "profit_cents": 25586705,
+      "margin": 0.23790961335146255,
+      "binding_constraints": [
+        "review and independent audit hours"
+      ],
+      "attempt_allocation": [
+        32928.27,
+        0.0,
+        9287.46
+      ],
+      "fixed_and_training_cents": 6259600,
+      "planning_start": "2026-12-01",
+      "sensitivity": {
+        "productivity_volume_correlation": -0.0027696567351544435,
+        "review_speed_volume_correlation": 0.8717523066076823,
+        "yield_volume_correlation": 0.4024504393534722
+      },
+      "assumptions": "Five-day weeks. Completion extends at the sampled rate within the cash cap. Unfunded completions have no date. Forecast costs include expected billed hours, piece bonuses, training, fixed overhead and capped lateness penalties."
+    },
+    {
+      "name": "Overtime",
+      "run_id": 11,
+      "parameters": {
+        "target": 50000,
+        "days": 40,
+        "contributors": 148,
+        "reviewers": 27,
+        "expert_fraction": 0.29,
+        "complex_fraction": 0.22,
+        "hours": 6,
+        "overtime": 1.5,
+        "minutes": 24,
+        "review_minutes": 8,
+        "productivity": 1,
+        "yield_rate": 0.85,
+        "attrition": 0.04,
+        "audit_fraction": 0.1,
+        "training_days": 1,
+        "hourly_cents": 2600,
+        "reviewer_cents": 3400,
+        "contract_cents": 150000000,
+        "budget_cents": 145000000,
+        "fixed_cents": 3400000,
+        "piece_rate_cents": 35,
+        "penalty_cents_per_day": 100000
+      },
+      "label": "Synthetic data • Portfolio simulation",
+      "mode": "modeled",
+      "target": 50000,
+      "trials": 1500,
+      "seed": 42,
+      "expected_accepted": 44626,
+      "projected_attempts": 52705,
+      "capacity_attempts": 52769,
+      "expected_backlog": 5374,
+      "deadline_probability": 0.09466666666666666,
+      "completion_dates": {
+        "p10": "2027-01-26",
+        "p50": "2027-02-01",
+        "p90": "2027-02-08"
+      },
+      "unfunded_completion_fraction": 0.0,
+      "forecast_cost_cents": 108058914,
+      "forecast_revenue_cents": 133878938,
+      "cash_need_cents": 108058914,
+      "profit_cents": 25820024,
+      "margin": 0.1928609860947657,
+      "binding_constraints": [
+        "review and independent audit hours"
+      ],
+      "attempt_allocation": [
+        41160.33,
+        0.0,
+        11609.32
+      ],
+      "fixed_and_training_cents": 6259600,
+      "planning_start": "2026-12-01",
+      "sensitivity": {
+        "productivity_volume_correlation": -0.0024004969192674263,
+        "review_speed_volume_correlation": 0.8715888656970411,
+        "yield_volume_correlation": 0.40309886646111637
+      },
+      "assumptions": "Five-day weeks. Completion extends at the sampled rate within the cash cap. Unfunded completions have no date. Forecast costs include expected billed hours, piece bonuses, training, fixed overhead and capped lateness penalties."
+    },
+    {
+      "name": "Twelve more reviewers",
+      "run_id": 12,
+      "parameters": {
+        "target": 50000,
+        "days": 40,
+        "contributors": 148,
+        "reviewers": 39,
+        "expert_fraction": 0.29,
+        "complex_fraction": 0.22,
+        "hours": 6,
+        "overtime": 0,
+        "minutes": 24,
+        "review_minutes": 8,
+        "productivity": 1,
+        "yield_rate": 0.85,
+        "attrition": 0.04,
+        "audit_fraction": 0.1,
+        "training_days": 1,
+        "hourly_cents": 2600,
+        "reviewer_cents": 3400,
+        "contract_cents": 150000000,
+        "budget_cents": 145000000,
+        "fixed_cents": 3400000,
+        "piece_rate_cents": 35,
+        "penalty_cents_per_day": 100000
+      },
+      "label": "Synthetic data • Portfolio simulation",
+      "mode": "modeled",
+      "target": 50000,
+      "trials": 1500,
+      "seed": 42,
+      "expected_accepted": 48029,
+      "projected_attempts": 57940,
+      "capacity_attempts": 60804,
+      "expected_backlog": 1971,
+      "deadline_probability": 0.4266666666666667,
+      "completion_dates": {
+        "p10": "2027-01-20",
+        "p50": "2027-01-26",
+        "p90": "2027-02-02"
+      },
+      "unfunded_completion_fraction": 0.0,
+      "forecast_cost_cents": 105990116,
+      "forecast_revenue_cents": 144087504,
+      "cash_need_cents": 105990116,
+      "profit_cents": 38097388,
+      "margin": 0.264404524628312,
+      "binding_constraints": [
+        "specialist hours"
+      ],
+      "attempt_allocation": [
+        47427.55,
+        0.0,
+        13377.0
+      ],
+      "fixed_and_training_cents": 6504400,
+      "planning_start": "2026-12-01",
+      "sensitivity": {
+        "productivity_volume_correlation": 0.5676552968681795,
+        "review_speed_volume_correlation": 0.4604679715362245,
+        "yield_volume_correlation": 0.4263371381953957
+      },
+      "assumptions": "Five-day weeks. Completion extends at the sampled rate within the cash cap. Unfunded completions have no date. Forecast costs include expected billed hours, piece bonuses, training, fixed overhead and capped lateness penalties."
+    },
+    {
+      "name": "Ten-day extension",
+      "run_id": 13,
+      "parameters": {
+        "target": 50000,
+        "days": 50,
+        "contributors": 148,
+        "reviewers": 27,
+        "expert_fraction": 0.29,
+        "complex_fraction": 0.22,
+        "hours": 6,
+        "overtime": 0,
+        "minutes": 24,
+        "review_minutes": 8,
+        "productivity": 1,
+        "yield_rate": 0.85,
+        "attrition": 0.04,
+        "audit_fraction": 0.1,
+        "training_days": 1,
+        "hourly_cents": 2600,
+        "reviewer_cents": 3400,
+        "contract_cents": 150000000,
+        "budget_cents": 145000000,
+        "fixed_cents": 3400000,
+        "piece_rate_cents": 35,
+        "penalty_cents_per_day": 100000
+      },
+      "label": "Synthetic data • Portfolio simulation",
+      "mode": "modeled",
+      "target": 50000,
+      "trials": 1500,
+      "seed": 42,
+      "expected_accepted": 44828,
+      "projected_attempts": 52975,
+      "capacity_attempts": 53040,
+      "expected_backlog": 5172,
+      "deadline_probability": 0.10666666666666667,
+      "completion_dates": {
+        "p10": "2027-02-08",
+        "p50": "2027-02-16",
+        "p90": "2027-02-25"
+      },
+      "unfunded_completion_fraction": 0.0,
+      "forecast_cost_cents": 99541772,
+      "forecast_revenue_cents": 134485522,
+      "cash_need_cents": 99541772,
+      "profit_cents": 34943750,
+      "margin": 0.25983280192792796,
+      "binding_constraints": [
+        "review and independent audit hours"
+      ],
+      "attempt_allocation": [
+        41371.41,
+        0.0,
+        11668.86
+      ],
+      "fixed_and_training_cents": 6259600,
+      "planning_start": "2026-12-01",
+      "sensitivity": {
+        "productivity_volume_correlation": -0.0023545905805942395,
+        "review_speed_volume_correlation": 0.8715567248568402,
+        "yield_volume_correlation": 0.4026713468736191
+      },
+      "assumptions": "Five-day weeks. Completion extends at the sampled rate within the cash cap. Unfunded completions have no date. Forecast costs include expected billed hours, piece bonuses, training, fixed overhead and capped lateness penalties."
+    },
+    {
+      "name": "Standalone 12-week exercise",
+      "run_id": 14,
+      "parameters": {
+        "target": 150000,
+        "days": 60,
+        "contributors": 310,
+        "reviewers": 85,
+        "expert_fraction": 0.29,
+        "complex_fraction": 0.22,
+        "hours": 6,
+        "overtime": 0,
+        "minutes": 24,
+        "review_minutes": 8,
+        "productivity": 1,
+        "yield_rate": 0.85,
+        "attrition": 0.04,
+        "audit_fraction": 0.1,
+        "training_days": 1,
+        "hourly_cents": 2600,
+        "reviewer_cents": 3400,
+        "contract_cents": 300000000,
+        "budget_cents": 285000000,
+        "fixed_cents": 3400000,
+        "piece_rate_cents": 35,
+        "penalty_cents_per_day": 100000
+      },
+      "label": "Synthetic data • Portfolio simulation",
+      "mode": "modeled",
+      "target": 150000,
+      "trials": 1500,
+      "seed": 42,
+      "expected_accepted": 133046,
+      "projected_attempts": 156481,
+      "capacity_attempts": 156560,
+      "expected_backlog": 16954,
+      "deadline_probability": 0.0,
+      "completion_dates": {
+        "p10": null,
+        "p50": null,
+        "p90": null
+      },
+      "unfunded_completion_fraction": 1.0,
+      "forecast_cost_cents": 290861922,
+      "forecast_revenue_cents": 266092463,
+      "cash_need_cents": 290861922,
+      "profit_cents": -24769459,
+      "margin": -0.09308590976513303,
+      "binding_constraints": [
+        "cash budget"
+      ],
+      "attempt_allocation": [
+        122116.8,
+        0.0,
+        34443.2
+      ],
+      "fixed_and_training_cents": 9970000,
+      "planning_start": "2026-12-01",
+      "sensitivity": {
+        "productivity_volume_correlation": 0.053317162533232855,
+        "review_speed_volume_correlation": 0.007820153510180675,
+        "yield_volume_correlation": 0.985951930082172
+      },
+      "assumptions": "Five-day weeks. Completion extends at the sampled rate within the cash cap. Unfunded completions have no date. Forecast costs include expected billed hours, piece bonuses, training, fixed overhead and capped lateness penalties."
+    }
+  ],
+  "known_answer": {
+    "required_attempts": 58824,
+    "contributors": 123,
+    "buffered_contributors": 142
+  },
+  "holdout": {
+    "status": "insufficient data",
+    "eligible_days": 26
+  }
+}

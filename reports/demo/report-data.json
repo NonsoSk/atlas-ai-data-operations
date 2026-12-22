@@ -1,0 +1,434 @@
+{
+  "cutoff": "2026-12-01T00:00:00Z",
+  "extended_metrics": {
+    "cutoff": "2026-12-01T00:00:00Z",
+    "handling_by_difficulty": [
+      {
+        "completed_attempts": 155,
+        "difficulty": 1,
+        "median_minutes": 13.0,
+        "p90_minutes": 22.1
+      },
+      {
+        "completed_attempts": 93,
+        "difficulty": 2,
+        "median_minutes": 18.1,
+        "p90_minutes": 34.9
+      },
+      {
+        "completed_attempts": 42,
+        "difficulty": 3,
+        "median_minutes": 23.25,
+        "p90_minutes": 32.5
+      }
+    ],
+    "metrics": [
+      {
+        "basis": "Frozen release-item version. Independent sampled pass/fail audits completed by the clock.",
+        "denominator": 3,
+        "denominator_label": "Selected release items with a completed binary audit",
+        "key": "audit_defect_rate",
+        "label": "Independent audit defect rate",
+        "numerator": 0,
+        "numerator_label": "Incorrect audited selected release items",
+        "unit": "%",
+        "value": 0.0
+      },
+      {
+        "basis": "Client-reported quality issues classified from documented reasons under feedback rule v1. Financial objections and historical decisions without feedback text are excluded.",
+        "denominator": 0,
+        "denominator_label": "Client-decided published items with a documented reason",
+        "key": "escaped_defects",
+        "label": "Client-reported escaped defects",
+        "numerator": 0,
+        "numerator_label": "Published release items rejected with an explicit defect reason",
+        "unit": "%",
+        "value": null
+      },
+      {
+        "basis": "Each completed expert adjudication compares to its earliest substantive human vote at the reporting clock.",
+        "denominator": 0,
+        "denominator_label": "Adjudicated attempts with a comparable original review",
+        "key": "overturn_rate",
+        "label": "Expert overturn rate",
+        "numerator": 0,
+        "numerator_label": "Expert decisions differing from the original non-abstaining review",
+        "unit": "%",
+        "value": null
+      },
+      {
+        "basis": "Distinct non-cancelled due tasks. Acceptance requires a closed accepted attempt and all substantive reviews in agreement, or a logged accepting expert decision.",
+        "denominator": 267,
+        "denominator_label": "Non-cancelled tasks whose deadline has elapsed",
+        "key": "sla_compliance",
+        "label": "Task SLA compliance",
+        "numerator": 133,
+        "numerator_label": "Due tasks reaching authorized acceptance by their deadline",
+        "unit": "%",
+        "value": 49.81
+      },
+      {
+        "basis": "Within the selected task cohort, exact duplicates ignore outer whitespace and case. The earliest occurrence of each signature is excluded from the numerator.",
+        "denominator": 271,
+        "denominator_label": "Scoped attempts with nonempty answer and evidence",
+        "key": "duplicate_rate",
+        "label": "Exact duplicate rate",
+        "numerator": 1,
+        "numerator_label": "Extra attempts with identical normalized task, answer, tool and evidence",
+        "unit": "%",
+        "value": 0.37
+      },
+      {
+        "basis": "Accepted tasks in the selected slice contribute toward their fixed contracted domain quotas. Volume above quota cannot offset an unfilled domain.",
+        "denominator": 50000,
+        "denominator_label": "Sum of contracted quotas in the selected domain scope",
+        "key": "coverage",
+        "label": "Contracted quota coverage",
+        "numerator": 142,
+        "numerator_label": "Accepted volume capped at each contracted domain quota",
+        "unit": "%",
+        "value": 0.28
+      },
+      {
+        "basis": "Completed calendar days only. Scoped handling uses the seeding schedule of participating contributors observed in the window. Capacity includes their time available for other projects. Holidays and recurring absences are excluded.",
+        "denominator": 643296,
+        "denominator_label": "Available work minutes of participating contributors during the window",
+        "key": "utilization",
+        "label": "Contributor utilization",
+        "numerator": 3277.1,
+        "numerator_label": "Active minutes spent on scoped attempts during the window",
+        "unit": "%",
+        "value": 0.51
+      },
+      {
+        "basis": "Window applied at scoring or qualification decision. Cohort and language follow the assessed worker. Pending observations are excluded.",
+        "denominator": 0,
+        "denominator_label": "Scored blinded assessments in the observation window",
+        "key": "gold_accuracy",
+        "label": "Gold assessment accuracy",
+        "numerator": 0,
+        "numerator_label": "Correct scored blinded assessments",
+        "unit": "%",
+        "value": null
+      },
+      {
+        "basis": "Window applied at scoring or qualification decision. Cohort and language follow the assessed worker. Pending observations are excluded. Elapsed days begin at the first recorded trial in the same project, domain and worker. Only currently qualified pairs are eligible.",
+        "denominator": 0,
+        "denominator_label": "Qualified worker-domain pairs with an observed assessment start",
+        "key": "time_to_proficiency",
+        "label": "Mean days to qualification",
+        "numerator": 0,
+        "numerator_label": "Elapsed days from first assessment assignment to current qualified decision",
+        "unit": "days",
+        "value": null
+      },
+      {
+        "basis": "Task creation cohort through the economic clock. Separate delivered versions preserve their individual decisions.",
+        "denominator": null,
+        "denominator_label": "",
+        "key": "repeat_corrections",
+        "label": "Repeat return events",
+        "numerator": 0,
+        "numerator_label": "Returned submission attempts after the first return on the same task",
+        "unit": "events",
+        "value": 0
+      },
+      {
+        "basis": "Task creation cohort through the economic clock. Separate delivered versions preserve their individual decisions.",
+        "denominator": null,
+        "denominator_label": "",
+        "key": "outstanding_delivery",
+        "label": "Outstanding client decisions",
+        "numerator": 11,
+        "numerator_label": "Distinct delivered tasks awaiting their latest client decision",
+        "unit": "tasks",
+        "value": 11
+      },
+      {
+        "basis": "Task creation cohort through the economic clock. Separate delivered versions preserve their individual decisions.",
+        "denominator": null,
+        "denominator_label": "",
+        "key": "client_resubmissions",
+        "label": "Resubmitted release items",
+        "numerator": 1,
+        "numerator_label": "Published deliveries of a task after its first delivery",
+        "unit": "items",
+        "value": 1
+      },
+      {
+        "basis": "Task creation cohort through the economic clock. Separate delivered versions preserve their individual decisions.",
+        "denominator": null,
+        "denominator_label": "",
+        "key": "client_reversals",
+        "label": "Client decision reversals",
+        "numerator": 0,
+        "numerator_label": "Consecutive decided deliveries where client acceptance changed",
+        "unit": "decisions",
+        "value": 0
+      }
+    ],
+    "windows": {
+      "utilization_from": "2026-11-03",
+      "utilization_until_exclusive": "2026-12-01"
+    }
+  },
+  "incidents": [
+    {
+      "batch": "Juniper",
+      "id": 1,
+      "module": "incidents",
+      "next_update": "2026-12-01T12:00:00Z",
+      "owner_id": 1,
+      "reason": "Missing source ranges appeared in recent submissions. Compare work by cohort, domain and guideline before attributing cause.",
+      "status": "held",
+      "title": "Tool evidence drift in the Juniper batch"
+    },
+    {
+      "batch": "Meridian",
+      "id": 2,
+      "module": "incidents",
+      "next_update": "2026-12-02T00:00:00Z",
+      "owner_id": 1,
+      "reason": "Compare within-domain first-pass yields and domain mix before changing reviewer guidance.",
+      "status": "investigating",
+      "title": "Investigate rising complexity in the incoming queue"
+    }
+  ],
+  "label": "Synthetic data • Portfolio simulation",
+  "metrics": [
+    {
+      "denominator": 50000,
+      "denominator_label": "Contracted task target",
+      "key": "throughput",
+      "label": "Accepted tasks",
+      "numerator": 142,
+      "numerator_label": "Distinct currently accepted tasks",
+      "unit": "tasks",
+      "value": 142
+    },
+    {
+      "denominator": 169,
+      "denominator_label": "Tasks with first non-abstaining decision",
+      "key": "first_pass_yield",
+      "label": "First-pass yield",
+      "numerator": 137,
+      "numerator_label": "Tasks accepted at first decision without rework",
+      "unit": "%",
+      "value": 81.07
+    },
+    {
+      "denominator": 169,
+      "denominator_label": "Tasks with a non-abstaining decision",
+      "key": "rework_rate",
+      "label": "Rework rate",
+      "numerator": 32,
+      "numerator_label": "Tasks with at least one return",
+      "unit": "%",
+      "value": 18.93
+    },
+    {
+      "denominator": 100,
+      "denominator_label": "100 cents per dollar",
+      "key": "recognized_revenue",
+      "label": "Recognized revenue",
+      "numerator": 300000,
+      "numerator_label": "Posted simulated revenue in cents",
+      "unit": "USD",
+      "value": 3000.0
+    },
+    {
+      "denominator": 100,
+      "denominator_label": "100 cents per dollar",
+      "key": "cost",
+      "label": "Attributable cost",
+      "numerator": 362183,
+      "numerator_label": "Posted cost including failed attempts",
+      "unit": "USD",
+      "value": 3621.83
+    },
+    {
+      "denominator": 300000,
+      "denominator_label": "Recognized revenue",
+      "key": "margin",
+      "label": "Recognized margin",
+      "numerator": -62183,
+      "numerator_label": "Recognized revenue less matched costs",
+      "unit": "%",
+      "value": -20.73
+    },
+    {
+      "denominator": 3,
+      "denominator_label": "Independently audited items",
+      "key": "audit_accuracy",
+      "label": "Audit accuracy",
+      "numerator": 3,
+      "numerator_label": "Correct independently sampled items",
+      "unit": "%",
+      "value": 100.0
+    },
+    {
+      "denominator": 102,
+      "denominator_label": "Distinct client-decided tasks",
+      "key": "client_acceptance",
+      "label": "Client acceptance",
+      "numerator": 100,
+      "numerator_label": "Distinct tasks last accepted by client",
+      "unit": "%",
+      "value": 98.04
+    },
+    {
+      "denominator": null,
+      "denominator_label": "",
+      "key": "gross_submissions",
+      "label": "Gross submissions",
+      "numerator": 290,
+      "numerator_label": "Submitted attempts in scope",
+      "unit": "attempts",
+      "value": 290
+    },
+    {
+      "denominator": 290,
+      "denominator_label": "Completed attempts with time",
+      "key": "handling_time",
+      "label": "Mean handling time",
+      "numerator": 5093.5,
+      "numerator_label": "Valid active minutes",
+      "unit": "min",
+      "value": 17.56
+    },
+    {
+      "denominator": 142,
+      "denominator_label": "Distinct accepted tasks",
+      "key": "cost_per_accepted",
+      "label": "Cost per accepted task",
+      "numerator": 3621.83,
+      "numerator_label": "All attributable costs in dollars",
+      "unit": "USD",
+      "value": 25.51
+    },
+    {
+      "denominator": null,
+      "denominator_label": "",
+      "key": "pending",
+      "label": "Awaiting a decision",
+      "numerator": 116,
+      "numerator_label": "Submitted tasks with no non-abstaining decision",
+      "unit": "tasks",
+      "value": 116
+    },
+    {
+      "denominator": null,
+      "denominator_label": "",
+      "key": "backlog_age",
+      "label": "Oldest open work",
+      "numerator": 42,
+      "numerator_label": "Days since oldest outstanding task was created",
+      "unit": "days",
+      "value": 42
+    },
+    {
+      "denominator": 100,
+      "denominator_label": "100 cents per dollar",
+      "key": "contract_value",
+      "label": "Contract value",
+      "numerator": 150000000,
+      "numerator_label": "Project contract value in cents",
+      "unit": "USD",
+      "value": 1500000.0
+    }
+  ],
+  "milestones": [
+    {
+      "due_at": "2026-12-04T00:00:00Z",
+      "owner": "Ari Lake 001",
+      "status": "active",
+      "title": "Evidence pilot handoff"
+    },
+    {
+      "due_at": "2026-12-06T00:00:00Z",
+      "owner": "Ari Quill 134",
+      "status": "planned",
+      "title": "Client acceptance decision"
+    }
+  ],
+  "project": {
+    "client_id": 1,
+    "contract_cents": 150000000,
+    "domain_id": 7,
+    "due_at": "2026-12-15T00:00:00Z",
+    "id": 1,
+    "name": "Northstar Office Agent",
+    "start_at": "2026-10-20T00:00:00Z",
+    "target": 50000
+  },
+  "release_domain_audits": {
+    "1": {
+      "accuracy": 1.0,
+      "confidence": 0.95,
+      "domains": [
+        {
+          "audited": 3,
+          "correct": 3,
+          "domain_id": 7,
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "population": 3,
+          "selected": 3,
+          "weight": 1.0
+        }
+      ],
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "method": "Domain poststratification conditional on sample allocation; simultaneous exact finite-population intervals",
+      "population": 3
+    },
+    "2": {
+      "accuracy": null,
+      "confidence": 0.95,
+      "domains": [
+        {
+          "audited": 0,
+          "correct": 0,
+          "domain_id": 14,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "population": 1,
+          "selected": 1,
+          "weight": 1.0
+        }
+      ],
+      "interval": null,
+      "method": "Domain poststratification conditional on sample allocation; simultaneous exact finite-population intervals",
+      "population": 1
+    }
+  },
+  "releases": [
+    {
+      "name": "Office evidence pilot",
+      "sample_size": 3,
+      "sha256": "9e8b55dab0184a2897fc09d4b6410dd4221872fa89f3cddf699310208814b1da",
+      "status": "published",
+      "version": 1
+    },
+    {
+      "name": "Quarantined evidence pilot",
+      "sample_size": 1,
+      "sha256": null,
+      "status": "frozen",
+      "version": 1
+    }
+  ],
+  "source_population": {
+    "baseline_attempts": 5000,
+    "baseline_content_sha256": "1d8a5652ef471d5bad98bccddbc9e8e90898868a7634ab244d9f49120924fcb1",
+    "generator_version": 2,
+    "profile": "demo",
+    "seed": 42
+  }
+}

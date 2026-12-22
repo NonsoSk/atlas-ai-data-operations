@@ -1,0 +1,57 @@
+{
+  "manifest": {
+    "label": "Synthetic data \u2022 Portfolio simulation",
+    "config": {
+      "profile": "stress",
+      "seed": 42,
+      "end_date": "2026-11-30",
+      "volume": 1000000,
+      "locale": "en",
+      "defect_rate": 0.085,
+      "time_sigma": 0.42,
+      "generator_version": 2
+    },
+    "counts": {
+      "clients": 10,
+      "projects": 30,
+      "domains": 20,
+      "work_items": 987631,
+      "attempts": 1000000,
+      "reviews": 700000,
+      "payments": 200000,
+      "ledger": 2075659,
+      "world_deliveries": 404039,
+      "workers_by_role": {
+        "admin": 1,
+        "client": 10,
+        "contributor": 2500,
+        "executive": 1,
+        "expert": 100,
+        "finance": 1,
+        "lead": 25,
+        "operations": 1,
+        "qa": 1,
+        "reviewer": 250
+      },
+      "reviewed_attempts": 600000,
+      "unreviewed_attempts": 400000,
+      "additional_reviews": 100000,
+      "months": 18
+    },
+    "window_start": "2025-06-01T00:00:00Z",
+    "exclusive_cutoff": "2026-12-01T00:00:00Z",
+    "signoff": "Simulated project lead accepted generator census before interactive actions.",
+    "content_sha256": "54ab36dd75a21efb3ee0d883a0fa1b96959c3d94ff527175b52fe8e09caf81b7"
+  },
+  "db_path": "data/world-v2-stress/atlas.sqlite",
+  "elapsed_seconds": 375.639,
+  "preexisting_namespace": false,
+  "database_bytes": 916410368,
+  "evaluation_bytes": 18440192,
+  "machine": "arm64",
+  "platform": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+  "python": "3.14.8",
+  "sqlite": "3.50.4",
+  "cpu_count": 10,
+  "peak_rss_bytes": 40960000
+}

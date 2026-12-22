@@ -1,0 +1,591 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "profile": "demo",
+  "successful_submissions": [
+    {
+      "role": "client",
+      "action": "projects/subscribe",
+      "status": 200
+    },
+    {
+      "role": "lead",
+      "action": "projects/create",
+      "status": 200,
+      "record_id": 17
+    },
+    {
+      "role": "lead",
+      "action": "projects/comment",
+      "status": 200,
+      "record_id": 17
+    },
+    {
+      "role": "lead",
+      "action": "projects/update",
+      "status": 200,
+      "record_id": 17
+    },
+    {
+      "role": "lead",
+      "action": "projects/share",
+      "status": 200,
+      "record_id": 17
+    },
+    {
+      "role": "client",
+      "action": "projects/read-alert",
+      "status": 200,
+      "record_id": 1
+    },
+    {
+      "role": "lead",
+      "action": "incidents/declare",
+      "status": 200,
+      "record_id": 3
+    },
+    {
+      "role": "lead",
+      "action": "incidents/comment",
+      "status": 200,
+      "record_id": 3
+    },
+    {
+      "role": "lead",
+      "action": "incidents/hold",
+      "status": 200,
+      "record_id": 3
+    },
+    {
+      "role": "lead",
+      "action": "incidents/remediate",
+      "status": 200,
+      "record_id": 3
+    },
+    {
+      "role": "qa",
+      "action": "incidents/verify",
+      "status": 200,
+      "record_id": 3
+    },
+    {
+      "role": "lead",
+      "action": "incidents/reopen",
+      "status": 200,
+      "record_id": 3
+    },
+    {
+      "role": "lead",
+      "action": "workforce/intake",
+      "status": 200,
+      "record_id": 2
+    },
+    {
+      "role": "lead",
+      "action": "workforce/qualify",
+      "status": 200,
+      "record_id": 2
+    },
+    {
+      "role": "lead",
+      "action": "workforce/assess",
+      "status": 200,
+      "record_id": 1
+    },
+    {
+      "role": "contributor",
+      "action": "workforce/answer-assessment",
+      "status": 200,
+      "record_id": 1
+    },
+    {
+      "role": "lead",
+      "action": "workforce/qualification",
+      "status": 200,
+      "record_id": 5
+    },
+    {
+      "role": "contributor",
+      "action": "workforce/appeal-restriction",
+      "status": 200,
+      "record_id": 5
+    },
+    {
+      "role": "operations",
+      "action": "workforce/qualification",
+      "status": 200,
+      "record_id": 5
+    },
+    {
+      "role": "lead",
+      "action": "workforce/schedule",
+      "status": 200,
+      "record_id": 1
+    },
+    {
+      "role": "lead",
+      "action": "tasks/preview",
+      "status": 200
+    },
+    {
+      "role": "lead",
+      "action": "tasks/import",
+      "status": 200
+    },
+    {
+      "role": "operations",
+      "action": "workforce/allocate",
+      "status": 200,
+      "record_id": 5099
+    },
+    {
+      "role": "lead",
+      "action": "tasks/assign",
+      "status": 200,
+      "record_id": 5098
+    },
+    {
+      "role": "contributor",
+      "action": "tasks/draft",
+      "status": 200,
+      "record_id": 5098
+    },
+    {
+      "role": "contributor",
+      "action": "tasks/attach",
+      "status": 200,
+      "record_id": 5098
+    },
+    {
+      "role": "contributor",
+      "action": "tasks/comment",
+      "status": 200,
+      "record_id": 5098
+    },
+    {
+      "role": "contributor",
+      "action": "tasks/submit",
+      "status": 200,
+      "record_id": 5098
+    },
+    {
+      "role": "qa",
+      "action": "quality/resolve",
+      "status": 200,
+      "record_id": 20
+    },
+    {
+      "role": "lead",
+      "action": "planning/sprint",
+      "status": 200,
+      "record_id": 9
+    },
+    {
+      "role": "lead",
+      "action": "planning/assign-sprint",
+      "status": 200,
+      "record_id": 5098
+    },
+    {
+      "role": "lead",
+      "action": "planning/risk",
+      "status": 200,
+      "record_id": 9
+    },
+    {
+      "role": "lead",
+      "action": "planning/update-risk",
+      "status": 200,
+      "record_id": 9
+    },
+    {
+      "role": "lead",
+      "action": "finance-tools/request",
+      "status": 200,
+      "record_id": 1
+    },
+    {
+      "role": "finance",
+      "action": "finance-tools/approve",
+      "status": 200,
+      "record_id": 1
+    },
+    {
+      "role": "finance",
+      "action": "finance-tools/reverse",
+      "status": 200,
+      "record_id": 1
+    },
+    {
+      "role": "finance",
+      "action": "finance-tools/invoice",
+      "status": 200,
+      "record_id": 1
+    },
+    {
+      "role": "finance",
+      "action": "finance-tools/settle",
+      "status": 200,
+      "record_id": 1
+    },
+    {
+      "role": "lead",
+      "action": "datasets/linguistic-qualification",
+      "status": 200,
+      "record_id": 121
+    },
+    {
+      "role": "lead",
+      "action": "datasets/speaker",
+      "status": 200,
+      "record_id": 2
+    },
+    {
+      "role": "lead",
+      "action": "datasets/sample",
+      "status": 200,
+      "record_id": 3
+    },
+    {
+      "role": "qa",
+      "action": "datasets/verify-sample",
+      "status": 200,
+      "record_id": 3
+    },
+    {
+      "role": "lead",
+      "action": "datasets/withdraw",
+      "status": 200,
+      "record_id": 2
+    },
+    {
+      "role": "client",
+      "action": "requirements/request",
+      "status": 200,
+      "record_id": 10
+    },
+    {
+      "role": "client",
+      "action": "requirements/comment",
+      "status": 200,
+      "record_id": 10
+    },
+    {
+      "role": "lead",
+      "action": "requirements/clarify",
+      "status": 200,
+      "record_id": 10
+    },
+    {
+      "role": "lead",
+      "action": "requirements/estimate",
+      "status": 200,
+      "record_id": 10
+    },
+    {
+      "role": "client",
+      "action": "requirements/sign",
+      "status": 200,
+      "record_id": 10
+    },
+    {
+      "role": "lead",
+      "action": "tasks/create",
+      "status": 200,
+      "record_id": 5100
+    },
+    {
+      "role": "lead",
+      "action": "requirements/pilot",
+      "status": 200,
+      "record_id": 10
+    },
+    {
+      "role": "contributor",
+      "action": "workforce/complete-training",
+      "status": 200,
+      "record_id": 1
+    },
+    {
+      "role": "lead",
+      "action": "tasks/migrate",
+      "status": 200,
+      "record_id": 5100
+    },
+    {
+      "role": "contributor",
+      "action": "tasks/claim",
+      "status": 200,
+      "record_id": 5100
+    },
+    {
+      "role": "contributor",
+      "action": "tasks/submit",
+      "status": 200,
+      "record_id": 5100
+    },
+    {
+      "role": "reviewer",
+      "action": "review/reserve",
+      "status": 200,
+      "record_id": 5002
+    },
+    {
+      "role": "reviewer",
+      "action": "review/unreserve",
+      "status": 200,
+      "record_id": 5002
+    },
+    {
+      "role": "reviewer",
+      "action": "review/vote",
+      "status": 200,
+      "record_id": 5002
+    },
+    {
+      "role": "expert",
+      "action": "adjudication/decide",
+      "status": 200,
+      "record_id": 3
+    },
+    {
+      "role": "lead",
+      "action": "adjudication/appeal",
+      "status": 200,
+      "record_id": 3
+    },
+    {
+      "role": "lead",
+      "action": "datasets/rollback",
+      "status": 200,
+      "record_id": 1
+    },
+    {
+      "role": "admin",
+      "action": "audit/advance",
+      "status": 200
+    },
+    {
+      "role": "lead",
+      "action": "dashboard/drill-to-source",
+      "status": 200,
+      "record_id": 4701
+    },
+    {
+      "role": "lead",
+      "action": "dashboard/assign-corrective-action",
+      "status": 200,
+      "record_id": 1
+    },
+    {
+      "role": "lead",
+      "action": "dashboard/save-view",
+      "status": 200
+    },
+    {
+      "role": "lead",
+      "action": "dashboard/freeze-snapshot",
+      "status": 200,
+      "record_id": 1
+    },
+    {
+      "role": "lead",
+      "action": "datasets/segment",
+      "status": 200,
+      "record_id": 2
+    },
+    {
+      "role": "qa",
+      "action": "datasets/verify-sample",
+      "status": 200,
+      "record_id": 2
+    },
+    {
+      "role": "expert",
+      "action": "datasets/verify-sample",
+      "status": 200,
+      "record_id": 2
+    },
+    {
+      "role": "expert2",
+      "action": "datasets/adjudicate-sample",
+      "status": 200,
+      "record_id": 2
+    },
+    {
+      "role": "lead",
+      "action": "briefs/draft",
+      "status": 200,
+      "record_id": 17
+    },
+    {
+      "role": "lead",
+      "action": "briefs/package",
+      "status": 200,
+      "record_id": 113
+    },
+    {
+      "role": "client",
+      "action": "briefs/approve",
+      "status": 200,
+      "record_id": 17
+    },
+    {
+      "role": "admin",
+      "action": "jobs/enqueue",
+      "status": 200,
+      "record_id": 1
+    },
+    {
+      "role": "admin",
+      "action": "jobs/cancel",
+      "status": 200
+    },
+    {
+      "role": "admin",
+      "action": "jobs/retry",
+      "status": 200
+    },
+    {
+      "role": "admin",
+      "action": "jobs/enqueue",
+      "status": 200,
+      "record_id": 2
+    },
+    {
+      "role": "admin",
+      "action": "jobs/download-report",
+      "result": "Browser downloaded and parsed PDF header",
+      "record_id": 2
+    },
+    {
+      "role": "lead",
+      "action": "session/switch-role",
+      "status": 200,
+      "result": "operations"
+    }
+  ],
+  "dashboard_drill": {
+    "label": "Synthetic data \u2022 Portfolio simulation",
+    "project_id": 1,
+    "metric": "throughput",
+    "scope": {
+      "cohort": "Juniper",
+      "domain": "6",
+      "version": "1",
+      "language": "en"
+    },
+    "matched_task_ids": [
+      4701,
+      4703,
+      4706,
+      4705,
+      4691,
+      4692,
+      4652,
+      4653,
+      4656
+    ],
+    "matching_total": 9,
+    "opened_task_id": 4701,
+    "retained_scope_on_browser_back": true,
+    "incident_id": 1,
+    "action_title": "Dashboard independent range check",
+    "action_persisted_after_reload": true,
+    "source_incident_link_opened": true,
+    "saved_action": {
+      "id": 3,
+      "owner_id": 1,
+      "status": "assigned"
+    },
+    "matched_independent_sql": true
+  },
+  "prerequisites": [
+    "Stored noncritical disputed attempt permits an independent expert decision.",
+    "Contributor owns the assessment, training and assigned task.",
+    "An independent operations manager reviews the qualification appeal.",
+    "Finance and lead use separate browser contexts for submission and approval.",
+    "Clients see only the shared milestone revision.",
+    "Existing published sandbox release supplies rollback and unbilled ledger items supply the invoice."
+  ],
+  "uncaught_browser_errors": [],
+  "independent_persistence_checks": {
+    "new milestone shared and completed": 1,
+    "corrective action verified": 1,
+    "expense posted and reversed": 1,
+    "invoice settled": 1,
+    "named metric snapshot saved": 1,
+    "saved filter retained": 1,
+    "planning task placed in new sprint": 1,
+    "speaker consent withdrawn": 1,
+    "signed client brief retained": 1,
+    "independent expert language disposition retained": 1,
+    "downloadable background report reached terminal state": 1,
+    "clock advanced by administrator": 1
+  },
+  "transactional_catalog": {
+    "total": 58,
+    "directly_observed_here": [
+      "adjudication/appeal",
+      "adjudication/decide",
+      "audit/advance",
+      "datasets/adjudicate-sample",
+      "datasets/linguistic-qualification",
+      "datasets/rollback",
+      "datasets/sample",
+      "datasets/segment",
+      "datasets/speaker",
+      "datasets/verify-sample",
+      "datasets/withdraw",
+      "incidents/comment",
+      "incidents/declare",
+      "incidents/hold",
+      "incidents/remediate",
+      "incidents/reopen",
+      "incidents/verify",
+      "projects/comment",
+      "projects/create",
+      "projects/read-alert",
+      "projects/share",
+      "projects/subscribe",
+      "projects/update",
+      "quality/resolve",
+      "requirements/clarify",
+      "requirements/comment",
+      "requirements/estimate",
+      "requirements/pilot",
+      "requirements/request",
+      "requirements/sign",
+      "review/reserve",
+      "review/unreserve",
+      "review/vote",
+      "tasks/assign",
+      "tasks/attach",
+      "tasks/claim",
+      "tasks/comment",
+      "tasks/create",
+      "tasks/draft",
+      "tasks/import",
+      "tasks/migrate",
+      "tasks/preview",
+      "tasks/submit",
+      "workforce/allocate",
+      "workforce/answer-assessment",
+      "workforce/appeal-restriction",
+      "workforce/assess",
+      "workforce/complete-training",
+      "workforce/intake",
+      "workforce/qualification",
+      "workforce/qualify",
+      "workforce/schedule"
+    ],
+    "also_observed_in_core_and_annotation_browser_suites": [
+      "client/feedback",
+      "datasets/audit",
+      "datasets/freeze",
+      "datasets/publish",
+      "review/annotate",
+      "review/escalate"
+    ],
+    "not_observed_in_these_three_suites": []
+  }
+}

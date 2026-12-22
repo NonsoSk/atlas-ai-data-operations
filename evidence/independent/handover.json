@@ -1,0 +1,40 @@
+{
+  "original_revision": "22976eaf8a39d9900f81ccc8a040fa2a5179786f",
+  "final_application_revision": "cbcc420e22d175d43a395e9442a843c91613280a",
+  "original_assessed": {
+    "Verified": 41,
+    "Partial": 47,
+    "Failed": 28,
+    "Blocked": 1
+  },
+  "corrected_assessed": {
+    "Verified": 50,
+    "Partial": 66,
+    "Blocked": 1
+  },
+  "independent_reports": {
+    "INDEPENDENT_AUDIT_REPORT.md": "49368d6a36bbe97b09e73d5b60692f2ee1928deec23499fee8f3dfd46a6ac58f",
+    "REQUIREMENT_GAP_ANALYSIS.md": "ea0e41ef75d1b7911f659ba44dddad8ec2cadb081225b3460f6027a589ae104f",
+    "FINANCIAL_RECONCILIATION.md": "cef6968c1f39e669611de83dd71d658588d3a102915deaf8f1777af5598eba8d",
+    "ML_VALIDATION_REPORT.md": "8ce727be7d03a4ae0a1547510b5ab66a8d7cdec9cf1618974791d2ed6162aa8d",
+    "DATA_QUALITY_AUDIT.md": "5fc8a4b1e8c0d331ab7f2e0b01b1a837cd977fd403e731e214e4029c0166a72a",
+    "PRODUCTION_READINESS.md": "44178d9c76a26cca8d50ead4ed506b2c907844a313939594207dd1fdede17358",
+    "FIVE_PROJECTS_VERIFICATION.md": "7ff3391c9650cf3b7344582dffea7e43250259f039899a46dec58cf6a735d2d1"
+  },
+  "reports_with_resolving_local_links": 7,
+  "verified_cli_stages": 17,
+  "screen_viewport_combinations": 60,
+  "exported_csv_fields": 829,
+  "checked_platform_receipts": [
+    "macos-final",
+    "linux-final",
+    "compose-original",
+    "compose-corrected",
+    "compose-pg-original",
+    "compose-pg-final"
+  ],
+  "unexecuted_platforms": [
+    "Windows"
+  ],
+  "external_publication": false
+}

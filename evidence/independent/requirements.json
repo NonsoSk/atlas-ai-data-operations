@@ -1,0 +1,1055 @@
+[
+  {
+    "id": "AT-01-01",
+    "specification_line": 5,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "The local service, worker, browser and database execute an end-to-end pilot.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-01-02",
+    "specification_line": 7,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Recruiter can trace a correction. Historic downloads lacked reproducing inputs and authenticated research remains prospective.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-01-03",
+    "specification_line": 9,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "The seed and UI identify synthetic data. Individual downloaded outputs vary in self-description.",
+    "evidence": "[Research](ML_VALIDATION_REPORT.md)"
+  },
+  {
+    "id": "AT-01-04",
+    "specification_line": 13,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Versioned prompt, repository history, runtime evidence and preserved source are present.",
+    "evidence": "[Baseline](evidence/independent/baseline/inventory.json)"
+  },
+  {
+    "id": "AT-01-05",
+    "specification_line": 14,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Local seed, benchmark and delivery run without provider credentials.",
+    "evidence": "[Baseline](evidence/independent/baseline/inventory.json)"
+  },
+  {
+    "id": "AT-01-06",
+    "specification_line": 15,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "The matrix exists, but grouping whole paragraphs hid independently failing clauses.",
+    "evidence": "[Baseline](evidence/independent/baseline/inventory.json)"
+  },
+  {
+    "id": "AT-01-07",
+    "specification_line": 16,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "All five have runnable paths. Benchmark diversity and independent linguistic validation have material limits.",
+    "evidence": "[Five projects](FIVE_PROJECTS_VERIFICATION.md)"
+  },
+  {
+    "id": "AT-01-08",
+    "specification_line": 17,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "Numeric counterfactuals, economic cutoffs and mobile controls failed independent checks. The catalog is larger than the independently exercised actions.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-02-01",
+    "specification_line": 21,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Northstar brief, target, duration, domains and approval path are implemented. The signed goal is a planning constraint.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-02-02",
+    "specification_line": 23,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Seeded holds, competing decisions and work are inspectable. Independent review did not traverse every alert.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-02-03",
+    "specification_line": 25,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Role-separated pilot and saved-filter, session and download persistence were exercised.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-02-04",
+    "specification_line": 27,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "The original clean-clone browser replay executed request, clarification, alternatives and simulated sign-off.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-02-05",
+    "specification_line": 28,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "The replay launches a versioned training pilot; regression coverage checks old tasks and explicit migration.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-02-06",
+    "specification_line": 29,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Wrong signed total, return and resubmission executed; adjudication and annotation exercised in separate fixtures.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-02-07",
+    "specification_line": 30,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "The v3 recovery window contained no post-intervention arrivals; observed recovery and causal attribution are different claims.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-02-08",
+    "specification_line": 31,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "The alternatives are executable. Original zero-cost behavior and the forecast holdout required corrections.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-02-09",
+    "specification_line": 32,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "An unchanged historic return could clear every release gate. The gate and purpose-bound language rights now have regression fixtures.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-02-10",
+    "specification_line": 33,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Relational totals and report/PDF cells reconcile. Historic packages stay frozen with their original evidence limitations.",
+    "evidence": "[Exports](evidence/independent/exports/pre.json)"
+  },
+  {
+    "id": "AT-03-01",
+    "specification_line": 37,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "PostgreSQL is optional for signed packages and analytical copies. The primary operational writer uses SQLite.",
+    "evidence": "[Architecture](PRODUCTION_READINESS.md)"
+  },
+  {
+    "id": "AT-03-02",
+    "specification_line": 39,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Repository inspection found the environment template, locks, assets, schemas, diagrams, handover and API reference.",
+    "evidence": "[Architecture](PRODUCTION_READINESS.md)"
+  },
+  {
+    "id": "AT-03-03",
+    "specification_line": 41,
+    "original_claim": "Blocked",
+    "independent_original": "Blocked",
+    "corrected": "Blocked",
+    "reason": "Native host results and runnable three-OS workflow are distinguished from a completed Windows execution.",
+    "evidence": "[Native checks](PRODUCTION_READINESS.md)"
+  },
+  {
+    "id": "AT-03-04",
+    "specification_line": 43,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Verified",
+    "reason": "Dependency-free macOS doctor omitted memory; the revised probe reports physical and available memory.",
+    "evidence": "[Native checks](PRODUCTION_READINESS.md)"
+  },
+  {
+    "id": "AT-03-05",
+    "specification_line": 44,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "A separate native clone installed the locked dependencies, created the demo and accepted a role session.",
+    "evidence": "[Native checks](PRODUCTION_READINESS.md)"
+  },
+  {
+    "id": "AT-03-06",
+    "specification_line": 45,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Two source generations and an independently measured normal full namespace establish scale. Resume is covered by generator tests.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-03-07",
+    "specification_line": 46,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Existing verification ran in the clean clone. Some advisory validators historically passed despite product errors.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-03-08",
+    "specification_line": 47,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Named reset and unrelated-database guards are exercised by the reproduced runtime suite.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-03-09",
+    "specification_line": 48,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Verified",
+    "reason": "Original restored DB lost completed report downloads. Recovery now checks referenced files and reproduces their contents.",
+    "evidence": "[Native checks](PRODUCTION_READINESS.md)"
+  },
+  {
+    "id": "AT-03-10",
+    "specification_line": 50,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Native pagination and recovery work; different production topologies and external services require their own tests.",
+    "evidence": "[Native checks](PRODUCTION_READINESS.md)"
+  },
+  {
+    "id": "AT-04-01",
+    "specification_line": 54,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "The census checks physical integrity. Time semantics, staffing eligibility and settlements need separate tests.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-02",
+    "specification_line": 56,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Worker relationships exist; original historical assignment frequently ignored registered specialty.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-03",
+    "specification_line": 57,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Schema and seeded project history are present; all lifecycle combinations were not replayed independently.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-04-04",
+    "specification_line": 58,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Cross-table census and pilot reconstruction link tasks, attempts, owners, source references and versions.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-05",
+    "specification_line": 59,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Real blind review and adjudication exist. Original historic review assignment was deterministically encoded in IDs.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-06",
+    "specification_line": 60,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Risk scores, human dispositions and incidents persist. Synthetic signals limit model interpretation.",
+    "evidence": "[Research](ML_VALIDATION_REPORT.md)"
+  },
+  {
+    "id": "AT-04-07",
+    "specification_line": 61,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "Release lineage and finance rows exist. Uncorrected client returns, unpaid reviewers and missing source documents were material.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-08",
+    "specification_line": 62,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Scenario, trace and language entities exist. Original consent representation did not establish authority for redistribution.",
+    "evidence": "[Research](ML_VALIDATION_REPORT.md)"
+  },
+  {
+    "id": "AT-04-09",
+    "specification_line": 66,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Seed and window are configurable in the generator. The quick demo and canonical full profile use different populations.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-10",
+    "specification_line": 70,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "SQL counted ten enterprise clients.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-11",
+    "specification_line": 71,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "SQL counted thirty projects.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-12",
+    "specification_line": 72,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "SQL counted 2,500 primary contributors.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-13",
+    "specification_line": 73,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "SQL counted 250 primary reviewers.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-14",
+    "specification_line": 74,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "SQL counted 100 primary subject-matter experts.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-15",
+    "specification_line": 75,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "SQL counted 25 primary project managers.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-16",
+    "specification_line": 76,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "SQL counted 500,000 distinct submission attempts.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-17",
+    "specification_line": 77,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "SQL counted 350,000 completed review decisions.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-18",
+    "specification_line": 78,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "SQL counted 100,000 payment transactions. Valid volume alone does not imply representative payroll.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-19",
+    "specification_line": 79,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Independent dimension census established twenty professional domains.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-20",
+    "specification_line": 80,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "The calendar spans eighteen months; the old final-week arrival gap is separate.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-21",
+    "specification_line": 82,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "300,000 reviewed plus 50,000 extra decisions and 200,000 unreviewed attempts reconcile. Selection mechanics were unrealistic.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-22",
+    "specification_line": 84,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Real compact assets and domain rows exist. Original evidence references did not uniformly identify usable content.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-23",
+    "specification_line": 88,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "The old schedule lacked closing arrivals and reviewer settlement. V5 now reconciles both, with exactly six primary reviews per ten-attempt block still constraining variability.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-24",
+    "specification_line": 89,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Positive-skew effort, schedules and calendar effects exist. Realism is assessed against internal constraints only.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-25",
+    "specification_line": 90,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Reproduction at a different chunk size succeeded. Original numeric IDs still encoded review selection.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-26",
+    "specification_line": 91,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Incident configuration and reference labels exist. A programmed intervention alone cannot prove recovery.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-27",
+    "specification_line": 92,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Labels are stored separately; some ordinary synthetic features act as strong correctness proxies.",
+    "evidence": "[Research](ML_VALIDATION_REPORT.md)"
+  },
+  {
+    "id": "AT-04-28",
+    "specification_line": 93,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Operational FK census is clean and invalid inputs are isolated in quarantine fixtures.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-04-29",
+    "specification_line": 94,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Verified",
+    "reason": "The 100 engineering sample records and provenance reconcile. Fresh manifests identify the population; all compared encodings agree.",
+    "evidence": "[Source and post-export check](evidence/independent/data/post/exports-and-fixtures.json)"
+  },
+  {
+    "id": "AT-05-01",
+    "specification_line": 98,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "All fifteen screens load and use service requests. Dashboard, financial and language semantics required corrections.",
+    "evidence": "[Screen checks](evidence/independent/ui/final/screens.json)"
+  },
+  {
+    "id": "AT-05-02",
+    "specification_line": 102,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "Template data were real, but portfolio rework, pending states and cutoff filtering were wrong in the original.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-05-03",
+    "specification_line": 106,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Seeded SOW, change versions, work packages and actual approval transactions are present.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-05-04",
+    "specification_line": 110,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Planning, milestones and risk transitions execute. Complete critical-path forecasting was not independently established.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-05-05",
+    "specification_line": 114,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "Effective hourly rate and near-shift allocation counterexamples contradicted the original implementation.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-05-06",
+    "specification_line": 118,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Isolated clean-clone action tests covered creation, claim, correction, assignment and import preview/commit.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-05-07",
+    "specification_line": 122,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Executable annotation controls, artifact references and evidence spans were exercised on synthetic content.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-05-08",
+    "specification_line": 126,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Rules and local similarity exist. The benchmark against generated labels has important proxy sensitivities.",
+    "evidence": "[Research](ML_VALIDATION_REPORT.md)"
+  },
+  {
+    "id": "AT-05-09",
+    "specification_line": 128,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "Five-seed evaluation reproduces synthetic signal and documents split/feature limits. Generalization to real work is unmeasured.",
+    "evidence": "[Research](ML_VALIDATION_REPORT.md)"
+  },
+  {
+    "id": "AT-05-10",
+    "specification_line": 130,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "The boundary tests exercise all five risk bands, override precedence and configurable thresholds. The research UI exercises human disposition. The release audit draws its independent sample separately.",
+    "evidence": "[Research](ML_VALIDATION_REPORT.md)"
+  },
+  {
+    "id": "AT-05-11",
+    "specification_line": 134,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Blind decisions, disagreements and expert adjudication are implemented and exercised with separate operators.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-05-12",
+    "specification_line": 138,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "One thousand real cases existed but shared five operations. New domain checks expand scope; independence is bounded.",
+    "evidence": "[Research](ML_VALIDATION_REPORT.md)"
+  },
+  {
+    "id": "AT-05-13",
+    "specification_line": 140,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "Original source checking accepted swapped provenance. The audited grader now checks provenance and accepts equivalent spreadsheet formulas.",
+    "evidence": "[Research](ML_VALIDATION_REPORT.md)"
+  },
+  {
+    "id": "AT-05-14",
+    "specification_line": 142,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Two local baselines and 2,000 archived traces are real. External-provider behavior is interface-only here.",
+    "evidence": "[Research](ML_VALIDATION_REPORT.md)"
+  },
+  {
+    "id": "AT-05-15",
+    "specification_line": 146,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "Historical reviewer settlement, effective job rates and duplicated expenses changed economic results. See finance audit for retests.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-05-16",
+    "specification_line": 148,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Verified",
+    "reason": "The default and standalone exercises persist separately. The editor exposes hours, rates, reviewers, audit coverage and training. Independent boundary tests and native workbook recalculation now pass.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-05-17",
+    "specification_line": 150,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "The corrected solver, zero-cost boundary and holdout were retested. Cash need is modeled as forecast expenditure, without within-horizon receipt or payment timing.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-05-18",
+    "specification_line": 152,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Independent arithmetic confirms the prescribed headcounts, buffer, profit and margin.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-05-19",
+    "specification_line": 156,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Risk and action rows persist. Evidence supports descriptive incident investigation, with limits on causal conclusions.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-05-20",
+    "specification_line": 160,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "The original release omitted the input evidence behind its example. The revised package includes frozen source evidence tested for eight asset families. Candidate-set coverage and rollback were checked separately.",
+    "evidence": "[Eight-family independent readback](evidence/independent/data/post/revision5-eight-families-readback.json)"
+  },
+  {
+    "id": "AT-05-21",
+    "specification_line": 162,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "Internal-only consent did not block a client release, and intent test wording duplicated training. Future actual participant evidence remains absent.",
+    "evidence": "[Research](ML_VALIDATION_REPORT.md)"
+  },
+  {
+    "id": "AT-05-22",
+    "specification_line": 166,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "Standard project/role boundaries pass. Consent-purpose and returned-item defects affected legitimate client delivery.",
+    "evidence": "[Research](ML_VALIDATION_REPORT.md)"
+  },
+  {
+    "id": "AT-05-23",
+    "specification_line": 170,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "The offline router is executable and bounded; it returned a twelve-reviewer simulation for other numbers.",
+    "evidence": "[Assistant](evidence/independent/assistant/post.json)"
+  },
+  {
+    "id": "AT-05-24",
+    "specification_line": 172,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Executed against the authenticated fixture; output identifies dated milestones and explains its scheduling heuristic.",
+    "evidence": "[Assistant](evidence/independent/assistant/post.json)"
+  },
+  {
+    "id": "AT-05-25",
+    "specification_line": 173,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Executed both weekly cohort queries. A low denominator or missing evidence is visible.",
+    "evidence": "[Assistant](evidence/independent/assistant/post.json)"
+  },
+  {
+    "id": "AT-05-26",
+    "specification_line": 174,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Executed the overturn investigation. Empty adjudication cohorts return insufficient evidence.",
+    "evidence": "[Assistant](evidence/independent/assistant/post.json)"
+  },
+  {
+    "id": "AT-05-27",
+    "specification_line": 175,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "The specified twelve-reviewer question ran correctly on both versions. Other counts exposed the substitution documented under AT-05-23.",
+    "evidence": "[Assistant](evidence/independent/assistant/post.json)"
+  },
+  {
+    "id": "AT-05-28",
+    "specification_line": 176,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Reconciled every returned shortfall row against accepted task counts for the project.",
+    "evidence": "[Assistant](evidence/independent/assistant/post.json)"
+  },
+  {
+    "id": "AT-05-29",
+    "specification_line": 177,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Retrieved the fixture's current incident and next update and generated an unsent client draft.",
+    "evidence": "[Assistant](evidence/independent/assistant/post.json)"
+  },
+  {
+    "id": "AT-05-30",
+    "specification_line": 179,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Returned provenance and limits are inspectable. Inputs outside supported intents do not establish general analytics ability.",
+    "evidence": "[Assistant](evidence/independent/assistant/post.json)"
+  },
+  {
+    "id": "AT-05-31",
+    "specification_line": 183,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Role matrix and ten normal sessions passed. Database, secret and job-service deployment guarantees remain local.",
+    "evidence": "[Native checks](PRODUCTION_READINESS.md)"
+  },
+  {
+    "id": "AT-06-01",
+    "specification_line": 187,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "Core and portfolio shared an incorrect definition of resolved rework. Both now reconcile in seven scopes and 30 projects. Different current-state and dated-event series still require explicit interpretation.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-06-02",
+    "specification_line": 189,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Verified",
+    "reason": "A later client decision changed a past first-pass numerator; corrected application is tested with a counterfactual.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-06-03",
+    "specification_line": 190,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Verified",
+    "reason": "Portfolio counted disputed rows as returned tasks. Compare corrected portfolio, per-project and slice totals.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-06-04",
+    "specification_line": 191,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Independent SQL computed eligible effort and checked aggregate handling metrics.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-06-05",
+    "specification_line": 192,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "The overview stock of currently accepted tasks differs from the flow of first acceptances in the dated trend. Interpret the label and window.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-06-06",
+    "specification_line": 193,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Verified",
+    "reason": "Two decided versions of one task originally yielded 1/1. The repaired item-grain metric yields 1/2, or 2/3 with one compact historical acceptance. Outstanding versions, resubmissions and reversals are separately verified.",
+    "evidence": "[Before](evidence/independent/finance/client-item-grain-before.json) \u00b7 [After](evidence/independent/finance/post/client-item-grain.json)"
+  },
+  {
+    "id": "AT-06-07",
+    "specification_line": 194,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Verified",
+    "reason": "V5 independently reconciles every posting and the Northstar revenue, attributable cost and margin. Monetary metrics are verified for the tested scopes, including failed work and effective dates.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-06-08",
+    "specification_line": 195,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Independent dashboard coverage is finite. Every combination of filters, event order and evidence type has not been tested.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-06-09",
+    "specification_line": 197,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "Statistical threshold code passed its specified examples, while a nonstatistical historical return and consent gate failed.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-07-01",
+    "specification_line": 201,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Verified",
+    "reason": "All fifteen screens have a real service-backed layout; visual inspection found and corrected cramped mobile tables.",
+    "evidence": "[Screen checks](evidence/independent/ui/final/screens.json)"
+  },
+  {
+    "id": "AT-07-02",
+    "specification_line": 203,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "Original desktop-only automated scans missed named-control and keyboard failures on mobile. Four-size inspection was repeated.",
+    "evidence": "[Screen checks](evidence/independent/ui/final/screens.json)"
+  },
+  {
+    "id": "AT-08-01",
+    "specification_line": 207,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Progress and suite entries exist. Original milestones grouped bounded functional checks into broad conclusions.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-08-02",
+    "specification_line": 211,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Fresh migration, sign-in and the 150 role/workspace permission combinations were exercised.",
+    "evidence": "[Native checks](PRODUCTION_READINESS.md)"
+  },
+  {
+    "id": "AT-08-03",
+    "specification_line": 212,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Replayed the original cross-role journey, signed download and cold service restart.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-08-04",
+    "specification_line": 213,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "Baseline counts are real. Independent slice comparisons contradicted several dashboard semantics.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-08-05",
+    "specification_line": 214,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "Reproduced the anomaly pipeline and detected proxy sensitivity and language-template leakage.",
+    "evidence": "[Research](ML_VALIDATION_REPORT.md)"
+  },
+  {
+    "id": "AT-08-06",
+    "specification_line": 215,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "Independent formulas worked on normal examples while boundaries, retries and effective dates failed.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-08-07",
+    "specification_line": 216,
+    "original_claim": "Passed",
+    "independent_original": "Failed",
+    "corrected": "Partial",
+    "reason": "Graders, linguistic consent and release evidence were functional only for some of the original fixtures.",
+    "evidence": "[Research](ML_VALIDATION_REPORT.md)"
+  },
+  {
+    "id": "AT-08-08",
+    "specification_line": 217,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Clean native install and browser evidence exist. Windows execution remains outstanding.",
+    "evidence": "[Native checks](PRODUCTION_READINESS.md)"
+  },
+  {
+    "id": "AT-08-09",
+    "specification_line": 219,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Regression suite reproduced, including original blind spots. Independent counterexamples and selected reruns extend coverage.",
+    "evidence": "[Clean replay](evidence/independent/baseline/rerun-existing-verification.json)"
+  },
+  {
+    "id": "AT-08-10",
+    "specification_line": 221,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Full census and a freshly generated million are verified. Read performance receipts at their stated workload and revision.",
+    "evidence": "[Data](DATA_QUALITY_AUDIT.md)"
+  },
+  {
+    "id": "AT-09-01",
+    "specification_line": 225,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Artifact sets are present and independently parsed. Historical figures remain tied to the generating revision.",
+    "evidence": "[Exports](evidence/independent/exports/pre.json)"
+  },
+  {
+    "id": "AT-09-02",
+    "specification_line": 227,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Infrastructure and restore runbooks exist; deployment here verifies only explicitly exercised environments.",
+    "evidence": "[Architecture](PRODUCTION_READINESS.md)"
+  },
+  {
+    "id": "AT-09-03",
+    "specification_line": 228,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Normal workbook cells agree with an independent recalculation. Historical reports preserve pre-fix assumptions.",
+    "evidence": "[Finance](FINANCIAL_RECONCILIATION.md)"
+  },
+  {
+    "id": "AT-09-04",
+    "specification_line": 229,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Reports and cards exist; correct counts alone do not support human-language or production-model claims.",
+    "evidence": "[Research](ML_VALIDATION_REPORT.md)"
+  },
+  {
+    "id": "AT-09-05",
+    "specification_line": 230,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Five demonstrations and guides are reproducible with limits. Historical KPIs and case-study outcomes need version labels.",
+    "evidence": "[Five projects](FIVE_PROJECTS_VERIFICATION.md)"
+  },
+  {
+    "id": "AT-09-06",
+    "specification_line": 231,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "The runbook provides native startup/shutdown, named roles, reset and demo instructions, production gaps and an optional hosting plan. The specification makes external deployment optional.",
+    "evidence": "[Native checks](PRODUCTION_READINESS.md)"
+  },
+  {
+    "id": "AT-10-01",
+    "specification_line": 235,
+    "original_claim": "Passed",
+    "independent_original": "Partial",
+    "corrected": "Partial",
+    "reason": "Original delivery reported the unresolved environment, but counted mixed-scope paragraphs as passed.",
+    "evidence": "[Baseline](evidence/independent/baseline/inventory.json)"
+  },
+  {
+    "id": "AT-10-02",
+    "specification_line": 237,
+    "original_claim": "Passed",
+    "independent_original": "Verified",
+    "corrected": "Verified",
+    "reason": "Git history and runnable source show work continued through delivery.",
+    "evidence": "[Baseline](evidence/independent/baseline/inventory.json)"
+  }
+]

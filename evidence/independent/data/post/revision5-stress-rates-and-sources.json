@@ -1,0 +1,62 @@
+{
+  "source": "data/independent-final-v5-stress/atlas.sqlite",
+  "profile": "stress",
+  "generator_version": 5,
+  "locator_definition": "Matches title source case, registered template asset and exact case-appropriate region.",
+  "locators": {
+    "actions.json": {
+      "nonempty_citations": 118940,
+      "exact_case_and_modality_location": 118940
+    },
+    "policy.txt": {
+      "nonempty_citations": 237608,
+      "exact_case_and_modality_location": 237608
+    },
+    "inspection.png": {
+      "nonempty_citations": 119218,
+      "exact_case_and_modality_location": 119218
+    },
+    "invoice.csv": {
+      "nonempty_citations": 119621,
+      "exact_case_and_modality_location": 119621
+    },
+    "inventory.sqlite": {
+      "nonempty_citations": 118932,
+      "exact_case_and_modality_location": 118932
+    },
+    "signal.wav": {
+      "nonempty_citations": 118714,
+      "exact_case_and_modality_location": 118714
+    },
+    "trend.svg": {
+      "nonempty_citations": 119114,
+      "exact_case_and_modality_location": 119114
+    }
+  },
+  "charges": {
+    "attempt": {
+      "paid_service_lines": 1000000,
+      "posted_cents": 957036947,
+      "decimal_repriced_cents": 957036947,
+      "different_lines": 0,
+      "absolute_difference_cents": 0,
+      "delta_cents": 0,
+      "ties_with_difference": 0
+    },
+    "review": {
+      "paid_service_lines": 700000,
+      "posted_cents": 224432339,
+      "decimal_repriced_cents": 224432339,
+      "different_lines": 0,
+      "absolute_difference_cents": 0,
+      "delta_cents": 0,
+      "ties_with_difference": 0
+    }
+  },
+  "decimal_examples": [],
+  "rate_increases": {
+    "effective_dated_increases": 2875,
+    "different_cents": 0
+  },
+  "rounding": "Compare exact integer-rational ties-to-even with historically recorded whole cents."
+}

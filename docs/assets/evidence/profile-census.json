@@ -1,0 +1,40 @@
+{
+  "code_revision": "142ee8c",
+  "method": "Read-only SQL recount of two previously generated, closed generator v5 SQLite files. Each result covers one profile, all projects.",
+  "query": "docs/examples/profile-census.sql",
+  "seed": 42,
+  "profiles": {
+    "full": {
+      "generator_version": 5,
+      "source_content_sha256": "16456981245669de3c73dc601c6e4bcad513deafe3921581c2421d7a7204a7f4",
+      "archived_validation": "evidence/independent/data/post/revision5-full-validation.json",
+      "totals": {
+        "work_items": 493833,
+        "tasks_with_submissions": 493733,
+        "submission_attempts": 500000,
+        "later_attempts": 6267,
+        "review_decisions": 350000,
+        "attempts_reviewed": 300000,
+        "simulated_payments": 100000,
+        "historical_deliveries": 201746,
+        "client_accepted": 187619
+      }
+    },
+    "stress": {
+      "generator_version": 5,
+      "source_content_sha256": "781b10789663a1d5232038c1b46da13f4db9dab334a168b2175cde2f19ec286b",
+      "archived_validation": "evidence/independent/data/post/revision5-stress-validation.json",
+      "totals": {
+        "work_items": 987721,
+        "tasks_with_submissions": 987621,
+        "submission_attempts": 1000000,
+        "later_attempts": 12379,
+        "review_decisions": 700000,
+        "attempts_reviewed": 600000,
+        "simulated_payments": 200000,
+        "historical_deliveries": 404124,
+        "client_accepted": 375805
+      }
+    }
+  }
+}

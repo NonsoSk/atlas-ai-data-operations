@@ -1,0 +1,14 @@
+{
+  "legacy": {
+    "recomputed_success": true,
+    "case_id": 201,
+    "steps": 3,
+    "mode": "stored replay"
+  },
+  "current": {
+    "recomputed_success": true,
+    "case_id": 201,
+    "steps": 4,
+    "mode": "stored replay"
+  }
+}

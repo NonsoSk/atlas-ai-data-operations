@@ -1,0 +1,348 @@
+{
+  "label": "Synthetic data \u2022 Portfolio simulation",
+  "profile": "full",
+  "generator_version": 4,
+  "source_content_sha256": "fb7fd6db1696ac655a0bbaf3d43718663822b4bb43a8205a61fadd2a60872c3f",
+  "baseline_check": true,
+  "passed": true,
+  "violations": {
+    "submission before work creation": 0,
+    "review before submission": 0,
+    "own or unqualified review": 0,
+    "correction without prior return": 0,
+    "accepted without human support": 0,
+    "historical delivery without evidence": 0,
+    "wrong delivery grain": 0,
+    "payment differs from earning allocations": 0,
+    "wrong beneficiary or premature payment": 0,
+    "wrong recognized historical revenue": 0,
+    "quota mismatch": 0,
+    "attempt outside workforce schedule": 0,
+    "attempt outside project window": 0,
+    "foreign key violations": 0,
+    "manifest checksum mismatch": 0,
+    "manifest/population mismatch": 0,
+    "size/allocation mismatch": 0,
+    "productive interval overlaps": 0,
+    "work outside employment or reporting cutoff": 0,
+    "interval on closed shift or absence": 0,
+    "worker days above capacity": 0,
+    "duration or readiness mismatch": 0,
+    "orphaned or mismatched submission interval": 0,
+    "orphaned or mismatched review interval": 0,
+    "missing or extra schedule identities": 0,
+    "attempt starts before assignment or approved return": 0,
+    "labor accrual differs from completed service": 0,
+    "missing labor accrual": 0,
+    "delivery or recognition before supporting decisions": 0,
+    "signed operational and schedule content mismatch": 0
+  },
+  "schedule": {
+    "attempt": {
+      "intervals": 500000,
+      "workers": 2500,
+      "productive_hours": 157460.25,
+      "first_start": "2025-06-02T01:00:00Z",
+      "last_finish": "2026-11-30T15:53:54Z"
+    },
+    "review": {
+      "intervals": 350000,
+      "workers": 250,
+      "productive_hours": 32748.12,
+      "first_start": "2025-06-02T01:09:31Z",
+      "last_finish": "2026-11-30T16:02:52Z"
+    }
+  },
+  "counts": {
+    "clients": 10,
+    "projects": 30,
+    "domains": 20,
+    "work_items": 493833,
+    "attempts": 500000,
+    "reviews": 350000,
+    "payments": 100000,
+    "ledger": 1037619,
+    "world_deliveries": 201746,
+    "workers_by_role": {
+      "admin": 1,
+      "client": 10,
+      "contributor": 2500,
+      "executive": 1,
+      "expert": 100,
+      "finance": 1,
+      "lead": 25,
+      "operations": 1,
+      "qa": 1,
+      "reviewer": 250
+    },
+    "reviewed_attempts": 300000,
+    "unreviewed_attempts": 200000,
+    "additional_reviews": 50000,
+    "months": 18
+  },
+  "distributions": {
+    "active_minutes_histogram": [
+      {
+        "bin": "a. 0\u201310",
+        "n": 67315
+      },
+      {
+        "bin": "b. 10\u201320",
+        "n": 253861
+      },
+      {
+        "bin": "c. 20\u201340",
+        "n": 160107
+      },
+      {
+        "bin": "d. 40\u201380",
+        "n": 18384
+      },
+      {
+        "bin": "e. 80+",
+        "n": 333
+      }
+    ],
+    "cohort_version_reviewed": [
+      {
+        "cohort": "Cedar",
+        "guideline_version": 1,
+        "decisions": 100128,
+        "returns": 12871
+      },
+      {
+        "cohort": "Harbor",
+        "guideline_version": 1,
+        "decisions": 81795,
+        "returns": 10467
+      },
+      {
+        "cohort": "Juniper",
+        "guideline_version": 1,
+        "decisions": 93765,
+        "returns": 11942
+      },
+      {
+        "cohort": "Juniper",
+        "guideline_version": 2,
+        "decisions": 3521,
+        "returns": 1075
+      },
+      {
+        "cohort": "Meridian",
+        "guideline_version": 1,
+        "decisions": 70791,
+        "returns": 9062
+      }
+    ],
+    "attempts_by_month": [
+      {
+        "month": "2025-06",
+        "n": 26530
+      },
+      {
+        "month": "2025-07",
+        "n": 28540
+      },
+      {
+        "month": "2025-08",
+        "n": 26250
+      },
+      {
+        "month": "2025-09",
+        "n": 27960
+      },
+      {
+        "month": "2025-10",
+        "n": 28530
+      },
+      {
+        "month": "2025-11",
+        "n": 25100
+      },
+      {
+        "month": "2025-12",
+        "n": 28100
+      },
+      {
+        "month": "2026-01",
+        "n": 26390
+      },
+      {
+        "month": "2026-02",
+        "n": 25110
+      },
+      {
+        "month": "2026-03",
+        "n": 27960
+      },
+      {
+        "month": "2026-04",
+        "n": 27390
+      },
+      {
+        "month": "2026-05",
+        "n": 25240
+      },
+      {
+        "month": "2026-06",
+        "n": 27970
+      },
+      {
+        "month": "2026-07",
+        "n": 28530
+      },
+      {
+        "month": "2026-08",
+        "n": 26810
+      },
+      {
+        "month": "2026-09",
+        "n": 34930
+      },
+      {
+        "month": "2026-10",
+        "n": 31840
+      },
+      {
+        "month": "2026-11",
+        "n": 26820
+      }
+    ],
+    "agreement_distribution": [
+      {
+        "agreement": "hourly",
+        "people": 2250
+      },
+      {
+        "agreement": "per_task",
+        "people": 625
+      }
+    ],
+    "domain_coverage": [
+      {
+        "name": "Finance",
+        "tasks": 26600,
+        "accepted": 14036
+      },
+      {
+        "name": "Accounting",
+        "tasks": 32017,
+        "accepted": 16906
+      },
+      {
+        "name": "E-commerce",
+        "tasks": 47594,
+        "accepted": 25150
+      },
+      {
+        "name": "Logistics",
+        "tasks": 25327,
+        "accepted": 13375
+      },
+      {
+        "name": "Procurement",
+        "tasks": 19351,
+        "accepted": 10215
+      },
+      {
+        "name": "Customer support",
+        "tasks": 14374,
+        "accepted": 7491
+      },
+      {
+        "name": "Software engineering",
+        "tasks": 11839,
+        "accepted": 6248
+      },
+      {
+        "name": "Analytics",
+        "tasks": 22294,
+        "accepted": 11730
+      },
+      {
+        "name": "Statistics",
+        "tasks": 28476,
+        "accepted": 15130
+      },
+      {
+        "name": "Marketing",
+        "tasks": 37624,
+        "accepted": 19746
+      },
+      {
+        "name": "HR",
+        "tasks": 23425,
+        "accepted": 12326
+      },
+      {
+        "name": "Education",
+        "tasks": 18435,
+        "accepted": 9741
+      },
+      {
+        "name": "Legal document classification",
+        "tasks": 13945,
+        "accepted": 7391
+      },
+      {
+        "name": "Insurance",
+        "tasks": 34863,
+        "accepted": 18262
+      },
+      {
+        "name": "Travel",
+        "tasks": 43121,
+        "accepted": 22748
+      },
+      {
+        "name": "Agriculture",
+        "tasks": 23208,
+        "accepted": 12324
+      },
+      {
+        "name": "Manufacturing",
+        "tasks": 27091,
+        "accepted": 14236
+      },
+      {
+        "name": "Energy",
+        "tasks": 18271,
+        "accepted": 9650
+      },
+      {
+        "name": "Public administration",
+        "tasks": 15360,
+        "accepted": 8103
+      },
+      {
+        "name": "Language services",
+        "tasks": 10618,
+        "accepted": 5575
+      }
+    ],
+    "backlog": [
+      {
+        "status": "disputed",
+        "n": 2972,
+        "oldest_days": 548.0
+      },
+      {
+        "status": "open",
+        "n": 100,
+        "oldest_days": 1.0
+      },
+      {
+        "status": "rework",
+        "n": 85299,
+        "oldest_days": 548.0
+      },
+      {
+        "status": "submitted",
+        "n": 145079,
+        "oldest_days": 548.0
+      }
+    ]
+  },
+  "elapsed_seconds": 28.299
+}
