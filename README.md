@@ -14,7 +14,7 @@ Follow the $12.50 credit from the invoice to the client’s decision. The record
 
 https://github.com/user-attachments/assets/85215b7b-9156-46c0-9f22-664032a6615c
 
-[Download the MP4](docs/assets/northstar-walkthrough.mp4?raw=1) · [Read the timed walkthrough](docs/northstar-demo.md#a-90-second-walkthrough) · [Run locally](#run-locally) · [Inspect the evidence](docs/reproduction.md)
+[Download the MP4](https://raw.githubusercontent.com/NonsoSk/atlas-ai-data-operations/main/docs/assets/northstar-walkthrough.mp4) · [Read the timed walkthrough](docs/northstar-demo.md#a-90-second-walkthrough) · [Run locally](#run-locally) · [Inspect the evidence](docs/reproduction.md)
 
 ## Five case studies
 

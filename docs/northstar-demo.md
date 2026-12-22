@@ -16,7 +16,7 @@ This silent recording follows a completed browser run in the demo profile, gener
 
 https://github.com/user-attachments/assets/85215b7b-9156-46c0-9f22-664032a6615c
 
-[Download the MP4](assets/northstar-walkthrough.mp4?raw=1). The table below gives the timing for each scene and uses simulated USD. Open any still for a full-size view.
+[Download the MP4](https://raw.githubusercontent.com/NonsoSk/atlas-ai-data-operations/main/docs/assets/northstar-walkthrough.mp4). The table below gives the timing for each scene and uses simulated USD. Open any still for a full-size view.
 
 | Time | On screen | What to say |
 |---|---|---|
