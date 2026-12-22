@@ -2,7 +2,7 @@
   "run": "publication-browser-142ee8c-demo-v2-seed42",
   "date": "2026-12-22",
   "application_revision": "142ee8c89b7ab46e2f21e395554eb7db3f015a6b",
-  "scope": "Fresh local browser run on a disposable demo v2 namespace. All people, transactions and labels are simulated.",
+  "scope": "Original cross-role workflow, accessibility and operational checks on a disposable demo v2 namespace with simulated data. The later media recording has its own revision and capture details below.",
   "tools": {
     "python": "3.14.8",
     "playwright": "1.55.1",
@@ -93,94 +93,220 @@
     "clip_seconds": 0.48,
     "errors": []
   },
+  "media_capture": {
+    "date_utc": "2026-12-22",
+    "application_revision": "f5ee55d623cc137abc090914af06516107d90ff5",
+    "browser": "Chromium 161.0.8219.4",
+    "source": "A fresh browser recording and fresh screenshots of a disposable copy of the completed Northstar pilot. The language screenshot comes from a separate run with a synthetic microphone on the tiny profile.",
+    "account": {
+      "display_name": "Emmanuel Ibe",
+      "role": "Project lead",
+      "initials": "EI"
+    },
+    "mobile_views": {
+      "dashboard-mobile.webp": "Navigation closed",
+      "dashboard-mobile-account.webp": "Navigation open"
+    },
+    "capture_errors": []
+  },
   "capture_screenshots": [
     {
       "file": "benchmark-false-completion.webp",
       "width": 1440,
       "height": 900,
-      "bytes": 44868,
-      "sha256": "63ab33e0bd1c73f354c0a6c8278d3259bf36ff09bbe1f7f9dcc99b4314e7cbeb"
+      "bytes": 42040,
+      "sha256": "a8ddb9a0014da872e40fb937233bd009100f29b857f92398990fbf4d8807d411",
+      "role": "Project lead",
+      "account": "Emmanuel Ibe",
+      "account_badge_rendered": true,
+      "scene_checks": [
+        "Failed · Case 302",
+        "rows_read 5 · aggregate 2036"
+      ]
     },
     {
       "file": "benchmark-trace.webp",
       "width": 1440,
       "height": 900,
-      "bytes": 44450,
-      "sha256": "3f6ff95cc02a7ae5e5edc6ec4dd1ff655877b28481f669e509d7ec70cdbbce29"
+      "bytes": 41814,
+      "sha256": "155494781c1c2ecb69e92c0d94f1b1f86d986c60cf3fd08d02e4775ac5c5f0c9",
+      "role": "Project lead",
+      "account": "Emmanuel Ibe",
+      "account_badge_rendered": true,
+      "scene_checks": [
+        "Passed · Case 302",
+        "rows_read 4 · aggregate 1731"
+      ]
     },
     {
       "file": "corrected-review.webp",
       "width": 1440,
       "height": 900,
-      "bytes": 46972,
-      "sha256": "3eed08c70877fd4b122dd7230f03a59e16b2bf946bc1fa238354d8a326ac8719"
+      "bytes": 46988,
+      "sha256": "b4826790f6c283f42adc573e6ab43e491ffe2b71c74ff9c43ec405ba68b7196e",
+      "role": "Project lead",
+      "account": "Emmanuel Ibe",
+      "account_badge_rendered": true,
+      "scene_checks": [
+        "5,002",
+        "19550",
+        "5,001",
+        "20800"
+      ]
+    },
+    {
+      "file": "dashboard-mobile-account.webp",
+      "width": 390,
+      "height": 844,
+      "bytes": 25110,
+      "sha256": "513b3267214b554bb763c6c6adc1ac798129e934f58a8004087f6f0f94c0369f",
+      "role": "Project lead",
+      "account": "Emmanuel Ibe",
+      "account_badge_rendered": true,
+      "scene_checks": [
+        "Navigation drawer open",
+        "EI",
+        "Emmanuel Ibe",
+        "Project lead"
+      ]
     },
     {
       "file": "dashboard-mobile.webp",
       "width": 390,
       "height": 844,
       "bytes": 30324,
-      "sha256": "0b8e4643cfc1c97f5dbf43084c5f3cd21f9d740719f407151ccf02158592044e"
+      "sha256": "0b8e4643cfc1c97f5dbf43084c5f3cd21f9d740719f407151ccf02158592044e",
+      "role": "Project lead",
+      "account": "Emmanuel Ibe",
+      "account_badge_rendered": false,
+      "scene_checks": [
+        "143",
+        "80.59%",
+        "$3,030"
+      ]
     },
     {
       "file": "invoice-evidence.webp",
       "width": 1440,
       "height": 900,
-      "bytes": 56702,
-      "sha256": "6585e742b64f419dd70ebf817e87ceb7e3518e153e25e1bd90051fb95b3ac1a1"
+      "bytes": 56658,
+      "sha256": "e7ca0656fb73a8822cf6a36ee07a5d22e03b3f19d7b3b452165b539c0ed77c07",
+      "role": "Project lead",
+      "account": "Emmanuel Ibe",
+      "account_badge_rendered": true,
+      "scene_checks": [
+        "RECORD 5098",
+        "B2\t12,050",
+        "B3\t8,750",
+        "B4\t-1,250"
+      ]
     },
     {
       "file": "language-review.webp",
       "width": 1440,
       "height": 900,
-      "bytes": 55278,
-      "sha256": "6cdea71603630588650527f44cbfd54af11182cb4f5982875e7098a37870ebad"
+      "bytes": 56040,
+      "sha256": "bf9ffa6c508430f02eae166b4e4700eb5ce699de13bd7e7f419aca34b35171e1",
+      "role": "Project lead",
+      "account": "Emmanuel Ibe",
+      "account_badge_rendered": true,
+      "scene_checks": [
+        "synthetic microphone tone",
+        "0–100 ms",
+        "consent withdrawal blocked subsequent access"
+      ]
     },
     {
       "file": "operations-dashboard.webp",
       "width": 1440,
       "height": 900,
-      "bytes": 62454,
-      "sha256": "caf6ce9ee95d82b38b630b6cd961de504c81c937f293671ee24fead785662e04"
+      "bytes": 62366,
+      "sha256": "faac6c0a9658f293b092531c72acaa25bc2090f9ef2f44c319a4c5025455ca48",
+      "role": "Project lead",
+      "account": "Emmanuel Ibe",
+      "account_badge_rendered": true,
+      "scene_checks": [
+        "143",
+        "80.59%",
+        "$3,030"
+      ]
     },
     {
       "file": "quality-comparison.webp",
       "width": 1440,
       "height": 900,
-      "bytes": 37120,
-      "sha256": "934ea57ef33ad77fdbf340af22240c1c07f35cab88490c6d87abe733ea0fc2ed"
+      "bytes": 37112,
+      "sha256": "7a198b323091cd708d665e9bf6fddc5d4712798e20c1d98c9f33db7ad0f683d5",
+      "role": "Project lead",
+      "account": "Emmanuel Ibe",
+      "account_badge_rendered": true,
+      "scene_checks": [
+        "744 attempts",
+        "Isolation forest\t112\t30\t82",
+        "Random\t112\t5\t107"
+      ]
     },
     {
       "file": "signed-release.webp",
       "width": 1440,
       "height": 900,
-      "bytes": 47840,
-      "sha256": "bca9e17d981363f629c735560f3a2759374057ea42198ec122b9429b81f435de"
+      "bytes": 47878,
+      "sha256": "80a26bfa54a16eb1ca4067a890fad68571ada4e7475989dee5dce23b81ce02c3",
+      "role": "Project lead",
+      "account": "Emmanuel Ibe",
+      "account_badge_rendered": true,
+      "scene_checks": [
+        "RECORD 3",
+        "published",
+        "accepted",
+        "Correct and reproducible."
+      ]
     },
     {
       "file": "staffing-scenarios.webp",
       "width": 1440,
       "height": 900,
-      "bytes": 45974,
-      "sha256": "f92e81a5536e56bed8fbf2aeb5d41f86232c11b41d118adbc3208d23f201b548"
+      "bytes": 46014,
+      "sha256": "71e0631167988ce870ca5c5d71c6815e1b6416251f24d2c2b196f4948f7da0a1",
+      "role": "Project lead",
+      "account": "Emmanuel Ibe",
+      "account_badge_rendered": true,
+      "scene_checks": [
+        "35,849",
+        "48,029",
+        "42.7%"
+      ]
     }
   ],
   "video": {
     "file": "northstar-walkthrough.mp4",
-    "basis": "Continuous real browser viewport recording after the cross-role example completed; silent.",
-    "bytes": 1287091,
-    "sha256": "ba242b37188479e657ca75be6a640e53d82c796dafeefb0771b17ebd5abd3e43",
-    "duration_seconds": 90.0307,
+    "basis": "Continuous recording of the live browser viewport using the Project lead account after client acceptance.",
+    "bytes": 1811949,
+    "sha256": "9e3bc31c78ccd60b04b52b8cfb0127afdd996287853bd3c18de686032d161f50",
+    "attachment_url": "https://github.com/user-attachments/assets/5d0a558f-7e8d-4739-99c7-51a1c180b1e4",
+    "duration_seconds": 90.0266,
     "width": 1440,
     "height": 900,
-    "visually_reviewed_seconds": [
-      2,
-      12,
-      28,
-      42,
-      57,
-      73,
-      88
+    "codec": "H.264",
+    "audio_tracks": 0,
+    "decoded_frames": 900,
+    "fast_start": true,
+    "scene_starts_seconds": {
+      "overview": 0,
+      "invoice_evidence": 10.06,
+      "returned_attempt": 24.07,
+      "corrected_attempt": 37.07,
+      "client_decision": 52.05,
+      "staffing_scenarios": 67.03
+    },
+    "account_badge_verified_seconds": [
+      2.09,
+      12.09,
+      28.09,
+      42.09,
+      57.09,
+      73.09,
+      88.09
     ]
   },
   "reproduce": {

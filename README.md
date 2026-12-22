@@ -10,9 +10,9 @@ In the Northstar exercise, a contributor submitted an invoice total of $208.00. 
 
 ## Watch the 90-second demo
 
-Follow the $12.50 credit from the invoice to the client’s decision. The recording is silent.
+Follow the $12.50 credit from the invoice to the client’s decision. The silent recording shows **Emmanuel Ibe** signed in as **Project lead**.
 
-https://github.com/user-attachments/assets/3ac4ae4c-d8e8-4483-86dc-c8922e87a8e3
+https://github.com/user-attachments/assets/5d0a558f-7e8d-4739-99c7-51a1c180b1e4
 
 [Download the MP4](https://raw.githubusercontent.com/NonsoSk/atlas-ai-data-operations/main/docs/assets/northstar-walkthrough.mp4) · [Read the timed walkthrough](docs/northstar-demo.md#a-90-second-walkthrough) · [Run locally](#run-locally) · [Inspect the evidence](docs/reproduction.md)
 

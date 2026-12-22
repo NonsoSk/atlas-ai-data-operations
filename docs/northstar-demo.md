@@ -8,13 +8,13 @@ Northstar buys 50,000 distinct accepted office-agent demonstrations in eight wee
 
 From the repository run `python3 atlasctl.py demo --name northstar-tour --port 8767` on macOS/Linux. On Windows use `py -3.14 atlasctl.py demo --name northstar-tour --port 8767`. Open **http://127.0.0.1:8767**. The default copy uses port 8765. Change accounts with the account menu in the lower sidebar. Separate browser profiles keep sessions independent. The generated password is private to the named local copy. The workforce records, decisions, payments and commercial terms in this exercise are fictional.
 
-Choose Northstar Office Agent in the project switcher. On the default seed its project ID is 1, its pilot domain ID is 7, and its initial clock is December 1, 2026 UTC. Select **Project lead** to open the workspace as **Emmanuel Ibe**. The recorded walkthrough and simulated workforce records use the lead’s original name, Ari Lake 001. The quick-profile contributor is Ari Fenn 005, the reviewer Ari Moss 101, the auditor Ari Cove 132 and the client Ari Quill 134. Numeric record IDs created by interactive actions depend on preceding actions. Search by the titles supplied below.
+Choose Northstar Office Agent in the project switcher. On the default seed its project ID is 1, its pilot domain ID is 7, and its initial clock is December 1, 2026 UTC. Select **Project lead** to open the workspace as **Emmanuel Ibe**. The walkthrough shows this account in the bottom-left corner. The simulated workforce records retain the worker name Ari Lake 001. The quick-profile contributor is Ari Fenn 005, the reviewer Ari Moss 101, the auditor Ari Cove 132 and the client Ari Quill 134. Numeric record IDs created by interactive actions depend on preceding actions. Search by the titles supplied below.
 
 ## A 90-second walkthrough
 
-This silent recording follows a completed browser run in the demo profile, generator v2, seed 42.
+This silent recording revisits task 5098 and release 3 after client acceptance in the demo profile, generator v2, seed 42.
 
-https://github.com/user-attachments/assets/3ac4ae4c-d8e8-4483-86dc-c8922e87a8e3
+https://github.com/user-attachments/assets/5d0a558f-7e8d-4739-99c7-51a1c180b1e4
 
 [Download the MP4](https://raw.githubusercontent.com/NonsoSk/atlas-ai-data-operations/main/docs/assets/northstar-walkthrough.mp4). The table below gives the timing for each scene and uses simulated USD. Open any still for a full-size view.
 
@@ -30,7 +30,7 @@ https://github.com/user-attachments/assets/3ac4ae4c-d8e8-4483-86dc-c8922e87a8e3
 
 1. Enter as **Project lead**. On **Overview**, read the accepted count and the first-pass numerator and denominator. Select **Show data** to inspect the six monthly observations behind the production trend. A fresh demo starts with 142 accepted tasks. The recording starts after the correction.
 2. Open **Dataset releases → Office evidence pilot**. Expand **Release gates → Checks** and inspect the sample size. Open **Quarantined evidence pilot** to see a frozen release with a failed gate. Both are available immediately after seeding.
-3. Open **Finance & planning → Staffing scenarios**. Compare baseline and extra reviewers in the **Expected accepted**, **On time** and **Binding constraint** columns. The scenario table is a simulation. Ledger totals appear separately under **Billing and expense approvals**. A narrow screen puts navigation behind the menu button. [Mobile dashboard](assets/dashboard-mobile.webp)
+3. Open **Finance & planning → Staffing scenarios**. Compare baseline and extra reviewers in the **Expected accepted**, **On time** and **Binding constraint** columns. The scenario table is a simulation. Ledger totals appear separately under **Billing and expense approvals**. A narrow screen puts navigation behind the menu button. [Mobile dashboard](assets/dashboard-mobile.webp) · [Project lead in the mobile menu](assets/dashboard-mobile-account.webp)
 
 ## Ten-minute hands-on workflow
 
